@@ -1,0 +1,33 @@
+--- /mnt/d/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/sources/integration/litex/bios/Makefile	2026-10-14 22:23:54.000000000 +0800
++++ /home/nay/cpup3/opt/sources/integration/litex/bios/Makefile	2026-12-15 21:17:13.385094171 +0800
+@@ -59,8 +59,8 @@
+ 
+ OBJECTS = boot-helper.o boot.o helpers.o cmd_bios.o cmd_mem.o cmd_boot.o \
+ 	cmd_i2c.o cmd_spiflash.o cmd_litedram.o cmd_liteeth.o cmd_litesdcard.o \
+-	cmd_litesata.o sim_debug.o main.o nano_control_smoke.o nano_session.o \
+-	cpu_operator_b0.o operator_scalar.o crt0.o
++	cmd_litesata.o sim_debug.o main.o \
++	operator_scalar.o crt0.o
+ 
+ ifeq ($(COURSE_STUDENT_MINI),1)
+ OBJECTS += student_mini_session.o student_mini_scalar.o
+@@ -122,7 +122,7 @@
+ 
+ -include $(OBJECTS:.o=.d)
+ 
+-VPATH = $(BIOS_DIRECTORY):$(BIOS_DIRECTORY)/../../../software:$(UPSTREAM_BIOS_DIRECTORY):$(UPSTREAM_BIOS_DIRECTORY)/cmds:$(CPU_DIRECTORY)
++VPATH = $(COURSE_ROOT)/integration/litex/bios:$(COURSE_ROOT)/software:$(UPSTREAM_BIOS_DIRECTORY):$(UPSTREAM_BIOS_DIRECTORY)/cmds:$(CPU_DIRECTORY)
+ 
+ %.o: %.c
+ 	$(compile)
+--- /mnt/d/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/sources/scripts/run_student_mini_cpu.py	2026-10-14 22:24:00.000000000 +0800
++++ /home/nay/cpup3/opt/sources/scripts/run_student_mini_cpu.py	2026-12-15 21:16:21.308222631 +0800
+@@ -49,7 +49,7 @@
+     (work/'inputs.bin').write_bytes((source/'inputs.bin').read_bytes()[:count*1936])
+     cpus=sorted(os.sched_getaffinity(0))[:2];os.sched_setaffinity(0,cpus)
+     tool='/home/soclab/tools/verilator-5.040/bin/verilator'
+-    env=dict(os.environ,COURSE_STUDENT_MINI='1',COURSE_VERILATOR_BIN=tool,MAKEFLAGS='-j2',PYTHONUNBUFFERED='1')
++    env=dict(os.environ,COURSE_ROOT=str(ROOT),COURSE_STUDENT_MINI='1',COURSE_VERILATOR_BIN=tool,MAKEFLAGS='-j2',PYTHONUNBUFFERED='1')
+     cap_enforced=limits=={'memory.max':str(8*1024**3),'memory.swap.max':'0','cpu.max':'200000 100000'}
+     result=dict(status='HOLD',formal_baseline=False,input_sha256=identity,records_expected=count,cpu_affinity=cpus,aggregate_8gib_cap_validated=False,resource_limits=limits)
+     started=time.monotonic();child=None

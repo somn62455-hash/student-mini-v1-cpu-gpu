@@ -1,0 +1,219 @@
+-- The C compiler identification is GNU 15.2.0
+-- The CXX compiler identification is GNU 15.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning at CMakeLists.txt:89 (message):
+  OpenROAD git describe failed, using sha1 instead
+
+
+-- OpenROAD version: 90e29809c3d41f5ad289576e4c0c05b80c700bcd
+-- System name: Linux
+-- Compiler: GNU 15.2.0
+-- Build type: Release
+-- Install prefix: /usr/local
+-- C++ Standard: 20
+-- C++ Standard Required: ON
+-- C++ Extensions: OFF
+-- LTO/IPO is disabled
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-array-bounds
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-array-bounds - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-array-bounds
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-array-bounds - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-nonnull
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-nonnull - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-nonnull
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-nonnull - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-maybe-uninitialized
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-maybe-uninitialized - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-maybe-uninitialized
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-maybe-uninitialized - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-format-overflow
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-format-overflow - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-format-overflow
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-format-overflow - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-unused-variable
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-unused-variable - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-unused-variable
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-unused-variable - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-unused-function
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-unused-function - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-unused-function
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-unused-function - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-write-strings
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-write-strings - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-write-strings
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-write-strings - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-sign-compare
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-sign-compare - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-sign-compare
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-sign-compare - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-deprecated
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-deprecated - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-deprecated
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-deprecated - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-c++11-narrowing
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-c++11-narrowing - Failed
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-c++11-narrowing
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-c++11-narrowing - Failed
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-register
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-register - Failed
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-register
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-register - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-format
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-format - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-format
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-format - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-reserved-user-defined-literal
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-reserved-user-defined-literal - Failed
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-reserved-user-defined-literal
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-reserved-user-defined-literal - Failed
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-alloc-size-larger-than
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-alloc-size-larger-than - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-alloc-size-larger-than
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-alloc-size-larger-than - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-attributes
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-attributes - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-attributes
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-attributes - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-aggressive-loop-optimizations
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-aggressive-loop-optimizations - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-aggressive-loop-optimizations
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-aggressive-loop-optimizations - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-stringop-overflow
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-stringop-overflow - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-stringop-overflow
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-stringop-overflow - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-changes-meaning
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-changes-meaning - Failed
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-changes-meaning
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-changes-meaning - Success
+-- Performing Test C_COMPILER_SUPPORTS__-fpermissive
+-- Performing Test C_COMPILER_SUPPORTS__-fpermissive - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-fpermissive
+-- Performing Test CXX_COMPILER_SUPPORTS__-fpermissive - Success
+-- Performing Test C_COMPILER_SUPPORTS__-x
+-- Performing Test C_COMPILER_SUPPORTS__-x - Failed
+-- Performing Test CXX_COMPILER_SUPPORTS__-x
+-- Performing Test CXX_COMPILER_SUPPORTS__-x - Failed
+-- Performing Test C_COMPILER_SUPPORTS__c++
+-- Performing Test C_COMPILER_SUPPORTS__c++ - Failed
+-- Performing Test CXX_COMPILER_SUPPORTS__c++
+-- Performing Test CXX_COMPILER_SUPPORTS__c++ - Failed
+-- Performing Test C_COMPILER_SUPPORTS__-std=c++17
+-- Performing Test C_COMPILER_SUPPORTS__-std=c++17 - Failed
+-- Performing Test CXX_COMPILER_SUPPORTS__-std=c++17
+-- Performing Test CXX_COMPILER_SUPPORTS__-std=c++17 - Success
+-- Performing Test C_COMPILER_SUPPORTS__-fno-exceptions
+-- Performing Test C_COMPILER_SUPPORTS__-fno-exceptions - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-fno-exceptions
+-- Performing Test CXX_COMPILER_SUPPORTS__-fno-exceptions - Success
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-unused-but-set-variable
+-- Performing Test C_COMPILER_SUPPORTS__-Wno-unused-but-set-variable - Success
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-unused-but-set-variable
+-- Performing Test CXX_COMPILER_SUPPORTS__-Wno-unused-but-set-variable - Success
+-- slang version: 10.0.0+f04e815
+-- Found Python: /usr/bin/python3 (found version "3.14.4") found components: Interpreter
+-- Build STATIC library as: svlang
+-- Found system fmt library: /home/nay/cpup3/tools/localdeps/lib/libfmt.so.12.1.0
+-- Using system fmt include: /home/nay/cpup3/tools/localdeps/include
+-- Found system boost 1.90.0 at /usr/include
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- Got YOSYS_SLANG_REVISION: 82effc8d9541be69e1ed3ec44759a4449f5d9247
+-- Got SLANG_REVISION: f04e81565793c768b747a8fd058f3e7aeceee1b5
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- Found SWIG: /usr/bin/swig (found suitable version "4.4.0", minimum required is "4.3")
+-- boost: 1.90.0
+-- absl: 20260107
+-- Found Python3: /usr/include/python3.14 (found version "3.14.4") found components: Development Development.Module Development.Embed
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3.1")
+-- spdlog: 1.15.3
+CMake Warning at src/CMakeLists.txt:222 (message):
+  spdlog: SPDLOG_FMT_EXTERNAL=ON
+
+
+-- Found BISON: /usr/bin/bison (found version "3.8.2")
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- STA version: 3.1.0
+-- STA git sha: 779d47250b65b121ad22c70eb42e242292f9babf
+-- System name: Linux
+-- Compiler: GNU 15.2.0
+-- Build type: Release
+-- Build CXX_FLAGS: 
+-- Install prefix: /usr/local
+-- IPO/LTO: enabled for Release builds
+-- Found FLEX: /usr/bin/flex (found version "2.6.4")
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- Performing Test HAVE_CXX_STD_FORMAT
+-- Performing Test HAVE_CXX_STD_FORMAT - Success
+-- std::format: available
+-- CUDD library: /home/nay/cpup3/tools/cudd/lib/libcudd.a
+-- CUDD header: /home/nay/cpup3/tools/cudd/include/cudd.h
+-- Found SWIG: /usr/bin/swig (found suitable version "4.4.0", minimum required is "3.0")
+-- SWIG version: 4.4.0
+-- STA library: /home/nay/cpup3/tools/orfs/tools/OpenROAD/build_clean/libOpenSTA.a
+-- STA executable: /home/nay/cpup3/tools/orfs/tools/OpenROAD/build_clean/sta
+-- Found BZip2: /usr/lib/x86_64-linux-gnu/libbz2.so (found version "1.0.8")
+-- Looking for BZ2_bzCompressInit
+-- Looking for BZ2_bzCompressInit - found
+-- Found re2: /home/nay/cpup3/tools/ortools/lib/cmake/re2/re2Config.cmake (found version "11.0.0")
+-- Found Clp: /home/nay/cpup3/tools/ortools/lib/cmake/Clp/ClpConfig.cmake (found version "1.17.10")
+-- Found Cbc: /home/nay/cpup3/tools/ortools/lib/cmake/Cbc/CbcConfig.cmake (found version "2.10.12")
+-- Found SCIP: /home/nay/cpup3/tools/ortools/lib/cmake/scip/scip-config.cmake (found version "9.2.2")
+-- Found OpenMP_C: -fopenmp (found version "4.5")
+-- Found OpenMP_CXX: -fopenmp (found version "4.5")
+-- Found OpenMP: TRUE (found version "4.5")
+-- Found OR-Tools: /home/nay/cpup3/tools/ortools/lib/cmake/ortools (version: 9.14.6206)
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+-- QT5 not found. GUI is disabled
+-- Could NOT find VTune (missing: VTune_LIBRARIES VTune_INCLUDE_DIRS) 
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- Found Eigen3: /usr/share/eigen3/cmake/Eigen3Config.cmake (found version "3.4.0")
+-- Tcl Extended disabled
+-- Python3 disabled
+-- 
+-- =========================================================
+--  OpenROAD Configuration Summary 
+-- =========================================================
+--  C++ Standard   : 20
+--  Build Type     : Release
+--  GUI Support    : OFF
+--  Python Bindings: OFF
+--  Tests Enabled  : OFF
+-- =========================================================
+--  Configuration complete.
+-- 
+-- Configuring done (18.5s)
+CMake Warning at src/CMakeLists.txt:294 (add_executable):
+  Cannot generate a safe runtime search path for target openroad because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/nay/cpup3/tools/ortools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+-- Generating done (1.0s)
+-- Build files have been written to: /home/nay/cpup3/tools/orfs/tools/OpenROAD/build_clean

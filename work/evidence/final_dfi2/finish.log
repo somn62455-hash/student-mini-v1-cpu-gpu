@@ -1,0 +1,330 @@
+/home/nay/cpup3/tools/orfs/flow/scripts/flow.sh 5_3_fillcell fillcell
+Running fillcell.tcl, stage 5_3_fillcell
+read_liberty /home/nay/cpup3/tools/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_liberty /home/nay/cpup3/tools/orfs/flow/platforms/sky130ram/sky130_sram_1rw1r_128x256_8/sky130_sram_1rw1r_128x256_8_TT_1p8V_25C.lib
+read_db ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_2_route.odb
+read_sdc ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_1_grt.sdc
+source /home/nay/cpup3/tools/orfs/flow/platforms/sky130hd/setRC.tcl
+filler_placement "sky130_fd_sc_hd__fill_1 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_4 sky130_fd_sc_hd__fill_8"
+[INFO DPL-0001] Placed 1405575 filler instances.
+Took 11 seconds: filler_placement "sky130_fd_sc_hd__fill_1 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_4 sky130_fd_sc_hd__fill_8"
+Design area 10409348 um^2 48% utilization.
+write_db ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_3_fillcell.odb
+Elapsed time: 0:16.51[h:]min:sec. CPU time: user 14.00 sys 3.37 (105%). Peak memory: 2682896KB.
+Log                       Ext     Elapsed/s Peak Memory/MB sha1sum result [0:20)
+5_3_fillcell              .odb           16           2620 30eb9c326b4aaeb9066f
+cp ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_3_fillcell.odb ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_route.odb
+cp ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_1_grt.sdc ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_route.sdc
+/home/nay/cpup3/tools/orfs/flow/scripts/flow.sh 6_1_fill density_fill
+Running density_fill.tcl, stage 6_1_fill
+read_liberty /home/nay/cpup3/tools/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_liberty /home/nay/cpup3/tools/orfs/flow/platforms/sky130ram/sky130_sram_1rw1r_128x256_8/sky130_sram_1rw1r_128x256_8_TT_1p8V_25C.lib
+read_db ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_route.odb
+Took 5 seconds: read_db ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_route.odb
+read_sdc ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_route.sdc
+source /home/nay/cpup3/tools/orfs/flow/platforms/sky130hd/setRC.tcl
+exec cp ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_route.odb ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_1_fill.odb
+Elapsed time: 0:06.08[h:]min:sec. CPU time: user 5.03 sys 1.42 (106%). Peak memory: 1412204KB.
+Log                       Ext     Elapsed/s Peak Memory/MB sha1sum result [0:20)
+6_1_fill                  .odb            6           1379 30eb9c326b4aaeb9066f
+cp ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_route.sdc ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_1_fill.sdc
+/home/nay/cpup3/tools/orfs/flow/scripts/flow.sh 6_report final_report
+Running final_report.tcl, stage 6_report
+read_liberty /home/nay/cpup3/tools/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_liberty /home/nay/cpup3/tools/orfs/flow/platforms/sky130ram/sky130_sram_1rw1r_128x256_8/sky130_sram_1rw1r_128x256_8_TT_1p8V_25C.lib
+read_db ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_1_fill.odb
+Took 5 seconds: read_db ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_1_fill.odb
+read_sdc ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_1_fill.sdc
+source /home/nay/cpup3/tools/orfs/flow/platforms/sky130hd/setRC.tcl
+write_db ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_final.odb
+write_sdc -no_timestamp ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_final.sdc
+Deleted 13 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /home/nay/cpup3/tools/orfs/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation cpu_student_mini_physical_top_asic (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 589230 rc segments
+[INFO RCX-0439] Coupling Cap extraction cpu_student_mini_physical_top_asic ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 9% of 1102141 wires extracted
+[INFO RCX-0442] 26% of 1102141 wires extracted
+[INFO RCX-0442] 34% of 1102141 wires extracted
+[INFO RCX-0442] 41% of 1102141 wires extracted
+[INFO RCX-0442] 47% of 1102141 wires extracted
+[INFO RCX-0442] 54% of 1102141 wires extracted
+[INFO RCX-0442] 62% of 1102141 wires extracted
+[INFO RCX-0442] 67% of 1102141 wires extracted
+[INFO RCX-0442] 76% of 1102141 wires extracted
+[INFO RCX-0442] 84% of 1102141 wires extracted
+[INFO RCX-0442] 90% of 1102141 wires extracted
+[INFO RCX-0442] 100% of 1102141 wires extracted
+[INFO RCX-0045] Extract 93392 nets, 680070 rsegs, 680070 caps, 1378541 ccs
+[INFO RCX-0443] 93392 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 5.63e-01 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.78e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 5.11e-05 V
+Worstcase IR drop: 2.24e-02 V
+Percentage drop  : 1.25 %
+######################################
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1724.240um) - (4820.800um, 1724.720um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1686.160um) - (4820.800um, 1686.640um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1691.600um) - (4820.800um, 1692.080um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1697.040um) - (4820.800um, 1697.520um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1702.480um) - (4820.800um, 1702.960um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1707.920um) - (4820.800um, 1708.400um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1713.360um) - (4820.800um, 1713.840um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1718.800um) - (4820.800um, 1719.280um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1729.680um) - (4820.800um, 1730.160um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1735.120um) - (4820.800um, 1735.600um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1740.560um) - (4820.800um, 1741.040um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1686.215um) - (4809.150um, 1686.585um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1691.655um) - (4809.150um, 1692.025um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1697.095um) - (4809.150um, 1697.465um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1702.535um) - (4809.150um, 1702.905um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1707.975um) - (4809.150um, 1708.345um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1713.415um) - (4809.150um, 1713.785um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1718.855um) - (4809.150um, 1719.225um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1724.295um) - (4809.150um, 1724.665um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1729.735um) - (4809.150um, 1730.105um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1735.175um) - (4809.150um, 1735.545um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1740.615um) - (4809.150um, 1740.985um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1686.235um) - (4809.170um, 1686.565um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1691.675um) - (4809.170um, 1692.005um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1697.115um) - (4809.170um, 1697.445um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1702.555um) - (4809.170um, 1702.885um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1707.995um) - (4809.170um, 1708.325um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1713.435um) - (4809.170um, 1713.765um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1718.875um) - (4809.170um, 1719.205um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1724.315um) - (4809.170um, 1724.645um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1729.755um) - (4809.170um, 1730.085um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1735.195um) - (4809.170um, 1735.525um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1740.635um) - (4809.170um, 1740.965um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.580um, 1686.160um) - (4809.180um, 1741.040um), layer: met4.
+[WARNING PSM-0039] Unconnected instance FILLER_626_10379/VGND at location (4795.040um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_612_10379/VGND at location (4795.500um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_613_10379/VGND at location (4795.500um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_626_10381/VGND at location (4795.730um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_611_10379/VGND at location (4796.420um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_614_10379/VGND at location (4796.420um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_615_10379/VGND at location (4796.420um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_616_10379/VGND at location (4796.420um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_617_10379/VGND at location (4796.420um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_618_10379/VGND at location (4796.420um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_619_10379/VGND at location (4796.420um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_620_10379/VGND at location (4796.420um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_621_10379/VGND at location (4796.420um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_622_10379/VGND at location (4796.420um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_623_10379/VGND at location (4796.420um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_624_10379/VGND at location (4796.420um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance ANTENNA_105/VGND at location (4796.420um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_627_10379/VGND at location (4796.420um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_628_10379/VGND at location (4796.420um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_629_10379/VGND at location (4796.420um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_630_10379/VGND at location (4796.420um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_631_10379/VGND at location (4796.420um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_632_10379/VGND at location (4796.420um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_612_10383/VGND at location (4796.880um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_613_10383/VGND at location (4796.880um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_612_10385/VGND at location (4797.570um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_613_10385/VGND at location (4797.570um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance ANTENNA_4189/VGND at location (4798.260um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance place42100/VGND at location (4798.260um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_617_10387/VGND at location (4798.720um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_623_10387/VGND at location (4799.180um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_624_10387/VGND at location (4799.180um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance clkbuf_2_3_1_sys_clk_regs/VGND at location (4799.180um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_611_10387/VGND at location (4800.100um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_614_10387/VGND at location (4800.100um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_615_10387/VGND at location (4800.100um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_616_10387/VGND at location (4800.100um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_618_10387/VGND at location (4800.100um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_619_10387/VGND at location (4800.100um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_620_10387/VGND at location (4800.100um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_621_10387/VGND at location (4800.100um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_622_10387/VGND at location (4800.100um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_627_10387/VGND at location (4800.100um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_628_10387/VGND at location (4800.100um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_629_10387/VGND at location (4800.100um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_630_10387/VGND at location (4800.100um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_631_10387/VGND at location (4800.100um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_632_10387/VGND at location (4800.100um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_612_10388/VGND at location (4800.560um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_623_10391/VGND at location (4800.560um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_624_10391/VGND at location (4800.560um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance _1869_\[2\]$_DFF_P_/VGND at location (4801.480um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_626_10390/VGND at location (4801.480um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_621_10395/VGND at location (4802.170um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance place40497/VGND at location (4802.860um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_629_10395/VGND at location (4802.860um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_631_10395/VGND at location (4802.860um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance clkload573/VGND at location (4803.550um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_611_10395/VGND at location (4803.780um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_614_10395/VGND at location (4803.780um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_615_10395/VGND at location (4803.780um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_616_10395/VGND at location (4803.780um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_618_10395/VGND at location (4803.780um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_619_10395/VGND at location (4803.780um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_620_10395/VGND at location (4803.780um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_622_10395/VGND at location (4803.780um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_627_10395/VGND at location (4803.780um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_628_10395/VGND at location (4803.780um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_630_10395/VGND at location (4803.780um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_632_10395/VGND at location (4803.780um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_612_10396/VGND at location (4804.240um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_629_10399/VGND at location (4804.240um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_631_10399/VGND at location (4804.240um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_631_10401/VGND at location (4804.930um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_626_10398/VGND at location (4805.160um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance clkbuf_leaf_349_sys_clk_regs/VGND at location (4805.620um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_625_10399/VGND at location (4805.620um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance _1857_\[5\]$_DFF_P_/VGND at location (4806.080um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance place40441/VGND at location (4806.080um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_614_10403/VGND at location (4806.540um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_616_10403/VGND at location (4806.540um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_618_10403/VGND at location (4806.540um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_620_10403/VGND at location (4806.540um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_622_10403/VGND at location (4806.540um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_628_10403/VGND at location (4806.540um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_630_10403/VGND at location (4806.540um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_632_10403/VGND at location (4806.540um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_612_10404/VGND at location (4807.000um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_624_10404/VGND at location (4807.000um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_611_10403/VGND at location (4807.460um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_615_10403/VGND at location (4807.460um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_619_10403/VGND at location (4807.460um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_626_10406/VGND at location (4807.460um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_627_10403/VGND at location (4807.460um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_614_10407/VGND at location (4807.920um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_616_10407/VGND at location (4807.920um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_618_10407/VGND at location (4807.920um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_620_10407/VGND at location (4807.920um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_622_10407/VGND at location (4807.920um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_628_10407/VGND at location (4807.920um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_630_10407/VGND at location (4807.920um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_632_10407/VGND at location (4807.920um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_612_10408/VGND at location (4808.150um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_624_10408/VGND at location (4808.150um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_626_10408/VGND at location (4808.150um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_617_10405/VGND at location (4808.380um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance _37217_/VGND at location (4808.380um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_612_5_158259/VGND at location (4808.610um, 1686.691um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_614_5_158271/VGND at location (4808.610um, 1692.131um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_616_5_158283/VGND at location (4808.610um, 1697.571um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_618_5_158295/VGND at location (4808.610um, 1703.011um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_620_5_158307/VGND at location (4808.610um, 1708.451um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_622_5_158319/VGND at location (4808.610um, 1713.891um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_624_5_158331/VGND at location (4808.610um, 1719.331um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_626_5_158343/VGND at location (4808.610um, 1724.771um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_628_5_158355/VGND at location (4808.610um, 1730.211um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_630_5_158367/VGND at location (4808.610um, 1735.651um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_632_5_158379/VGND at location (4808.610um, 1741.091um).
+[WARNING PSM-0039] Unconnected instance place28605/VGND at location (4808.840um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance place40501/VGND at location (4808.840um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_616_10410/VGND at location (4809.070um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_629_10407/VGND at location (4809.300um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance _37216_/VGND at location (4809.530um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_627_10411/VGND at location (4809.760um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance _37806_/VGND at location (4810.220um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_615_10411/VGND at location (4810.220um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_612_10410/VGND at location (4810.680um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_614_10410/VGND at location (4810.680um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_618_10410/VGND at location (4810.680um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_620_10410/VGND at location (4810.680um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_622_10410/VGND at location (4810.680um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_626_10410/VGND at location (4810.680um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_628_10410/VGND at location (4810.680um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_630_10410/VGND at location (4810.680um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_632_10410/VGND at location (4810.680um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance data_mem_quad3.0.0.storage.storage_186/VGND at location (4810.910um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_611_10411/VGND at location (4811.140um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_619_10411/VGND at location (4811.140um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_623_10413/VGND at location (4811.140um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance ANTENNA_4606/VGND at location (4811.600um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_621_10412/VGND at location (4811.600um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance place39529/VGND at location (4811.600um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_617_10413/VGND at location (4812.060um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance place39484/VGND at location (4812.520um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_623_10417/VGND at location (4812.520um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_614_10418/VGND at location (4812.980um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance place28591/VGND at location (4812.980um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_629_10415/VGND at location (4812.980um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_623_10419/VGND at location (4813.210um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_627_10416/VGND at location (4813.440um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_614_10420/VGND at location (4813.670um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_616_10417/VGND at location (4813.900um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_612_10418/VGND at location (4814.360um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_613_10418/VGND at location (4814.360um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_618_10418/VGND at location (4814.360um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_620_10418/VGND at location (4814.360um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_622_10418/VGND at location (4814.360um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_626_10418/VGND at location (4814.360um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_628_10418/VGND at location (4814.360um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_630_10418/VGND at location (4814.360um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_631_10418/VGND at location (4814.360um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_632_10418/VGND at location (4814.360um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_611_10419/VGND at location (4814.820um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_619_10419/VGND at location (4814.820um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_624_10419/VGND at location (4814.820um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance place42086/VGND at location (4815.280um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_621_10420/VGND at location (4815.280um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_615_10421/VGND at location (4815.740um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_617_10421/VGND at location (4815.740um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_629_10423/VGND at location (4816.660um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_619_10427/VGND at location (4817.120um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance place38912/VGND at location (4817.120um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_627_10424/VGND at location (4817.120um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_616_10425/VGND at location (4817.580um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_619_10429/VGND at location (4817.810um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_612_10426/VGND at location (4818.040um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_613_10426/VGND at location (4818.040um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_618_10426/VGND at location (4818.040um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_620_10426/VGND at location (4818.040um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_622_10426/VGND at location (4818.040um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_626_10426/VGND at location (4818.040um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_628_10426/VGND at location (4818.040um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_630_10426/VGND at location (4818.040um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_631_10426/VGND at location (4818.040um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_632_10426/VGND at location (4818.040um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_611_10427/VGND at location (4818.500um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_614_10427/VGND at location (4818.500um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_615_10429/VGND at location (4818.500um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_617_10429/VGND at location (4818.500um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_624_10427/VGND at location (4818.500um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_625_10427/VGND at location (4818.500um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_621_10428/VGND at location (4818.960um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance place40850/VGND at location (4819.420um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_629_10431/VGND at location (4819.420um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_615_10433/VGND at location (4819.880um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_616_10433/VGND at location (4819.880um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_617_10433/VGND at location (4819.880um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_627_10432/VGND at location (4819.880um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_612_10434/VGND at location (4820.340um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_613_10434/VGND at location (4820.340um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_618_10434/VGND at location (4820.340um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_620_10434/VGND at location (4820.340um, 1708.160um).
+[WARNING PSM-0039] Unconnected instance FILLER_622_10434/VGND at location (4820.340um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance FILLER_626_10434/VGND at location (4820.340um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_628_10434/VGND at location (4820.340um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance FILLER_630_10434/VGND at location (4820.340um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance FILLER_631_10434/VGND at location (4820.340um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_632_10434/VGND at location (4820.340um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance FILLER_611_10435/VGND at location (4820.570um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance FILLER_614_10435/VGND at location (4820.570um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance FILLER_615_10435/VGND at location (4820.570um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_616_10435/VGND at location (4820.570um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance FILLER_617_10435/VGND at location (4820.570um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance FILLER_624_10435/VGND at location (4820.570um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance FILLER_625_10435/VGND at location (4820.570um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance FILLER_629_10435/VGND at location (4820.570um, 1735.360um).
+[ERROR PSM-0069] Check connectivity failed on VSS.
+Error: final_report.tcl, 7 PSM-0069
+Elapsed time: 5:21.65[h:]min:sec. CPU time: user 329.50 sys 21.90 (109%). Peak memory: 5418620KB.
+make[1]: *** [Makefile:686: do-6_report] Error 1
+make: *** [Makefile:686: logs/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_report.log] Error 2

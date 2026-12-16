@@ -1,0 +1,28 @@
+{
+  "status": "DFI_BOUNDARY_RTL_PAYLOAD_MATCH",
+  "records_orig": 1000,
+  "records_dfi": 1000,
+  "payload_diffs": 0,
+  "payload_fields": [
+    "status",
+    "primitive",
+    "bits",
+    "selected"
+  ],
+  "payload_match": true,
+  "complete": true,
+  "replay_cycles": [
+    90682397
+  ],
+  "cycle_delta": {
+    "min": -13,
+    "max": 155,
+    "mean": 37.288,
+    "total": 37288
+  },
+  "dfi_console_sha256": "266309ec3d82558dd4d8684b570d64c53203885dbf9e73fbd9356fc1979eee57",
+  "orig_console_sha256": "fcb96840ce5e6ef7b1c609860cce2043c516b47df9759dbf70bd05530fe99079",
+  "trace_bytes": 72983568,
+  "trace_sha256": "5b418f6c5810e83303a53c4daef9de8276c07071d892f929687506c80ba8a760",
+  "trace_windows": 1001
+}

@@ -1,0 +1,2 @@
+{"work": "/home/nay/cpup3/opt/sources/build/student-mini/cpu-storage/b22c7bd3d75991fcd3af794982b41b2fd3317b7fece37ab65569427ad34a9aab", "stage": "WAITING_FOR_EXECUTED_ROM_RESET_BOUNDARY"}
+{"work": "/home/nay/cpup3/opt/sources/build/student-mini/cpu-storage/b22c7bd3d75991fcd3af794982b41b2fd3317b7fece37ab65569427ad34a9aab", "status": "SYNCHRONOUS_STORAGE_INVENTORY_STAGE_PASS", "reason": "Enabled cache read FFs absorbed without changing storage geometry or INIT; actual SRAM mapping, reset equivalence and physical implementation remain"}

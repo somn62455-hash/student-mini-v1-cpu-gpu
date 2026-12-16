@@ -1,0 +1,14 @@
+export DESIGN_NAME = cpu_student_mini_physical_top_asic
+export PLATFORM    = sky130hd
+export VERILOG_FILES = /home/nay/cpup3/opt/sources/build/student-mini/local-flow/02-rom-banks/mapped_25bank.v /home/nay/cpup3/work_phys/rtl/sram_adapter.v /home/nay/cpup3/work_phys/rtl/sram_macro_bb.v
+export SDC_FILE      = /home/nay/cpup3/work_phys/top/constraint.sdc
+export ADDITIONAL_LEFS = /home/nay/cpup3/tools/orfs/flow/platforms/sky130ram/sky130_sram_1rw1r_128x256_8/sky130_sram_1rw1r_128x256_8.lef
+export ADDITIONAL_LIBS = /home/nay/cpup3/tools/orfs/flow/platforms/sky130ram/sky130_sram_1rw1r_128x256_8/sky130_sram_1rw1r_128x256_8_TT_1p8V_25C.lib
+export ADDITIONAL_GDS  = /home/nay/cpup3/tools/orfs/flow/platforms/sky130ram/sky130_sram_1rw1r_128x256_8/sky130_sram_1rw1r_128x256_8.gds
+export SYNTH_BLACKBOXES = sky130_sram_1rw1r_128x256_8
+export SYNTH_MEMORY_MAX_BITS = 32768
+export CORE_UTILIZATION = 30
+export CORE_ASPECT_RATIO = 1
+export PLACE_DENSITY = 0.30
+export TNS_END_PERCENT = 100
+export NUM_CORES = 4

@@ -1,0 +1,97 @@
+PDNTEST deleted_obstructions 13
+PDNTEST deleted_fillers 1405575
+[INFO PSM-0040] All shapes on net VDD are connected.
+PDNTEST VDD_PASS
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1724.240um) - (4820.800um, 1724.720um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1686.160um) - (4820.800um, 1686.640um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1691.600um) - (4820.800um, 1692.080um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1702.480um) - (4820.800um, 1702.960um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1718.800um) - (4820.800um, 1719.280um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1713.360um) - (4820.800um, 1713.840um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1735.120um) - (4820.800um, 1735.600um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1697.040um) - (4820.800um, 1697.520um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1707.920um) - (4820.800um, 1708.400um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1729.680um) - (4820.800um, 1730.160um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4794.580um, 1740.560um) - (4820.800um, 1741.040um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1686.215um) - (4809.150um, 1686.585um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1691.655um) - (4809.150um, 1692.025um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1697.095um) - (4809.150um, 1697.465um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1702.535um) - (4809.150um, 1702.905um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1707.975um) - (4809.150um, 1708.345um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1713.415um) - (4809.150um, 1713.785um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1718.855um) - (4809.150um, 1719.225um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1724.295um) - (4809.150um, 1724.665um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1729.735um) - (4809.150um, 1730.105um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1735.175um) - (4809.150um, 1735.545um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.610um, 1740.615um) - (4809.150um, 1740.985um), layer: met2.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1686.235um) - (4809.170um, 1686.565um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1691.675um) - (4809.170um, 1692.005um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1697.115um) - (4809.170um, 1697.445um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1702.555um) - (4809.170um, 1702.885um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1707.995um) - (4809.170um, 1708.325um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1713.435um) - (4809.170um, 1713.765um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1718.875um) - (4809.170um, 1719.205um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1724.315um) - (4809.170um, 1724.645um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1729.755um) - (4809.170um, 1730.085um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1735.195um) - (4809.170um, 1735.525um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.590um, 1740.635um) - (4809.170um, 1740.965um), layer: met3.
+[WARNING PSM-0038] Unconnected shape on net VSS at (4807.580um, 1686.160um) - (4809.180um, 1741.040um), layer: met4.
+[WARNING PSM-0039] Unconnected instance ANTENNA_105/VGND at location (4796.420um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance ANTENNA_4189/VGND at location (4798.260um, 1686.400um).
+[WARNING PSM-0039] Unconnected instance place42100/VGND at location (4798.260um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance clkbuf_2_3_1_sys_clk_regs/VGND at location (4799.180um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance _1869_\[2\]$_DFF_P_/VGND at location (4801.480um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance place40497/VGND at location (4802.860um, 1702.720um).
+[WARNING PSM-0039] Unconnected instance clkload573/VGND at location (4803.550um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance clkbuf_leaf_349_sys_clk_regs/VGND at location (4805.620um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance _1857_\[5\]$_DFF_P_/VGND at location (4806.080um, 1713.600um).
+[WARNING PSM-0039] Unconnected instance place40441/VGND at location (4806.080um, 1735.360um).
+[WARNING PSM-0039] Unconnected instance _37217_/VGND at location (4808.380um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_612_5_158259/VGND at location (4808.610um, 1686.691um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_614_5_158271/VGND at location (4808.610um, 1692.131um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_616_5_158283/VGND at location (4808.610um, 1697.571um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_618_5_158295/VGND at location (4808.610um, 1703.011um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_620_5_158307/VGND at location (4808.610um, 1708.451um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_622_5_158319/VGND at location (4808.610um, 1713.891um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_624_5_158331/VGND at location (4808.610um, 1719.331um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_626_5_158343/VGND at location (4808.610um, 1724.771um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_628_5_158355/VGND at location (4808.610um, 1730.211um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_630_5_158367/VGND at location (4808.610um, 1735.651um).
+[WARNING PSM-0039] Unconnected instance TAP_TAPCELL_ROW_632_5_158379/VGND at location (4808.610um, 1741.091um).
+[WARNING PSM-0039] Unconnected instance place28605/VGND at location (4808.840um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance place40501/VGND at location (4808.840um, 1740.800um).
+[WARNING PSM-0039] Unconnected instance _37216_/VGND at location (4809.530um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance _37806_/VGND at location (4810.220um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance data_mem_quad3.0.0.storage.storage_186/VGND at location (4810.910um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance ANTENNA_4606/VGND at location (4811.600um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance place39529/VGND at location (4811.600um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance place39484/VGND at location (4812.520um, 1697.280um).
+[WARNING PSM-0039] Unconnected instance place28591/VGND at location (4812.980um, 1724.480um).
+[WARNING PSM-0039] Unconnected instance place42086/VGND at location (4815.280um, 1691.840um).
+[WARNING PSM-0039] Unconnected instance place38912/VGND at location (4817.120um, 1719.040um).
+[WARNING PSM-0039] Unconnected instance place40850/VGND at location (4819.420um, 1708.160um).
+[ERROR PSM-0069] Check connectivity failed on VSS.
+PDNTEST VSS_FAIL PSM-0069
+	Command being timed: "/home/soclab/.local/bin/openroad -exit -no_splash /mnt/d/student-mini-v1-cpu-gpu/work_scripts/test_pdn_clean.tcl"
+	User time (seconds): 32.09
+	System time (seconds): 1.66
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1622356
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 402904
+	Voluntary context switches: 151
+	Involuntary context switches: 59
+	Swaps: 0
+	File system inputs: 1
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,11 @@
+{
+	"finish__design_powergrid__voltage__worst__net:VDD__corner:default": 1.77759,
+	"finish__design_powergrid__voltage__average__net:VDD__corner:default": 1.79995,
+	"finish__design_powergrid__drop__average__net:VDD__corner:default": 5.10738e-05,
+	"finish__design_powergrid__drop__worst__net:VDD__corner:default": 0.0224112,
+	"finish__flow__warnings__count": 250,
+	"finish__flow__errors__count": 1,
+	"finish__flow__warnings__count:PSM-0038": 34,
+	"finish__flow__warnings__count:PSM-0039": 216,
+	"finish__flow__warnings__type_count": 2
+}

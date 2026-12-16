@@ -1,0 +1,161 @@
+{
+  "status": "CPU_SRAM_MAPPING_STRUCTURE_STAGE_PASS",
+  "formal_baseline": false,
+  "physical_evidence_complete": false,
+  "whole_core_equivalence": false,
+  "physical_flow_ready": false,
+  "bindings": {
+    "/home/nay/cpup3/opt/sources/scripts/map_student_mini_cpu_storage.py": "5652d17bd769344af8853e26c3f436d1b65fbfa825483661a2956bb9a0c50285",
+    "/home/nay/cpup3/opt/sources/scripts/student_mini.py": "dffa0df9b7ef44969261b607a1a0ec713a73d286017dd5cd9f6b43944b5f1bfb",
+    "/home/nay/cpup3/opt/sources/scripts/prepare_student_mini_cpu_reset_boundary.py": "1aab360600a6bea36cc2a358cdc8e1cff11153d8425190c6876cd3537369aa64",
+    "/home/nay/cpup3/opt/sources/scripts/retry_student_mini_route.py": "2b457d2fe20a90a9461ec3dc516adb579646bbbc4fd96d714144c7094b8fa9c0",
+    "/home/soclab/tools/oss-cad-suite/bin/yosys": "30aa795bec7533dac08bad56309edb6ac70dd33f017c28082d3c1dae1012112f",
+    "/home/soclab/tools/oss-cad-suite/libexec/yosys": "30aa795bec7533dac08bad56309edb6ac70dd33f017c28082d3c1dae1012112f",
+    "/home/nay/cpup3/opt/sources/build/openram/vortex-banked/vortex_sp_32x1024_w4/vortex_sp_32x1024_w4.v": "4f369dc5d041ca0ffdb276ad009af5b703312ca110826951667321aa0b69cb95",
+    "/home/nay/cpup3/opt/sources/integration/student-mini/cpu_sram_library.txt": "f1b4b4afeffed372cca8822fdb21f172b2503eb983d2142c0fdfa89d7b8ed11a",
+    "/home/nay/cpup3/opt/sources/integration/student-mini/cpu_sram_map.sv": "1c0c4abdb0984f825da45cdc1a180476dcaf1a6b1789a5bdc975a51ac10e8df2",
+    "/home/nay/cpup3/opt/sources/integration/student-mini/cpu_sram_32x1024.sv": "a6ca32eb4123860bfe7b51b5bf6803d78b975e30fa721f1ea41a142a72af2a1b",
+    "/home/nay/cpup3/opt/sources/scripts/prepare_student_mini_cpu_storage.py": "5a3d4edb6588c31bae0bf8f4093a14adf2a058b4c09bfd8d1da3c8ebea023446",
+    "/home/nay/cpup3/opt/sources/tests/rtl/student_mini_enabled_memory.sv": "f5ce0e9e3586db51aea94bfdcb20837a8b498d63c0ec32d95b5db5671df9c551",
+    "/home/nay/cpup3/opt/sources/tests/test_student_mini_cpu_memory_enable.py": "a35b1e5d86ab4d6261c6a9ce1e3276c82d4684c3a6b66b53f9bfe41ce9dab1c4",
+    "/home/nay/cpup3/opt/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v": "f74417c861b32b918c1eb7347bb6465f2aec49b63f44aeac54cf33953a44bae1",
+    "/home/nay/cpup3/opt/sources/shared/rtl/course_csr.sv": "11be8320df1fc30f4c50981339137c5ba8ba06fc800d8dfd86eb20d7df4ff748",
+    "/home/nay/cpup3/opt/sources/shared/rtl/litex_wishbone_csr_bridge.sv": "cd68949a826b3ecc29c10e108fe8e2fa7ca26f3eb6fb2079f75c52c9ae8246b5",
+    "/home/nay/cpup3/opt/sources/shared/rtl/litex_descriptor_engine.sv": "7b10ac5626ae2da580be2f972926957520badd02162cc856adfffa7e03ea6c54",
+    "/home/nay/cpup3/opt/sources/shared/rtl/litex_native_dma_bridge.sv": "1a1c5df084a6b2098e6d4b9c40603481648a51ec515f87bb3327796143a29a68",
+    "/home/nay/cpup3/opt/sources/exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv": "dd757adb90ef1324fed153d9e70ec804f27d155bd767750f36c3b150287a7c3d",
+    "/home/nay/cpup3/opt/sources/shared/rtl/student_mini_native_dma_bridge.sv": "2bec75369ddc5bf3c6f5a0fbafbda6d58bd4e2d71d5d2cd9f977a65a669e3f97",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim.v": "3a3a33b7e597db106ecb62a1d333ff9b948c10dbb061cf15cd61a2b64199b535",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_mem_1.init": "32271c1643ede0c0fb73c3d16daa4502ae58380926bd0c92c61735dfee8cecf2",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_mem_4.init": "9c20e75a3c9e47ba6dc0011c0805dcde04614926dd6ee6325a9465b012e326d9",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_rom.init": "d07338dcef351668e5ff471c6c439486786edc9d611cdc6abb38f8d2ae812900",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_mem_3.init": "851946906ee1bcd471e20f9ef18cf709a83da96f6dd10f2bd60ee84ca85fb1a7",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_mem.init": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_sram.init": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_mem_2.init": "4950cd5f068e04b928ba48446a14bb3cd09b9012fbc0600032fa4597884440e2",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/build_sim.sh": "55edcaf92be51139f3c324272dc86ed6f7e946896b09e6249f2f9d4ceb3edab8",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/inputs.json": "cd9fc10dedcb1fcb75918d543501392adc9e98275be10b45b67ef4a4243ae4cb",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/completion.json": "3d984bb6fb872ae634dc0b56bd01a13b203cc9d712555d416036b2e864873dfd",
+    "/home/nay/cpup3/opt/sources/scripts/export_student_mini_cpu_boundary.py": "489eb2413e638f33fccfbae8ade75af10848c85756eebed796ccf8a2daacb24a",
+    "/usr/bin/yosys": "30aa795bec7533dac08bad56309edb6ac70dd33f017c28082d3c1dae1012112f",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu-boundary/3ad541a60b3a2e2ad966697eaf76da3cb655f318e2a86e945a3256a1c8d838a4/completion.json": "56d60e933d81dc7c1fa15c9dfd04bb325c13a50a5d983c241937fe28e2f447dc",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu-boundary/3ad541a60b3a2e2ad966697eaf76da3cb655f318e2a86e945a3256a1c8d838a4/boundary.v": "d006b080a3caad3a23ac1af072d2079ad35a9a3a679eaa91ff5bafbb94962bc2",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu-reset-boundary/d7876559efd0dc09e5dfe9ec5dba3da063eee5bf94e4b7d443b5275e39c21d6a/completion.json": "9f6713514ad2f1fce92df4f50b38bb84f94f319621c2ccd6492e11dfd0681a02",
+    "/home/nay/cpup3/opt/sources/build/student-mini/local-connectors/reset-continuation/completion.json": "98f0f3b024f12ae60640a135c19068db0f4971055c6a1dc3d868d34232faf505",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu-reset-boundary/d7876559efd0dc09e5dfe9ec5dba3da063eee5bf94e4b7d443b5275e39c21d6a/cpu-asic.v": "7ae7c527409ed680a8ed1097f4c1ccb68a788896743d489845c6a57c3ef3c39b",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu-reset-boundary/d7876559efd0dc09e5dfe9ec5dba3da063eee5bf94e4b7d443b5275e39c21d6a/memories.json": "ed6ceb5318239664960f286aa663c5f34e2f9379a5f501abe03c61af1e63101d",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu-storage/b22c7bd3d75991fcd3af794982b41b2fd3317b7fece37ab65569427ad34a9aab/storage.ys": "8792e5b57409cf790b9e8f3bd02f38bee8e4e4376ca941e6ff5e2c7455ffaebe",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu-storage/b22c7bd3d75991fcd3af794982b41b2fd3317b7fece37ab65569427ad34a9aab/completion.json": "f4e310057fc419abb4b38eb1cea3b26023dcac8a1cbca907388b93708244ab0a",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu-storage/b22c7bd3d75991fcd3af794982b41b2fd3317b7fece37ab65569427ad34a9aab/memories.json": "dbf9823540a603ab15b547f1d934dd87e5d9b107abb54597aac58e0a5442d163",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu-storage/b22c7bd3d75991fcd3af794982b41b2fd3317b7fece37ab65569427ad34a9aab/storage.il": "aa41baa2c0a7d0f5a0f7067c3ece835675771a70e2e344e447fbe0e5dc03fdb9",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu-macro-mapping/85c295380a18f0e0de8b3abb3b015e17555b08d9d16ba7d2582b639542e0dccc/mapping.ys": "028a0a2842c2bd317e25e2bd5380437d6020ebafe2df540c593353f793e5a361"
+  },
+  "parent": "/home/nay/cpup3/opt/sources/build/student-mini/cpu-storage/b22c7bd3d75991fcd3af794982b41b2fd3317b7fece37ab65569427ad34a9aab",
+  "collision_contract": "SRAM same-address read/write is indeterminate; no wrtrans guarantee declared",
+  "macro_instances": [
+    "VexRiscv.IBusCachedPlugin_cache.banks_0.0.0",
+    "VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0",
+    "VexRiscv.RegFilePlugin_regFile.0.0",
+    "VexRiscv.RegFilePlugin_regFile.1.0",
+    "VexRiscv.dataCache_1.ways_0_data_symbol0.0.0",
+    "VexRiscv.dataCache_1.ways_0_data_symbol1.0.0",
+    "VexRiscv.dataCache_1.ways_0_data_symbol2.0.0",
+    "VexRiscv.dataCache_1.ways_0_data_symbol3.0.0",
+    "VexRiscv.dataCache_1.ways_0_tags.0.0",
+    "data_mem_grain0.0.0",
+    "data_mem_grain1.0.0",
+    "data_mem_grain10.0.0",
+    "data_mem_grain11.0.0",
+    "data_mem_grain12.0.0",
+    "data_mem_grain13.0.0",
+    "data_mem_grain14.0.0",
+    "data_mem_grain15.0.0",
+    "data_mem_grain2.0.0",
+    "data_mem_grain3.0.0",
+    "data_mem_grain4.0.0",
+    "data_mem_grain5.0.0",
+    "data_mem_grain6.0.0",
+    "data_mem_grain7.0.0",
+    "data_mem_grain8.0.0",
+    "data_mem_grain9.0.0",
+    "sram.0.0",
+    "sram.0.1",
+    "storage.0.0",
+    "storage_1.0.0",
+    "tag_mem.0.0"
+  ],
+  "macro_count": 30,
+  "remaining_logic_memories": [
+    {
+      "name": "mem",
+      "width": 8,
+      "depth": 17,
+      "write_ports": 0
+    },
+    {
+      "name": "rom",
+      "width": 32,
+      "depth": 10882,
+      "write_ports": 0
+    },
+    {
+      "name": "storage_2",
+      "width": 25,
+      "depth": 8,
+      "write_ports": 1
+    },
+    {
+      "name": "storage_3",
+      "width": 25,
+      "depth": 8,
+      "write_ports": 1
+    },
+    {
+      "name": "storage_4",
+      "width": 25,
+      "depth": 8,
+      "write_ports": 1
+    },
+    {
+      "name": "storage_5",
+      "width": 25,
+      "depth": 8,
+      "write_ports": 1
+    },
+    {
+      "name": "storage_6",
+      "width": 130,
+      "depth": 3,
+      "write_ports": 1
+    },
+    {
+      "name": "storage_7",
+      "width": 38,
+      "depth": 3,
+      "write_ports": 1
+    }
+  ],
+  "executed_roms": [
+    {
+      "name": "mem",
+      "width": 8,
+      "depth": 17,
+      "init_bits_sha256": "cb6043da140c7ee8db5d1212abc17fe6a1429d48f7dd995ba58c22e30bbaebb8"
+    },
+    {
+      "name": "rom",
+      "width": 32,
+      "depth": 10882,
+      "init_bits_sha256": "84ffcb1510aa022ee24b4b3d2c5eb8cf296502e9897cb0cb9934ae8f2d144acc"
+    }
+  ],
+  "reason": "Real CPU memories structurally mapped with ROM contents retained; full-core replay, reset/DFI equivalence and all physical gates remain mandatory",
+  "elapsed_seconds": 10.18818460699913,
+  "artifacts": {
+    "mapped.json": "9ecfaa8d2925b9fdf446bf4e998f6f473c54803e7fba2866bff8bc732674d970",
+    "mapping.ys": "028a0a2842c2bd317e25e2bd5380437d6020ebafe2df540c593353f793e5a361",
+    "yosys.log": "47c38c371b2cd4b2387af231a2b3936f2e59754d7cccdac9e8c6e593fc2fec81",
+    "mapped.v": "b66c8cdee0b4ea1aae585cfa9c5aeccd33b4914da22aff23b36072dbe67e49a1",
+    "heartbeat.json": "48f853d3cb01f6f73ebcf980b952d0e9cee07180d2d679d43bb27e9a4a5e80e7"
+  }
+}

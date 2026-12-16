@@ -1,0 +1,45 @@
+{
+  "variant": "hierflat_dfi2",
+  "passes": [
+    {
+      "eco_pass": 0,
+      "timing": {
+        "wns_ns": -0.5717666502094603,
+        "tns_ns": -10.386239717807944,
+        "hold_wns_ns": 0.20453239680837518,
+        "r2r_wns_ns": -0.571767,
+        "log": "eco-timing-base.log",
+        "peak_rss_bytes": 1200238592
+      },
+      "accepted": true
+    },
+    {
+      "eco_pass": 1,
+      "accepted": false,
+      "repair_log": "eco1-repair.log",
+      "repair_peak_rss_bytes": 3033423872,
+      "changed_instances": 212,
+      "dropped_routes": 150,
+      "before": [
+        "STUDENT_MINI_ECO_BEFORE wns=-0.7943308458045615 tns=-36.09867706930867 hold=-0.06591083421161228"
+      ],
+      "repaired": [
+        "STUDENT_MINI_ECO_REPAIRED wns=-0.35895376576003263 tns=-14.220880875397556 hold=0.020402569100560562"
+      ],
+      "dont_touch_nets": [],
+      "skewed_flops": 104,
+      "drt_log": "eco1-drt.log",
+      "drt_peak_rss_bytes": 5467090944,
+      "drc": 0,
+      "timing": {
+        "wns_ns": -0.6311840118109969,
+        "tns_ns": -6.5865856855166625,
+        "hold_wns_ns": 0.20265678597752754,
+        "r2r_wns_ns": -0.631184,
+        "log": "eco-timing-1.log",
+        "peak_rss_bytes": 1204834304
+      }
+    }
+  ],
+  "status": "PASS_REJECTED_NO_IMPROVEMENT pass 1"
+}

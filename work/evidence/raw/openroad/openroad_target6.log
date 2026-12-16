@@ -1,0 +1,148 @@
+[  0%] Built target lodepng
+[  0%] Built target stb_truetype
+[  0%] Built target fmt
+[  0%] Built target cli_completer
+[  0%] Built target lefzlib
+[  0%] Built target defzlib
+[  0%] Built target lef
+[  1%] Built target def
+[  1%] Built target linenoise
+[  1%] Built target Munkres
+[  3%] Built target utl_lib
+[ 10%] Built target OpenSTA
+[ 10%] Generating messages.checked
+[ 10%] Built target dst_lib
+[ 15%] Built target slang_slang
+[ 15%] Generating messages.checked
+[ 15%] Generating messages.checked
+[ 15%] Built target ppl_messages
+[ 15%] Built target utl_messages
+[ 15%] Built target dst_messages
+[ 15%] Generating messages.checked
+[ 15%] Built target utl
+[ 15%] Built target dst
+[ 15%] Built target openroad_messages
+[ 65%] Built target libabc
+[ 65%] Built target syn_ir
+[ 65%] Built target slang_frontend
+[ 71%] Built target db
+[ 71%] Built target gdsout
+[ 71%] Built target defout
+[ 71%] Built target defin
+[ 71%] Built target cdl
+[ 71%] Built target lefout
+[ 71%] Built target gdsin
+[ 72%] Built target dbSta_lib
+[ 72%] Generating messages.checked
+[ 74%] Built target syn_elab
+[ 74%] Built target lefin
+[ 74%] Built target odb_swig_common
+[ 74%] Built target 3dblox
+[ 74%] Built target dbSta_messages
+[ 74%] Generating messages.checked
+[ 74%] Built target odb_messages
+[ 74%] Built target odbtcl
+[ 74%] Built target stt_lib
+[ 74%] Built target dbSta
+[ 75%] Built target gui_core
+[ 75%] Built target ant_lib
+[ 75%] Built target CUGR
+[ 75%] Generating messages.checked
+[ 75%] Built target exa_lib
+[ 75%] Built target tap
+[ 75%] Built target stt_messages
+[ 75%] Generating messages.checked
+[ 77%] Built target dpl_lib
+[ 78%] Built target rcx_lib
+[ 78%] Built target dft_utils_scan_pin_lib
+[ 78%] Built target dft_config_lib
+[ 78%] Built target dft_utils_lib
+[ 78%] Built target ant_messages
+[ 78%] Built target mpl_snapper
+[ 78%] Built target mpl_pusher
+[ 78%] Built target par_lib
+[ 78%] Built target ord
+[ 78%] Built target upf_lib
+[ 78%] Built target gui
+[ 83%] Built target drt_lib
+[ 83%] Built target web
+[ 83%] Built target est_lib
+[ 83%] Generating messages.checked
+[ 83%] Generating messages.checked
+[ 83%] Built target fin
+[ 83%] Built target ppl
+[ 83%] Built target exa_messages
+[ 83%] Built target dpl_messages
+[ 84%] Built target pdn
+[ 84%] Generating messages.checked
+[ 84%] Generating messages.checked
+[ 84%] Built target dft_clock_domain_lib
+[ 84%] Built target upf
+[ 84%] Built target dft_replace_lib
+[ 84%] Built target mpl_lib
+[ 84%] Built target par
+[ 84%] Built target rcx_messages
+[ 84%] Built target ifp
+[ 84%] Built target drt_messages
+[ 84%] Built target stt
+[ 86%] Built target pad
+[ 86%] Built target FastRoute4.1
+[ 86%] Built target dpl
+[ 87%] Built target exa
+[ 87%] Built target rcx
+[ 87%] Built target dft_base_scan_cell_lib
+[ 87%] Built target dft_clock_domain_hash_lib
+[ 87%] Built target dft_cells_lib
+[ 87%] Built target drt
+[ 89%] Built target mpl
+[ 89%] Built target grt_lib
+[ 90%] Built target dft_architect_lib
+[ 90%] Built target dft_stitch_lib
+[ 90%] Generating messages.checked
+[ 90%] Built target dft_messages
+[ 90%] Built target dft
+[ 92%] Built target rsz_lib
+[ 92%] Generating messages.checked
+[ 92%] Generating messages.checked
+[ 92%] Generating messages.checked
+[ 93%] Built target gpl_lib
+[ 93%] Built target est_messages
+[ 93%] Built target rsz_messages
+[ 93%] Built target grt_messages
+[ 93%] Built target cut
+[ 93%] Built target ant
+[ 95%] Built target cts_lib
+[ 95%] Built target est
+[ 95%] Built target psm
+[ 96%] Built target syn_flow
+[ 96%] Generating messages.checked
+[ 96%] Built target cgt
+[ 96%] Built target grt
+[ 96%] Built target rmp_lib
+[ 96%] Built target syn_lib
+[ 98%] Built target rsz
+[ 98%] Built target rmp
+[ 98%] Built target cts_messages
+[ 98%] Generating messages.checked
+[ 98%] Built target gpl
+[100%] Built target ram
+[100%] Built target cts
+[100%] Built target syn_messages
+[100%] Built target syn
+[100%] Linking CXX executable ../bin/openroad
+/usr/bin/x86_64-linux-gnu-ld.bfd: warning: libbz2.so.1, needed by /home/nay/cpup3/tools/ortools/lib/libortools.so.9.14.6206, may conflict with libbz2.so.1.0
+/usr/bin/x86_64-linux-gnu-ld.bfd: warning: libabsl_hash.so.2505.0.0, needed by /home/nay/cpup3/tools/ortools/lib/libortools.so.9.14.6206, may conflict with libabsl_hash.so.20260107
+/usr/bin/x86_64-linux-gnu-ld.bfd: CMakeFiles/openroad.dir/Design.cc.o: in function `void utl::Logger::log<>(utl::ToolId, spdlog::level::level_enum, int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)':
+Design.cc:(.text._ZN3utl6Logger3logIJEEEvNS_6ToolIdEN6spdlog5level10level_enumEiRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpRKT_[_ZN3utl6Logger3logIJEEEvNS_6ToolIdEN6spdlog5level10level_enumEiRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpRKT_]+0x201): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: Design.cc:(.text._ZN3utl6Logger3logIJEEEvNS_6ToolIdEN6spdlog5level10level_enumEiRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpRKT_[_ZN3utl6Logger3logIJEEEvNS_6ToolIdEN6spdlog5level10level_enumEiRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpRKT_]+0x7e2): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: CMakeFiles/openroad.dir/OpenRoad.cc.o: in function `ord::OpenRoad::setThreadCount(int, bool)':
+OpenRoad.cc:(.text+0x4d74): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: OpenRoad.cc:(.text+0x4ea3): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: CMakeFiles/openroad.dir/OpenRoad.cc.o: in function `void utl::Logger::log<char const*>(utl::ToolId, spdlog::level::level_enum, int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const* const&)':
+OpenRoad.cc:(.text._ZN3utl6Logger3logIJPKcEEEvNS_6ToolIdEN6spdlog5level10level_enumEiRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpRKT_[_ZN3utl6Logger3logIJPKcEEEvNS_6ToolIdEN6spdlog5level10level_enumEiRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpRKT_]+0x1e6): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: CMakeFiles/openroad.dir/OpenRoad.cc.o:OpenRoad.cc:(.text._ZN3utl6Logger3logIJPKcEEEvNS_6ToolIdEN6spdlog5level10level_enumEiRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpRKT_[_ZN3utl6Logger3logIJPKcEEEvNS_6ToolIdEN6spdlog5level10level_enumEiRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpRKT_]+0x7c8): more undefined references to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)' follow
+collect2: error: ld returned 1 exit status
+gmake[3]: *** [src/CMakeFiles/openroad.dir/build.make:438: bin/openroad] Error 1
+gmake[2]: *** [CMakeFiles/Makefile2:3071: src/CMakeFiles/openroad.dir/all] Error 2
+gmake[1]: *** [CMakeFiles/Makefile2:3078: src/CMakeFiles/openroad.dir/rule] Error 2
+gmake: *** [Makefile:312: openroad] Error 2

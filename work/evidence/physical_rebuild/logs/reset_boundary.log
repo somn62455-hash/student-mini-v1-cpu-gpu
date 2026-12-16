@@ -1,0 +1,2 @@
+{"work": "/home/nay/cpup3/opt/sources/build/student-mini/cpu-reset-boundary/d7876559efd0dc09e5dfe9ec5dba3da063eee5bf94e4b7d443b5275e39c21d6a", "stage": "WAITING_FOR_SERIAL_QUEUE"}
+{"work": "/home/nay/cpup3/opt/sources/build/student-mini/cpu-reset-boundary/d7876559efd0dc09e5dfe9ec5dba3da063eee5bf94e4b7d443b5275e39c21d6a", "boundary_complete": true, "reason": "External reset entry elaborates and storage semantics inventoried; same-ROM full session, reset/DFI equivalence, SRAM mapping and physical signoff remain required"}

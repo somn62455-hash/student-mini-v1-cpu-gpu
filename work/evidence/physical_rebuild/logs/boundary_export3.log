@@ -1,0 +1,2 @@
+{"work": "/home/nay/cpup3/opt/sources/build/student-mini/cpu-boundary/3ad541a60b3a2e2ad966697eaf76da3cb655f318e2a86e945a3256a1c8d838a4", "status": "WAITING_FOR_SERIAL_QUEUE"}
+{"work": "/home/nay/cpup3/opt/sources/build/student-mini/cpu-boundary/3ad541a60b3a2e2ad966697eaf76da3cb655f318e2a86e945a3256a1c8d838a4", "complete": true, "reason": "Actual on-chip source boundary extracted; DFI replay/equivalence, ASIC reset semantics, mapped memories and routed power remain unqualified"}

@@ -1,0 +1,32 @@
+{"work": "/home/nay/cpup3/abl/sources/build/student-mini/cpu/87c2206d6ad1c9ce6490340dc569d80ba4ef4f9053fd517efa1138a720a16fd3", "status": "BUILDING", "count": 1000}
+{
+  "work": "/home/nay/cpup3/abl/sources/build/student-mini/cpu/87c2206d6ad1c9ce6490340dc569d80ba4ef4f9053fd517efa1138a720a16fd3",
+  "status": "HOLD",
+  "formal_baseline": false,
+  "input_sha256": "87c2206d6ad1c9ce6490340dc569d80ba4ef4f9053fd517efa1138a720a16fd3",
+  "records_expected": 1000,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "aggregate_8gib_cap_validated": false,
+  "resource_limits": {
+    "memory.max": "max",
+    "memory.swap.max": "max",
+    "cpu.max": "max 100000"
+  },
+  "build_seconds": 94.44422770699975,
+  "target_run_complete": true,
+  "reason": "Target transcript collected; strict output join, adapter fault/protocol and remaining release gates still required",
+  "elapsed_seconds": 263.393221411,
+  "artifacts": {
+    "inputs.json": "6037c3614058e0b3ac1d229ee5c484c42a4fdaf6e3c79837a439eeaf8db5dec5",
+    "console.log": "0ed3bcda7a34c39990461737821d474b576d05fe741450550acdcf7a954e5d52",
+    "build.log": "9196994532d45bb445791217811f10c84851426b8fd7eafbb6fd92fe335d8490",
+    "inputs.bin": "baafeaeb6b75e03a6df72a6841d043140154d74bfcbede6011eaf69948c83bf6",
+    "soc/software/bios/bios.bin": "39e92afb6da8daea2c1dd7eef2ba407adb2de891d301e82e76cdde5b05f3109f",
+    "soc/gateware/obj_dir/Vsim": "6ff7dd9443868566066617578e0aa5edd84e3ddc3409a39be2ca83fdddfd494a",
+    "soc/gateware/sim.v": "b467e14e4618e3a351abe5f7df817af8fd6e4118437071d5393f1f973d16241f",
+    "soc/csr.csv": "3d246dbe16b2ca8ac394c51126c5a63bd3f8b380504657c899856965b5aceb59"
+  }
+}

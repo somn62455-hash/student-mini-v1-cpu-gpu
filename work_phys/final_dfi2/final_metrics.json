@@ -1,0 +1,123 @@
+{
+  "timing": {
+    "setup_wns_ns": 0.021784352716088543,
+    "setup_tns_ns": 0.0,
+    "hold_wns_ns": 0.20236257686768105
+  },
+  "design_area_um2": 10409348.0,
+  "utilization_pct": 48.0,
+  "cell_usage": {
+    "Macro": {
+      "count": 13,
+      "area_um2": 9387421.64
+    },
+    "Fill cell": {
+      "count": 1405575,
+      "area_um2": 11014966.73
+    },
+    "Tap cell": {
+      "count": 160912,
+      "area_um2": 201333.09
+    },
+    "Antenna cell": {
+      "count": 5983,
+      "area_um2": 14971.86
+    },
+    "Buffer": {
+      "count": 78,
+      "area_um2": 874.59
+    },
+    "Clock buffer": {
+      "count": 1934,
+      "area_um2": 41230.79
+    },
+    "Timing Repair Buffer": {
+      "count": 18470,
+      "area_um2": 174224.6
+    },
+    "Inverter": {
+      "count": 874,
+      "area_um2": 3430.79
+    },
+    "Clock inverter": {
+      "count": 312,
+      "area_um2": 3081.71
+    },
+    "Sequential cell": {
+      "count": 7168,
+      "area_um2": 176923.43
+    },
+    "Multi-Input combinational cell": {
+      "count": 59976,
+      "area_um2": 405855.5
+    },
+    "Total": {
+      "count": 1661295,
+      "area_um2": 21424314.73
+    }
+  },
+  "vectorless_power": {
+    "Sequential": {
+      "internal_w": 0.0309,
+      "switching_w": 0.000935,
+      "leakage_w": 6.6e-08,
+      "total_w": 0.0319
+    },
+    "Combinational": {
+      "internal_w": 0.00224,
+      "switching_w": 0.00464,
+      "leakage_w": 2.31e-07,
+      "total_w": 0.00688
+    },
+    "Clock": {
+      "internal_w": 0.0304,
+      "switching_w": 0.0276,
+      "leakage_w": 2.19e-08,
+      "total_w": 0.058
+    },
+    "Macro": {
+      "internal_w": 0.466,
+      "switching_w": 0.0,
+      "leakage_w": 0.000519,
+      "total_w": 0.466
+    },
+    "Pad": {
+      "internal_w": 0.0,
+      "switching_w": 0.0,
+      "leakage_w": 0.0,
+      "total_w": 0.0
+    },
+    "Total": {
+      "internal_w": 0.529,
+      "switching_w": 0.0332,
+      "leakage_w": 0.000519,
+      "total_w": 0.563
+    }
+  },
+  "macros": [
+    "PLATFORM_AUDIT_MACROS macros=13 supply_ok=26 supply_bad=0 signals=5473 unrouted=0"
+  ],
+  "pdn": [
+    "PLATFORM_AUDIT_PDN net=VDD status=FAIL detail=PSM-0069",
+    "PLATFORM_AUDIT_PDN net=VSS status=FAIL detail=PSM-0069"
+  ],
+  "antenna": [
+    "PLATFORM_AUDIT_ANTENNA nets=0"
+  ],
+  "route_drc_report_bytes": 0,
+  "route_antenna_report_bytes": 0,
+  "wirelength_um": 14819231,
+  "wirelength_by_layer_um": {
+    "met1": 7648198,
+    "met2": 4326508,
+    "met3": 2142216,
+    "met4": 605166,
+    "met5": 97142
+  },
+  "vias": 895338,
+  "6_final_v_bytes": 15153005,
+  "6_final_sdc_bytes": 39690,
+  "6_final_def_bytes": 274193806,
+  "6_final_odb_bytes": 674028823,
+  "6_final_spef_bytes": 193256512
+}

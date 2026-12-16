@@ -1,0 +1,11 @@
+{
+  "records": 1000,
+  "complete": true,
+  "records_equal_to_opt1000": true,
+  "cosim_console_sha256": "73d89aeae56b3ae776d3b74a74240faccef6209830808e2a340678967bb6c777",
+  "trace_sha256": "f71ef91be4e0a792952d52b88a0b0794f593a0e12fa2c1e2d38fa7f051fbe0d0",
+  "trace_bytes": 72976478,
+  "replay_cycles": [
+    90645109
+  ]
+}

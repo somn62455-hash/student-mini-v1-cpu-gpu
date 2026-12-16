@@ -1,0 +1,2 @@
+{"work": "/home/nay/cpup3/opt/sources/build/student-mini/cpu-macro-mapping/85c295380a18f0e0de8b3abb3b015e17555b08d9d16ba7d2582b639542e0dccc", "stage": "WAITING_FOR_EXECUTED_ROM_STORAGE"}
+{"work": "/home/nay/cpup3/opt/sources/build/student-mini/cpu-macro-mapping/85c295380a18f0e0de8b3abb3b015e17555b08d9d16ba7d2582b639542e0dccc", "status": "CPU_SRAM_MAPPING_STRUCTURE_STAGE_PASS", "reason": "Real CPU memories structurally mapped with ROM contents retained; full-core replay, reset/DFI equivalence and all physical gates remain mandatory"}

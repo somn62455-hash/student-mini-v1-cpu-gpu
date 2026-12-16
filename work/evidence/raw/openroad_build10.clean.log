@@ -1,0 +1,471 @@
+find: ‘/home/nay/cpup3/tools/orfs/dependencies’: No such file or directory
+[INFO FLW-0028] Compiling with 4 threads.
+[INFO FLW-0027] Saving logs to build_openroad.log
+[INFO FLW-0028] ./build_openroad.sh --local --threads 4 --openroad-args  -D CUDD_DIR=/home/nay/cpup3/tools/cudd -D ENABLE_TESTS=OFF -D BUILD_TESTS=OFF
+[INFO FLW-0002] Updating git submodules.
+[INFO FLW-0001] Using local build method. This will create binaries at 'tools/install' unless overwritten.
+[INFO FLW-0018] Compiling OpenROAD.
+[INFO] Auto-generated prefix file does not exist - CMake will choose the dependencies automatically
+[INFO] Saving logs to /home/nay/cpup3/tools/orfs/tools/OpenROAD/build/openroad_build.log
+[INFO] ./tools/OpenROAD/etc/Build.sh -cmake-build -dir=/home/nay/cpup3/tools/orfs/tools/OpenROAD/build -threads=4 -cmake= -D CMAKE_INSTALL_PREFIX=/home/nay/cpup3/tools/orfs/tools/install/OpenROAD -D CMAKE_INSTALL_RPATH=/home/nay/cpup3/tools/orfs/dependencies/lib:/home/nay/cpup3/tools/orfs/dependencies/lib64 -D CMAKE_INSTALL_RPATH_USE_LINK_PATH=TRUE -D CUDD_DIR=/home/nay/cpup3/tools/cudd -D ENABLE_TESTS=OFF -D BUILD_TESTS=OFF
+Running pre-compilation system checks...
+[OK] Found cmake
+[OK] Found bison
+[OK] Found flex
+[OK] Found swig
+[OK] Found gcc
+[OK] Found g++
+All pre-compilation checks passed! Proceeding...
+
+[INFO] Using 4 threads.
+CMake Warning at CMakeLists.txt:89 (message):
+  OpenROAD git describe failed, using sha1 instead
+
+
+-- OpenROAD version: 90e29809c3d41f5ad289576e4c0c05b80c700bcd
+-- System name: Linux
+-- Compiler: GNU 15.2.0
+-- Build type: RELEASE
+-- Install prefix: /home/nay/cpup3/tools/orfs/tools/install/OpenROAD
+-- C++ Standard: 20
+-- C++ Standard Required: ON
+-- C++ Extensions: OFF
+-- LTO/IPO is enabled
+-- Performing Test C_COMPILER_SUPPORTS__-std=c++17
+-- Performing Test C_COMPILER_SUPPORTS__-std=c++17 - Failed
+-- Performing Test CXX_COMPILER_SUPPORTS__-std=c++17
+-- Performing Test CXX_COMPILER_SUPPORTS__-std=c++17 - Success
+-- slang version: 10.0.0+f04e815
+-- Build STATIC library as: svlang
+-- {fmt} version: 12.1.0
+-- Build type: RELEASE
+-- Using remote fmt library
+-- Found system boost 1.90.0 at /usr/include
+-- Got YOSYS_SLANG_REVISION: 82effc8d9541be69e1ed3ec44759a4449f5d9247
+-- Got SLANG_REVISION: f04e81565793c768b747a8fd058f3e7aeceee1b5
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- Found SWIG: /usr/bin/swig (found suitable version "4.4.0", minimum required is "4.3")
+-- boost: 1.90.0
+-- absl: 20260107
+-- spdlog: 1.15.3
+CMake Warning at src/CMakeLists.txt:222 (message):
+  spdlog: SPDLOG_FMT_EXTERNAL=ON
+
+
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- STA version: 3.1.0
+-- STA git sha: 779d47250b65b121ad22c70eb42e242292f9babf
+-- System name: Linux
+-- Compiler: GNU 15.2.0
+-- Build type: RELEASE
+-- Build CXX_FLAGS: -O3 -DNDEBUG
+-- Install prefix: /home/nay/cpup3/tools/orfs/tools/install/OpenROAD
+-- IPO/LTO: enabled for Release builds
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- std::format: available
+-- CUDD library: /home/nay/cpup3/tools/cudd/lib/libcudd.a
+-- CUDD header: /home/nay/cpup3/tools/cudd/include/cudd.h
+-- Found SWIG: /usr/bin/swig (found suitable version "4.4.0", minimum required is "3.0")
+-- SWIG version: 4.4.0
+-- STA library: /home/nay/cpup3/tools/orfs/tools/OpenROAD/build/libOpenSTA.a
+-- STA executable: /home/nay/cpup3/tools/orfs/tools/OpenROAD/build/sta
+-- Found OR-Tools: /home/nay/cpup3/tools/ortools/lib/cmake/ortools (version: 9.14.6206)
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- GUI is not enabled
+-- Could NOT find VTune (missing: VTune_LIBRARIES VTune_INCLUDE_DIRS) 
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- Tcl Extended disabled
+-- Python3 enabled
+-- 
+-- =========================================================
+--  OpenROAD Configuration Summary 
+-- =========================================================
+--  C++ Standard   : 20
+--  Build Type     : RELEASE
+--  GUI Support    : OFF
+--  Python Bindings: ON
+--  Tests Enabled  : OFF
+-- =========================================================
+--  Configuration complete.
+-- 
+-- Configuring done (12.8s)
+CMake Warning at src/CMakeLists.txt:294 (add_executable):
+  Cannot generate a safe runtime search path for target openroad because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/nay/cpup3/tools/ortools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+-- Generating done (1.5s)
+-- Build files have been written to: /home/nay/cpup3/tools/orfs/tools/OpenROAD/build
+[  0%] Built target stb_truetype
+[  0%] Built target lodepng
+[  0%] Built target linenoise
+[  0%] Built target defzlib
+[  0%] Built target fmt
+[  0%] Built target lefzlib
+[  1%] Built target lef
+[  2%] Built target def
+[  2%] Built target cli_completer
+[  2%] Built target Munkres
+[  2%] Built target utl_py
+[  2%] Built target sta_swig_swig_compilation
+[  4%] Built target utl_lib
+[  4%] Generating messages.checked
+[ 10%] Built target OpenSTA
+[ 14%] Built target slang_slang
+[ 14%] Built target dst_lib
+[ 14%] Generating messages.checked
+[ 14%] Built target ppl_messages
+[ 14%] Built target sta_swig
+[ 14%] Generating messages.checked
+[ 14%] Built target utl_messages
+[ 14%] Built target openroad_messages
+[ 14%] Generating messages.checked
+[ 14%] Built target sta
+[ 14%] Built target utl
+[ 14%] Built target dst_messages
+[ 14%] Built target dst
+[ 20%] Built target db
+[ 20%] Built target gdsout
+[ 20%] Built target defout
+[ 67%] Built target libabc
+[ 67%] Built target lefout
+[ 67%] Built target cdl
+[ 67%] Built target defin
+[ 67%] Built target gdsin
+[ 67%] Built target abc
+[ 69%] Built target dbSta_lib
+[ 69%] Built target syn_ir
+[ 69%] Generating messages.checked
+[ 69%] Built target slang_frontend
+[ 69%] Built target syn_elab
+[ 69%] Built target dbSta_messages
+[ 70%] Built target lefin
+[ 70%] Built target odb_swig_common
+[ 70%] Built target 3dblox
+[ 70%] Generating messages.checked
+[ 70%] Built target odb_messages
+[ 70%] Built target odbtcl
+[ 72%] Built target odb_py
+[ 72%] Built target dbSta
+[ 72%] Building CXX object src/ant/src/CMakeFiles/ant_lib.dir/AntennaChecker.cc.o
+[ 72%] Building CXX object src/stt/CMakeFiles/stt_lib.dir/src/pdr/src/pd.cpp.o
+[ 72%] Built target gui_core
+[ 72%] Building CXX object src/exa/CMakeFiles/exa_lib.dir/src/example.cpp.o
+[ 72%] Building CXX object src/dpl/CMakeFiles/dpl_lib.dir/src/optimization/detailed_mis.cxx.o
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/ant/src/AntennaChecker.cc: In member function ‘void ant::AntennaChecker::Impl::writeReport(std::ofstream&, bool)’:
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/ant/src/AntennaChecker.cc:883:35: warning: ‘absl::debian9::MutexLock::MutexLock(absl::debian9::Mutex*)’ is deprecated: Use the constructor that takes a reference instead [-Wdeprecated-declarations]
+  883 |   absl::MutexLock lock(&map_mutex_);
+      |                                   ^
+In file included from /home/nay/cpup3/tools/orfs/tools/OpenROAD/src/ant/src/AntennaCheckerImpl.hh:14,
+                 from /home/nay/cpup3/tools/orfs/tools/OpenROAD/src/ant/src/AntennaChecker.cc:19:
+/usr/include/absl/synchronization/mutex.h:635:12: note: declared here
+  635 |   explicit MutexLock(Mutex* absl_nonnull mu) ABSL_EXCLUSIVE_LOCK_FUNCTION(mu)
+      |            ^~~~~~~~~
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/ant/src/AntennaChecker.cc: In member function ‘void ant::AntennaChecker::Impl::printReport(odb::dbNet*)’:
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/ant/src/AntennaChecker.cc:896:37: warning: ‘absl::debian9::MutexLock::MutexLock(absl::debian9::Mutex*)’ is deprecated: Use the constructor that takes a reference instead [-Wdeprecated-declarations]
+  896 |     absl::MutexLock lock(&map_mutex_);
+      |                                     ^
+/usr/include/absl/synchronization/mutex.h:635:12: note: declared here
+  635 |   explicit MutexLock(Mutex* absl_nonnull mu) ABSL_EXCLUSIVE_LOCK_FUNCTION(mu)
+      |            ^~~~~~~~~
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/ant/src/AntennaChecker.cc: In member function ‘int ant::AntennaChecker::Impl::checkGates(odb::dbNet*, bool, bool, odb::dbMTerm*, float, ant::GateToLayerToNodeInfo&, ant::Violations&)’:
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/ant/src/AntennaChecker.cc:955:37: warning: ‘absl::debian9::MutexLock::MutexLock(absl::debian9::Mutex*)’ is deprecated: Use the constructor that takes a reference instead [-Wdeprecated-declarations]
+  955 |     absl::MutexLock lock(&map_mutex_);
+      |                                     ^
+/usr/include/absl/synchronization/mutex.h:635:12: note: declared here
+  635 |   explicit MutexLock(Mutex* absl_nonnull mu) ABSL_EXCLUSIVE_LOCK_FUNCTION(mu)
+      |            ^~~~~~~~~
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/ant/src/AntennaChecker.cc: In member function ‘int ant::AntennaChecker::Impl::checkAntennas(odb::dbNet*, int, bool)’:
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/ant/src/AntennaChecker.cc:1234:37: warning: ‘absl::debian9::MutexLock::MutexLock(absl::debian9::Mutex*)’ is deprecated: Use the constructor that takes a reference instead [-Wdeprecated-declarations]
+ 1234 |     absl::MutexLock lock(&map_mutex_);
+      |                                     ^
+/usr/include/absl/synchronization/mutex.h:635:12: note: declared here
+  635 |   explicit MutexLock(Mutex* absl_nonnull mu) ABSL_EXCLUSIVE_LOCK_FUNCTION(mu)
+      |            ^~~~~~~~~
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/ant/src/AntennaChecker.cc:1293:41: warning: ‘absl::debian9::MutexLock::MutexLock(absl::debian9::Mutex*)’ is deprecated: Use the constructor that takes a reference instead [-Wdeprecated-declarations]
+ 1293 |         absl::MutexLock lock(&map_mutex_);
+      |                                         ^
+/usr/include/absl/synchronization/mutex.h:635:12: note: declared here
+  635 |   explicit MutexLock(Mutex* absl_nonnull mu) ABSL_EXCLUSIVE_LOCK_FUNCTION(mu)
+      |            ^~~~~~~~~
+[ 72%] Linking CXX static library libexa_lib.a
+[ 72%] Built target exa_lib
+[ 72%] Building CXX object src/ant/src/CMakeFiles/ant_lib.dir/Polygon.cc.o
+[ 72%] Linking CXX static library libstt_lib.a
+[ 72%] Built target stt_lib
+[ 72%] Generating tap-tclInitVar.cc
+[ 72%] Swig compile tapcell.i for tcl
+[ 72%] Building CXX object src/tap/src/CMakeFiles/tap.dir/CMakeFiles/tap.dir/tapcellTCL_wrap.cxx.o
+[ 72%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/ext.cpp.o
+[ 72%] Building CXX object src/ant/src/CMakeFiles/ant_lib.dir/WireBuilder.cc.o
+[ 72%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extBench.cpp.o
+[ 72%] Linking CXX static library libdpl_lib.a
+[ 73%] Built target dpl_lib
+[ 73%] Building CXX object src/tap/src/CMakeFiles/tap.dir/tap-tclInitVar.cc.o
+[ 73%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extBenchDB.cpp.o
+[ 73%] Building CXX object src/dft/src/utils/CMakeFiles/dft_utils_scan_pin_lib.dir/ScanPin.cpp.o
+[ 73%] Linking CXX static library libant_lib.a
+[ 73%] Built target ant_lib
+[ 73%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extCC.cpp.o
+[ 73%] Building CXX object src/tap/src/CMakeFiles/tap.dir/tapcell.cpp.o
+[ 73%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extCoords.cpp.o
+[ 73%] Linking CXX static library libdft_utils_scan_pin_lib.a
+[ 73%] Built target dft_utils_scan_pin_lib
+[ 73%] Building CXX object src/dft/src/utils/CMakeFiles/dft_utils_lib.dir/Utils.cpp.o
+[ 73%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extFlow.cpp.o
+[ 73%] Building CXX object src/tap/src/CMakeFiles/tap.dir/MakeTapcell.cpp.o
+[ 73%] Linking CXX static library libdft_utils_lib.a
+[ 73%] Built target dft_utils_lib
+[ 73%] Building CXX object src/dft/src/config/CMakeFiles/dft_config_lib.dir/DftConfig.cpp.o
+[ 73%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extRCmodel.cpp.o
+[ 73%] Building CXX object src/dft/src/config/CMakeFiles/dft_config_lib.dir/ScanArchitectConfig.cpp.o
+[ 73%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extSpef.cpp.o
+[ 73%] Building CXX object src/dft/src/config/CMakeFiles/dft_config_lib.dir/ScanStitchConfig.cpp.o
+[ 73%] Linking CXX static library libdft_config_lib.a
+[ 73%] Built target dft_config_lib
+[ 73%] Building CXX object src/dft/src/replace/CMakeFiles/dft_replace_lib.dir/ScanReplace.cpp.o
+[ 73%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extSpefIn.cpp.o
+[ 73%] Building CXX object src/mpl/CMakeFiles/mpl_snapper.dir/src/snapper.cpp.o
+[ 73%] Linking CXX static library tap.a
+[ 73%] Built target tap
+[ 73%] Building CXX object src/mpl/CMakeFiles/mpl_pusher.dir/src/pusher.cpp.o
+[ 73%] Linking CXX static library libdft_replace_lib.a
+[ 73%] Built target dft_replace_lib
+[ 73%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/PartitionMgr.cpp.o
+[ 73%] Linking CXX static library libmpl_snapper.a
+[ 73%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmain.cpp.o
+[ 73%] Built target mpl_snapper
+[ 73%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmeasure.cpp.o
+[ 73%] Building CXX object src/mpl/CMakeFiles/mpl_pusher.dir/src/object.cpp.o
+[ 73%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extDebugPrint.cpp.o
+[ 73%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extstats.cpp.o
+[ 73%] Building CXX object src/mpl/CMakeFiles/mpl_pusher.dir/src/shapes.cpp.o
+[ 73%] Linking CXX static library libmpl_pusher.a
+[ 73%] Built target mpl_pusher
+[ 73%] Building CXX object src/odb/src/swig/python/CMakeFiles/odb_py-bin.dir/main.cpp.o
+[ 73%] Linking CXX executable odb_py
+[ 73%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/TritonPart.cpp.o
+[ 73%] Building CXX object src/odb/src/swig/tcl/CMakeFiles/odbtcl-bin.dir/main.cpp.o
+[ 73%] Building CXX object src/odb/src/swig/tcl/CMakeFiles/odbtcl-bin.dir/stub.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extprocess.cpp.o
+[ 75%] Linking CXX executable odbtcl
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/odb/src/db/dbWireOpcode.h:84:8: warning: type ‘struct WirePoint’ violates the C++ One Definition Rule [-Wodr]
+   84 | struct WirePoint
+      |        ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/odb/src/db/tmg_conn.h:85:8: note: a different type is defined in another translation unit
+   85 | struct WirePoint
+      |        ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/odb/src/db/dbWireOpcode.h:86:7: note: the first difference of corresponding definitions is field ‘x’
+   86 |   int x = 0;
+      |       ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/odb/src/db/tmg_conn.h:89:13: note: a field of same name but different type is defined in another translation unit
+   89 |   const int x;  // nominal point
+      |             ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/odb/src/db/dbWireOpcode.h:84:8: note: type ‘int’ should match type ‘const int’
+   84 | struct WirePoint
+      |        ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/build/src/odb/src/lef/lef_parser.hpp:534:16: warning: type of ‘lefyylval’ does not match original declaration [-Wlto-type-mismatch]
+  534 | extern YYSTYPE lefyylval;
+      |                ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/build/src/odb/src/lef/lef_parser.cpp:3682:9: note: type name ‘YYSTYPE’ should match type name ‘LefParser::YYSTYPE’
+ 3682 | YYSTYPE yylval;
+      |         ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/build/src/odb/src/lef/lef_parser.cpp:3682:9: note: ‘lefyylval’ was previously declared here
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/build/src/odb/src/lef/lef_parser.cpp:3682:9: note: code may be misoptimized unless ‘-fno-strict-aliasing’ is used
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/netRC.cpp.o
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/odb/src/db/dbWireOpcode.h:84:8: warning: type ‘struct WirePoint’ violates the C++ One Definition Rule [-Wodr]
+   84 | struct WirePoint
+      |        ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/odb/src/db/tmg_conn.h:85:8: note: a different type is defined in another translation unit
+   85 | struct WirePoint
+      |        ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/odb/src/db/dbWireOpcode.h:86:7: note: the first difference of corresponding definitions is field ‘x’
+   86 |   int x = 0;
+      |       ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/odb/src/db/tmg_conn.h:89:13: note: a field of same name but different type is defined in another translation unit
+   89 |   const int x;  // nominal point
+      |             ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/odb/src/db/dbWireOpcode.h:84:8: note: type ‘int’ should match type ‘const int’
+   84 | struct WirePoint
+      |        ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/build/src/odb/src/lef/lef_parser.hpp:534:16: warning: type of ‘lefyylval’ does not match original declaration [-Wlto-type-mismatch]
+  534 | extern YYSTYPE lefyylval;
+      |                ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/build/src/odb/src/lef/lef_parser.cpp:3682:9: note: type name ‘YYSTYPE’ should match type name ‘LefParser::YYSTYPE’
+ 3682 | YYSTYPE yylval;
+      |         ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/build/src/odb/src/lef/lef_parser.cpp:3682:9: note: ‘lefyylval’ was previously declared here
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/build/src/odb/src/lef/lef_parser.cpp:3682:9: note: code may be misoptimized unless ‘-fno-strict-aliasing’ is used
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/Hypergraph.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmeasure_res.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/Utilities.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/name.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/grids.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/gs.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/Coarsener.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/dbUtil.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/Multilevel.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/process_ext.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extRCmodel_process.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/Refiner.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extRCmodel_solver.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/Partitioner.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extSolverGen.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/Evaluator.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extModelGen.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/GreedyRefine.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/ILPRefine.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extFlow_v2.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/KWayFMRefine.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmeasure_diag.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/KWayPMRefine.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extSegment.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/PriorityQueue.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/findsegments.cpp.o
+[ 75%] Building CXX object src/par/CMakeFiles/par_lib.dir/src/ArtNetSpec.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmeasure_couple.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmeasure_dist.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmeasure_flow.cpp.o
+[ 75%] Linking CXX static library libpar_lib.a
+[ 75%] Built target par_lib
+[ 75%] Generating ord-tclInitVar.cc
+[ 75%] Swig compile OpenRoad.i for tcl
+[ 75%] Building CXX object src/CMakeFiles/ord.dir/CMakeFiles/ord.dir/OpenRoadTCL_wrap.cxx.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmeasure_print.cpp.o
+[ 75%] Building CXX object src/CMakeFiles/ord.dir/ord-tclInitVar.cc.o
+[ 75%] Linking CXX static library ord.a
+[ 75%] Built target ord
+[ 75%] Generating web_assets.cpp
+[ 75%] Swig compile src/web.i for tcl
+[ 75%] Generating report_assets.cpp
+[ 75%] Generating web-tclInitVar.cc
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/CMakeFiles/web.dir/webTCL_wrap.cxx.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmeasure_calc.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmeasure_rc_flow.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/web-tclInitVar.cc.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/clock_tree_report.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extDefPatterns.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/color.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/hierarchy_report.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extDefPatternsVia.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extPatterns.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/request_handler.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extRulesVia.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmain_v2.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/extmeasure_diag_opt.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/parse.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/search.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/find_some_net.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/multiChipExtractor.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/multiChipSpefWriter.cpp.o
+[ 75%] Building CXX object src/rcx/src/CMakeFiles/rcx_lib.dir/interChipModel.cpp.o
+[ 75%] Linking CXX static library librcx_lib.a
+[ 75%] Built target rcx_lib
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/font_data.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/glyph_cache.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/tile_generator.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/timing_report.cpp.o
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/web/src/tile_generator.cpp: In function ‘bool web::{anonymous}::buildIndexedImage(const std::vector<unsigned char>&, size_t, IndexedImage&)’:
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/web/src/tile_generator.cpp:195:20: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct web::Color’ from an array of ‘uint32_t’ {aka ‘unsigned int’} [-Wclass-memaccess]
+  195 |         std::memcpy(&color, &word, sizeof(word));
+      |         ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/nay/cpup3/tools/orfs/tools/OpenROAD/src/web/src/tile_generator.h:26,
+                 from /home/nay/cpup3/tools/orfs/tools/OpenROAD/src/web/src/tile_generator.cpp:4:
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/web/src/color.h:8:8: note: ‘struct web::Color’ declared here
+    8 | struct Color
+      |        ^~~~~
+In function ‘copy’,
+    inlined from ‘__ct ’ at /usr/include/c++/15/bits/basic_string.h:748:23,
+    inlined from ‘operator+’ at /usr/include/c++/15/bits/basic_string.h:3975:43,
+    inlined from ‘debug’ at /home/nay/cpup3/tools/orfs/tools/OpenROAD/src/utl/include/utl/Logger.h:140:9,
+    inlined from ‘operator().isra’ at /home/nay/cpup3/tools/orfs/tools/OpenROAD/src/odb/src/db/dbModInst.cpp:543:7:
+/usr/include/c++/15/bits/char_traits.h:429:56: warning: ‘__builtin_memcpy’ writing 38 bytes into a region of size 16 overflows the destination [-Wstringop-overflow=]
+  429 |         return static_cast<char_type*>(__builtin_memcpy(__s1, __s2, __n));
+      |                                                        ^
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/utl/include/utl/Logger.h: In function ‘operator().isra’:
+/home/nay/cpup3/tools/orfs/tools/OpenROAD/src/utl/include/utl/Logger.h:140:9: note: at offset 16 into destination object ‘<anonymous>’ of size 32
+  140 |         FMT_RUNTIME("[{} {}-{}] " + message + spdlog::details::os::default_eol),
+      |         ^
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/web.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/web_serve.cpp.o
+[ 75%] Building CXX object src/upf/src/CMakeFiles/upf_lib.dir/upf.cpp.o
+[ 75%] Building CXX object src/upf/src/CMakeFiles/upf_lib.dir/writer.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/web_chart.cpp.o
+[ 75%] Linking CXX static library libupf_lib.a
+[ 75%] Built target upf_lib
+[ 75%] Building CXX object src/gui/CMakeFiles/gui.dir/src/stub.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/web_gif.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/web_painter.cpp.o
+[ 75%] Linking CXX static library libgui.a
+[ 75%] Built target gui
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/web_viewer_hook.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/src/MakeWeb.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/report_assets.cpp.o
+[ 75%] Building CXX object src/web/CMakeFiles/web.dir/web_assets.cpp.o
+[ 75%] Linking CXX static library web.a
+[ 75%] Built target web
+[ 75%] Building CXX object src/grt/src/cugr/CMakeFiles/CUGR.dir/src/CUGR.cpp.o
+[ 75%] Generating messages.checked
+[ 75%] Built target stt_messages
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccCrxPxv.ltrans9.ltrans.o: in function `_wrap_dbBlock_getWireUpdatedNets.lto_priv.0':
+<artificial>:(.text+0x8287): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccCrxPxv.ltrans14.ltrans.o: in function `_wrap_dbWire_getSegment.lto_priv.0':
+<artificial>:(.text+0x9ab0): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccCrxPxv.ltrans48.ltrans.o: in function `read_def(odb::dbTech*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)':
+<artificial>:(.text+0xaebc): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccCrxPxv.ltrans51.ltrans.o: in function `odb::definReader::error(std::basic_string_view<char, std::char_traits<char> >)':
+<artificial>:(.text+0x34b5): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccCrxPxv.ltrans51.ltrans.o: in function `odb::definReader::netCallback(DefParser::defrCallbackType_e, DefParser::defiNet*, void*)':
+<artificial>:(.text+0x7b3b): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccCrxPxv.ltrans52.ltrans.o:<artificial>:(.text+0x4537): more undefined references to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)' follow
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [src/odb/src/swig/python/CMakeFiles/odb_py-bin.dir/build.make:154: src/odb/src/swig/python/odb_py] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:4106: src/odb/src/swig/python/CMakeFiles/odb_py-bin.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[ 75%] Building CXX object src/grt/src/cugr/CMakeFiles/CUGR.dir/src/Design.cpp.o
+[ 75%] Building CXX object src/grt/src/cugr/CMakeFiles/CUGR.dir/src/GeoTypes.cpp.o
+[ 75%] Building CXX object src/grt/src/cugr/CMakeFiles/CUGR.dir/src/GRNet.cpp.o
+[ 75%] Building CXX object src/grt/src/cugr/CMakeFiles/CUGR.dir/src/GRTree.cpp.o
+[ 75%] Building CXX object src/grt/src/cugr/CMakeFiles/CUGR.dir/src/GridGraph.cpp.o
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccNOLAwd.ltrans7.ltrans.o: in function `_wrap_dbBlock_reportGlobalConnect.lto_priv.0':
+<artificial>:(.text+0x6679): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccNOLAwd.ltrans9.ltrans.o: in function `_wrap_dbBlock_getWireUpdatedNets.lto_priv.0':
+<artificial>:(.text+0x6b3c): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccNOLAwd.ltrans12.ltrans.o: in function `_wrap_dbNet_setWireType.lto_priv.0':
+<artificial>:(.text+0x11a4): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccNOLAwd.ltrans18.ltrans.o: in function `_wrap_dbWire_getSegment__SWIG_1.constprop.0':
+<artificial>:(.text+0x8834): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccNOLAwd.ltrans37.ltrans.o: in function `_wrap_dbDatabase_commitEco.lto_priv.0':
+<artificial>:(.text+0x1404): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccNOLAwd.ltrans37.ltrans.o:<artificial>:(.text+0x517d): more undefined references to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)' follow
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [src/odb/src/swig/tcl/CMakeFiles/odbtcl-bin.dir/build.make:169: src/odb/src/swig/tcl/odbtcl] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:4205: src/odb/src/swig/tcl/CMakeFiles/odbtcl-bin.dir/all] Error 2
+[ 75%] Building CXX object src/grt/src/cugr/CMakeFiles/CUGR.dir/src/Layers.cpp.o
+[ 75%] Building CXX object src/grt/src/cugr/CMakeFiles/CUGR.dir/src/Netlist.cpp.o
+[ 75%] Building CXX object src/grt/src/cugr/CMakeFiles/CUGR.dir/src/MazeRoute.cpp.o
+[ 75%] Building CXX object src/grt/src/cugr/CMakeFiles/CUGR.dir/src/PatternRoute.cpp.o
+[ 75%] Linking CXX static library libCUGR.a
+[ 75%] Built target CUGR
+gmake: *** [Makefile:136: all] Error 2
+
+real	3m15.008s
+user	11m50.526s
+sys	0m54.392s
+[ 73%] Linking CXX static library libdpl_lib.a
+[ 73%] Built target dpl_lib
+gmake: *** [Makefile:136: all] Error 2
+
+real	14m35.117s
+user	34m14.166s
+sys	3m56.125s

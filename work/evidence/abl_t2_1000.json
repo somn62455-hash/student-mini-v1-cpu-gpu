@@ -1,0 +1,641 @@
+{
+  "records": 1000,
+  "bit_mismatches": 0,
+  "status_mismatches": 0,
+  "per_op": {
+    "p1": {
+      "records": 330,
+      "mean_cycles": 23623.663636363635,
+      "mean_instructions": 12580.981818181817,
+      "min_cycles": 1013,
+      "max_cycles": 81534,
+      "mean_ibus": 9546.181818181818,
+      "mean_dbus": 3843.6545454545453,
+      "mean_cache": 13389.836363636363
+    },
+    "p2": {
+      "records": 340,
+      "mean_cycles": 39730.90882352941,
+      "mean_instructions": 19777.04117647059,
+      "min_cycles": 1015,
+      "max_cycles": 148356,
+      "mean_ibus": 16626.823529411766,
+      "mean_dbus": 8386.317647058824,
+      "mean_cache": 25013.141176470588
+    },
+    "p3": {
+      "records": 330,
+      "mean_cycles": 51591.79090909091,
+      "mean_instructions": 25718.424242424244,
+      "min_cycles": 1101,
+      "max_cycles": 83160,
+      "mean_ibus": 16672.581818181818,
+      "mean_dbus": 8723.527272727273,
+      "mean_cache": 25396.109090909093
+    }
+  },
+  "cases": {
+    "P1-MINI-01": {
+      "records": 10,
+      "mean_cycles": 14006.9,
+      "min_cycles": 13684,
+      "max_cycles": 14345
+    },
+    "P1-MINI-02": {
+      "records": 10,
+      "mean_cycles": 29140.9,
+      "min_cycles": 26891,
+      "max_cycles": 31661
+    },
+    "P1-MINI-03": {
+      "records": 10,
+      "mean_cycles": 29807.1,
+      "min_cycles": 24113,
+      "max_cycles": 32279
+    },
+    "P1-MINI-04": {
+      "records": 10,
+      "mean_cycles": 56119.1,
+      "min_cycles": 47059,
+      "max_cycles": 60029
+    },
+    "P1-MINI-05": {
+      "records": 10,
+      "mean_cycles": 56274.0,
+      "min_cycles": 48543,
+      "max_cycles": 62263
+    },
+    "P1-MINI-06": {
+      "records": 10,
+      "mean_cycles": 14431.9,
+      "min_cycles": 14211,
+      "max_cycles": 14595
+    },
+    "P1-MINI-07": {
+      "records": 10,
+      "mean_cycles": 32450.3,
+      "min_cycles": 32282,
+      "max_cycles": 32848
+    },
+    "P1-MINI-08": {
+      "records": 10,
+      "mean_cycles": 13911.6,
+      "min_cycles": 13688,
+      "max_cycles": 14115
+    },
+    "P1-MINI-09": {
+      "records": 10,
+      "mean_cycles": 29765.3,
+      "min_cycles": 24154,
+      "max_cycles": 32145
+    },
+    "P1-MINI-10": {
+      "records": 10,
+      "mean_cycles": 29758.0,
+      "min_cycles": 24121,
+      "max_cycles": 32102
+    },
+    "P1-MINI-11": {
+      "records": 10,
+      "mean_cycles": 77564.8,
+      "min_cycles": 73512,
+      "max_cycles": 81534
+    },
+    "P1-MINI-12": {
+      "records": 10,
+      "mean_cycles": 1039.8,
+      "min_cycles": 1013,
+      "max_cycles": 1077
+    },
+    "P1-MINI-13": {
+      "records": 10,
+      "mean_cycles": 17601.3,
+      "min_cycles": 17526,
+      "max_cycles": 17816
+    },
+    "P1-MINI-14": {
+      "records": 10,
+      "mean_cycles": 20207.3,
+      "min_cycles": 20019,
+      "max_cycles": 20727
+    },
+    "P1-MINI-15": {
+      "records": 10,
+      "mean_cycles": 20073.4,
+      "min_cycles": 20024,
+      "max_cycles": 20139
+    },
+    "P1-MINI-16": {
+      "records": 10,
+      "mean_cycles": 20229.5,
+      "min_cycles": 20034,
+      "max_cycles": 20586
+    },
+    "P1-MINI-17": {
+      "records": 10,
+      "mean_cycles": 19809.9,
+      "min_cycles": 19318,
+      "max_cycles": 20079
+    },
+    "P1-MINI-18": {
+      "records": 10,
+      "mean_cycles": 19801.0,
+      "min_cycles": 19489,
+      "max_cycles": 20613
+    },
+    "P1-MINI-19": {
+      "records": 10,
+      "mean_cycles": 30211.5,
+      "min_cycles": 24649,
+      "max_cycles": 32633
+    },
+    "P1-MINI-20": {
+      "records": 10,
+      "mean_cycles": 30259.3,
+      "min_cycles": 24629,
+      "max_cycles": 32611
+    },
+    "P1-MINI-21": {
+      "records": 10,
+      "mean_cycles": 30318.0,
+      "min_cycles": 24647,
+      "max_cycles": 32647
+    },
+    "P1-MINI-22": {
+      "records": 10,
+      "mean_cycles": 30235.0,
+      "min_cycles": 24632,
+      "max_cycles": 32611
+    },
+    "P1-MINI-23": {
+      "records": 10,
+      "mean_cycles": 29805.4,
+      "min_cycles": 24321,
+      "max_cycles": 32153
+    },
+    "P1-MINI-24": {
+      "records": 10,
+      "mean_cycles": 29704.7,
+      "min_cycles": 24150,
+      "max_cycles": 32151
+    },
+    "P1-MINI-25": {
+      "records": 10,
+      "mean_cycles": 1260.8,
+      "min_cycles": 1234,
+      "max_cycles": 1413
+    },
+    "P1-MINI-26": {
+      "records": 10,
+      "mean_cycles": 1235.0,
+      "min_cycles": 1233,
+      "max_cycles": 1237
+    },
+    "P1-MINI-27": {
+      "records": 10,
+      "mean_cycles": 1233.1,
+      "min_cycles": 1223,
+      "max_cycles": 1283
+    },
+    "P1-MINI-28": {
+      "records": 10,
+      "mean_cycles": 1270.5,
+      "min_cycles": 1265,
+      "max_cycles": 1289
+    },
+    "P1-MINI-29": {
+      "records": 10,
+      "mean_cycles": 1243.2,
+      "min_cycles": 1234,
+      "max_cycles": 1296
+    },
+    "P1-MINI-30": {
+      "records": 10,
+      "mean_cycles": 1601.8,
+      "min_cycles": 1571,
+      "max_cycles": 1625
+    },
+    "P1-MINI-31": {
+      "records": 10,
+      "mean_cycles": 29768.9,
+      "min_cycles": 24115,
+      "max_cycles": 32124
+    },
+    "P1-MINI-32": {
+      "records": 10,
+      "mean_cycles": 29742.5,
+      "min_cycles": 24122,
+      "max_cycles": 32106
+    },
+    "P1-MINI-33": {
+      "records": 10,
+      "mean_cycles": 29699.1,
+      "min_cycles": 24094,
+      "max_cycles": 32082
+    },
+    "P2-MINI-01": {
+      "records": 10,
+      "mean_cycles": 13911.9,
+      "min_cycles": 13514,
+      "max_cycles": 14458
+    },
+    "P2-MINI-02": {
+      "records": 10,
+      "mean_cycles": 32181.1,
+      "min_cycles": 29014,
+      "max_cycles": 35742
+    },
+    "P2-MINI-03": {
+      "records": 10,
+      "mean_cycles": 39102.2,
+      "min_cycles": 35354,
+      "max_cycles": 41658
+    },
+    "P2-MINI-04": {
+      "records": 10,
+      "mean_cycles": 48331.3,
+      "min_cycles": 43214,
+      "max_cycles": 51563
+    },
+    "P2-MINI-05": {
+      "records": 10,
+      "mean_cycles": 73209.5,
+      "min_cycles": 69238,
+      "max_cycles": 75795
+    },
+    "P2-MINI-06": {
+      "records": 10,
+      "mean_cycles": 48611.1,
+      "min_cycles": 46546,
+      "max_cycles": 51071
+    },
+    "P2-MINI-07": {
+      "records": 10,
+      "mean_cycles": 39301.5,
+      "min_cycles": 38444,
+      "max_cycles": 40242
+    },
+    "P2-MINI-08": {
+      "records": 10,
+      "mean_cycles": 72984.4,
+      "min_cycles": 69089,
+      "max_cycles": 75816
+    },
+    "P2-MINI-09": {
+      "records": 10,
+      "mean_cycles": 48547.7,
+      "min_cycles": 44171,
+      "max_cycles": 51788
+    },
+    "P2-MINI-10": {
+      "records": 10,
+      "mean_cycles": 48501.4,
+      "min_cycles": 43221,
+      "max_cycles": 51633
+    },
+    "P2-MINI-11": {
+      "records": 10,
+      "mean_cycles": 1041.4,
+      "min_cycles": 1015,
+      "max_cycles": 1079
+    },
+    "P2-MINI-12": {
+      "records": 10,
+      "mean_cycles": 1124.1,
+      "min_cycles": 1118,
+      "max_cycles": 1142
+    },
+    "P2-MINI-13": {
+      "records": 10,
+      "mean_cycles": 36275.6,
+      "min_cycles": 36207,
+      "max_cycles": 36312
+    },
+    "P2-MINI-14": {
+      "records": 10,
+      "mean_cycles": 55560.6,
+      "min_cycles": 55203,
+      "max_cycles": 56347
+    },
+    "P2-MINI-15": {
+      "records": 10,
+      "mean_cycles": 55226.9,
+      "min_cycles": 55179,
+      "max_cycles": 55318
+    },
+    "P2-MINI-16": {
+      "records": 10,
+      "mean_cycles": 55524.2,
+      "min_cycles": 55203,
+      "max_cycles": 56626
+    },
+    "P2-MINI-17": {
+      "records": 10,
+      "mean_cycles": 49929.4,
+      "min_cycles": 48324,
+      "max_cycles": 51265
+    },
+    "P2-MINI-18": {
+      "records": 10,
+      "mean_cycles": 41214.4,
+      "min_cycles": 38911,
+      "max_cycles": 46352
+    },
+    "P2-MINI-19": {
+      "records": 10,
+      "mean_cycles": 48900.2,
+      "min_cycles": 43809,
+      "max_cycles": 52045
+    },
+    "P2-MINI-20": {
+      "records": 10,
+      "mean_cycles": 49069.6,
+      "min_cycles": 44672,
+      "max_cycles": 52273
+    },
+    "P2-MINI-21": {
+      "records": 10,
+      "mean_cycles": 49111.6,
+      "min_cycles": 43771,
+      "max_cycles": 52291
+    },
+    "P2-MINI-22": {
+      "records": 10,
+      "mean_cycles": 48848.4,
+      "min_cycles": 43727,
+      "max_cycles": 52174
+    },
+    "P2-MINI-23": {
+      "records": 10,
+      "mean_cycles": 48640.2,
+      "min_cycles": 43255,
+      "max_cycles": 51553
+    },
+    "P2-MINI-24": {
+      "records": 10,
+      "mean_cycles": 48392.9,
+      "min_cycles": 43247,
+      "max_cycles": 51612
+    },
+    "P2-MINI-25": {
+      "records": 10,
+      "mean_cycles": 1292.3,
+      "min_cycles": 1268,
+      "max_cycles": 1450
+    },
+    "P2-MINI-26": {
+      "records": 10,
+      "mean_cycles": 1271.7,
+      "min_cycles": 1269,
+      "max_cycles": 1278
+    },
+    "P2-MINI-27": {
+      "records": 10,
+      "mean_cycles": 1267.2,
+      "min_cycles": 1258,
+      "max_cycles": 1282
+    },
+    "P2-MINI-28": {
+      "records": 10,
+      "mean_cycles": 1306.3,
+      "min_cycles": 1300,
+      "max_cycles": 1340
+    },
+    "P2-MINI-29": {
+      "records": 10,
+      "mean_cycles": 1270.9,
+      "min_cycles": 1268,
+      "max_cycles": 1273
+    },
+    "P2-MINI-30": {
+      "records": 10,
+      "mean_cycles": 1639.0,
+      "min_cycles": 1610,
+      "max_cycles": 1651
+    },
+    "P2-MINI-31": {
+      "records": 10,
+      "mean_cycles": 48559.2,
+      "min_cycles": 44180,
+      "max_cycles": 51727
+    },
+    "P2-MINI-32": {
+      "records": 10,
+      "mean_cycles": 48556.9,
+      "min_cycles": 43221,
+      "max_cycles": 51861
+    },
+    "P2-MINI-33": {
+      "records": 10,
+      "mean_cycles": 48352.1,
+      "min_cycles": 43356,
+      "max_cycles": 51647
+    },
+    "P3-MINI-01": {
+      "records": 10,
+      "mean_cycles": 35754.6,
+      "min_cycles": 35414,
+      "max_cycles": 36348
+    },
+    "P3-MINI-02": {
+      "records": 10,
+      "mean_cycles": 67672.6,
+      "min_cycles": 66947,
+      "max_cycles": 69016
+    },
+    "P3-MINI-03": {
+      "records": 10,
+      "mean_cycles": 66672.4,
+      "min_cycles": 66050,
+      "max_cycles": 67704
+    },
+    "P3-MINI-04": {
+      "records": 10,
+      "mean_cycles": 66694.1,
+      "min_cycles": 66098,
+      "max_cycles": 68858
+    },
+    "P3-MINI-05": {
+      "records": 10,
+      "mean_cycles": 66668.4,
+      "min_cycles": 65950,
+      "max_cycles": 67758
+    },
+    "P3-MINI-06": {
+      "records": 10,
+      "mean_cycles": 51263.6,
+      "min_cycles": 50968,
+      "max_cycles": 51644
+    },
+    "P3-MINI-07": {
+      "records": 10,
+      "mean_cycles": 67681.3,
+      "min_cycles": 67026,
+      "max_cycles": 68541
+    },
+    "P3-MINI-08": {
+      "records": 10,
+      "mean_cycles": 67639.4,
+      "min_cycles": 67026,
+      "max_cycles": 69009
+    },
+    "P3-MINI-09": {
+      "records": 10,
+      "mean_cycles": 67538.0,
+      "min_cycles": 67004,
+      "max_cycles": 68689
+    },
+    "P3-MINI-10": {
+      "records": 10,
+      "mean_cycles": 81936.2,
+      "min_cycles": 81346,
+      "max_cycles": 83160
+    },
+    "P3-MINI-11": {
+      "records": 10,
+      "mean_cycles": 1225.2,
+      "min_cycles": 1199,
+      "max_cycles": 1244
+    },
+    "P3-MINI-12": {
+      "records": 10,
+      "mean_cycles": 1106.7,
+      "min_cycles": 1101,
+      "max_cycles": 1145
+    },
+    "P3-MINI-13": {
+      "records": 10,
+      "mean_cycles": 60105.0,
+      "min_cycles": 59499,
+      "max_cycles": 61427
+    },
+    "P3-MINI-14": {
+      "records": 10,
+      "mean_cycles": 81813.8,
+      "min_cycles": 81334,
+      "max_cycles": 82935
+    },
+    "P3-MINI-15": {
+      "records": 10,
+      "mean_cycles": 81868.4,
+      "min_cycles": 81427,
+      "max_cycles": 83073
+    },
+    "P3-MINI-16": {
+      "records": 10,
+      "mean_cycles": 81584.5,
+      "min_cycles": 81293,
+      "max_cycles": 82117
+    },
+    "P3-MINI-17": {
+      "records": 10,
+      "mean_cycles": 67744.4,
+      "min_cycles": 66957,
+      "max_cycles": 68985
+    },
+    "P3-MINI-18": {
+      "records": 10,
+      "mean_cycles": 67552.4,
+      "min_cycles": 67046,
+      "max_cycles": 68486
+    },
+    "P3-MINI-19": {
+      "records": 10,
+      "mean_cycles": 68151.8,
+      "min_cycles": 67577,
+      "max_cycles": 69389
+    },
+    "P3-MINI-20": {
+      "records": 10,
+      "mean_cycles": 68039.1,
+      "min_cycles": 67466,
+      "max_cycles": 69123
+    },
+    "P3-MINI-21": {
+      "records": 10,
+      "mean_cycles": 68144.6,
+      "min_cycles": 67601,
+      "max_cycles": 69548
+    },
+    "P3-MINI-22": {
+      "records": 10,
+      "mean_cycles": 68195.4,
+      "min_cycles": 67520,
+      "max_cycles": 69494
+    },
+    "P3-MINI-23": {
+      "records": 10,
+      "mean_cycles": 67549.3,
+      "min_cycles": 67063,
+      "max_cycles": 68612
+    },
+    "P3-MINI-24": {
+      "records": 10,
+      "mean_cycles": 67757.5,
+      "min_cycles": 67032,
+      "max_cycles": 69111
+    },
+    "P3-MINI-25": {
+      "records": 10,
+      "mean_cycles": 1411.6,
+      "min_cycles": 1393,
+      "max_cycles": 1458
+    },
+    "P3-MINI-26": {
+      "records": 10,
+      "mean_cycles": 1401.6,
+      "min_cycles": 1393,
+      "max_cycles": 1451
+    },
+    "P3-MINI-27": {
+      "records": 10,
+      "mean_cycles": 1386.2,
+      "min_cycles": 1383,
+      "max_cycles": 1394
+    },
+    "P3-MINI-28": {
+      "records": 10,
+      "mean_cycles": 1427.9,
+      "min_cycles": 1422,
+      "max_cycles": 1446
+    },
+    "P3-MINI-29": {
+      "records": 10,
+      "mean_cycles": 1396.2,
+      "min_cycles": 1393,
+      "max_cycles": 1399
+    },
+    "P3-MINI-30": {
+      "records": 10,
+      "mean_cycles": 2037.0,
+      "min_cycles": 1994,
+      "max_cycles": 2100
+    },
+    "P3-MINI-31": {
+      "records": 10,
+      "mean_cycles": 67606.4,
+      "min_cycles": 66928,
+      "max_cycles": 68886
+    },
+    "P3-MINI-32": {
+      "records": 10,
+      "mean_cycles": 67806.8,
+      "min_cycles": 67084,
+      "max_cycles": 68955
+    },
+    "P3-MINI-33": {
+      "records": 10,
+      "mean_cycles": 67696.7,
+      "min_cycles": 67031,
+      "max_cycles": 69013
+    },
+    "P2-MINI-34": {
+      "records": 10,
+      "mean_cycles": 143793.7,
+      "min_cycles": 138038,
+      "max_cycles": 148356
+    }
+  },
+  "first_mismatches": [],
+  "status_mismatches_detail": []
+}

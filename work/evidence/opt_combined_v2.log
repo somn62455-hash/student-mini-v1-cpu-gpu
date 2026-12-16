@@ -1,0 +1,2 @@
+{"work": "/home/nay/cpup3/opt/sources/build/student-mini/combined-cpu-v2/d0430a039f50c200c76e8866706b3802bd6f96c03677dbd4d7a0fda331dd92de", "stage": "WAITING_FOR_SERIAL_QUEUE"}
+{"work": "/home/nay/cpup3/opt/sources/build/student-mini/combined-cpu-v2/d0430a039f50c200c76e8866706b3802bd6f96c03677dbd4d7a0fda331dd92de", "complete": true, "reason": "Actual target transcript collected; independent token/state join, quality, physical and release gates remain separate"}

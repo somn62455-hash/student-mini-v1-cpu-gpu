@@ -1,0 +1,263 @@
+# CPU P3 算子优化与证据链报告
+
+日期：2026-12-16。范围：仅 CPU 平台 P3（MoE W8A8 expert）；未优化 GPU，也未修改 P1/P2 算法。
+所有结论对应 `work/` 与 `work_phys/` 下的原始文件；没有测到的项目明确写“未测/HOLD”。
+
+## 1. 摘要
+
+- **P3 RTL 加速**：在重建的 VexRiscv RTL 上，330 条 P3 记录全部逐位正确，
+  平均 cycles 从 76,792.91 降到 26,321.94（2.918×）；P3 逐题几何平均加速
+  **2.3614×**；CPU 全部 1000 题逐题几何平均加速 **1.4155×**；对冻结包记录为
+  **1.5073×**。没有变慢超过 5% 的题（0 题）。
+- **NanoChat CPU 会话（重建 RTL）**：同一问题“你好呀”，token 均为 `[23,52,109,4]`；
+  整次会话 cycles 从 4,816,724 降到 3,695,186（**快 23.3%**，主指标），
+  首个 token 快 25.5%，后续每 token 平均快 26.1%。
+- **优化后物理重签核（方案 2 重建 SoC，最终变体 `hierflat_dfi2`）**：
+  10 ns 时钟下独立 STA（最终 6_final.odb + 6_final.spef，tt 25°C 1.8V）
+  setup **WNS +0.021784 ns / TNS 0**，hold **WNS +0.202363 ns**；
+  详细布线 **DRC 0**、**天线 0**；设计面积 **10.409 mm²**（其中 13 个 SRAM 宏
+  9.387 mm²，其余逻辑/时钟/tap/天线/修复缓冲 1.022 mm²）；最终 `6_final.v`
+  门级 1000 题 DFI 全量 trace 重放 **0 mismatch**（90,682,397 cycles，checked 90,682,396，wall 1:22:28）；
+  30 个 SAIF 窗口门级功耗/能耗见第 9 节与 `evidence/07-physical-final.md`。
+  **已知缺陷/限制**：ORFS `final_report.tcl` 在写出 6_final.v/.sdc/.def/.odb/.spef
+  后于 VSS 电源连通检查报 PSM-0069 中止（`data_mem_quad2/quad3` 之间 30.36 µm
+  宏间通道内存在孤立 VSS 岛），完整 `6_report.json` 未生成、课程平台
+  `audit_platform_route.tcl` 的 PDN 检查为 **FAIL/HOLD**；NanoChat 布线后门级
+  复验未做；这些均在 `evidence/06-physical-status.md`、`07-physical-final.md`
+  如实披露，不继承冻结包原签核数字（原签核 setup +0.0648/hold +0.3252 只属于原实现）。
+
+## 2. 基线与环境重建
+
+原包是“结果包”而非完整构建仓库：缺 ROM bank 映射边界、顶层综合输入、
+3 个 BIOS 源文件，且 `VexRiscv_Full_4k.v` 仅存在于引用中。为了让优化可实际
+在 RTL 上重跑，我在独立目录恢复工具链并重建了 SoC（原包未改动）：
+
+- 工具：`riscv64-unknown-elf-gcc 14.2.0`、Verilator 5.032、GNU Make/CMake、
+  LiteX 2024.12 及 pythondata 依赖、Yosys 0.52；VexRiscv 用 SpinalHDL 重新生成；
+  ORFS `aabf2a39` + OpenROAD 干净构建 `90e29809`（无 Python 绑定）。
+- VexRiscv 配置 `--iCacheSize=4096 --dCacheSize=4096 --csrPluginConfig=all`，
+  SHA-256 `f74417c8...a44bae1`。`small` 配置下 `mcycle/minstret` 读出恒 0，
+  无法计时，所以用 `all` 暴露计数器；这与冻结包 profile（`1ee38dc4...`）不同。
+- 本地重建补丁见 `evidence/reconstruction.patch`：BIOS Makefile 移除缺失的
+  3 个 smoke 目标并把 `VPATH` 指向 `software/` 和 `integration/litex/bios/`；
+  `run_student_mini_cpu.py` 显式设置 `COURSE_ROOT`；缺失的两个 `.mem` 由
+  `numeric_luts.h` 生成。
+- 后果：重建基线的周期与冻结记录略有差异（P3-MINI-01 seed1：重建 52,815
+  cycles，冻结记录 54,219 cycles）。**优化前后所有对比都在同一重建基线上完成**；
+  同时报告“相对冻结包记录”的比值作为对照，不把两者混用。
+
+测试输入：`export_student_mini_input.py` 从冻结 `data/golden/vectors.jsonl`
+生成 1000×1936 字节输入，SHA-256
+`baafeaeb6b75e03a6df72a6841d043140154d74bfcbede6011eaf69948c83bf6`。
+
+## 3. 改动内容
+
+文件：`software/student_mini_scalar.c`、`software/operator_scalar.c`、
+`software/student_mini_native_nano.c`；完整补丁 `evidence/opt_software.patch`。
+
+### T1：循环不变式外提 + 内联/展开（不含算术算法变化）
+
+原 P3 内层循环每个 `j` 都重新执行 `word(p,16)`、`word(p,17)`、
+`real(p,16)*real(p,17)`、`word(p,19)` 等，并通过外部函数调用 `dot()`、
+`course_silu_q11()`、`course_int32_scale_to_q5_11()` 等。RV32IM 无硬件浮点，
+每次 `float` 乘法调用 `__mulsf3`，`word()` 每次按 4 个字节拼装。T1 把
+`scale_a*gate_scale`、`scale_a*up_scale`、`intermediate_scale*down_scale`
+在循环外计算一次，用 `p3_load32`（编译为 `lw`）和展开的 16 项 `p3_dot16`
+替换这些调用。IEEE-754 单精度乘法和整数加法顺序不变，结果逐位一致。
+
+### T2：精确整数算术替代 64 位除法与软浮点热点
+
+- Q5.11 缩放 `p3_scale_q5_11`：原实现 `round_divide_even_u64(product, 1<<k)`
+  在 RV32 调用 `__udivdi3/__umoddi3`。P3 gate/up 点积上界
+  `16*128*127 = 260096 < 2^19`，乘积 `product = |acc| * significand` 只有
+  43 位；改为显式 `(lo,hi)` 两 limb 的移位 + RNE 增量 + 饱和，不引用 64 位除法。
+- Q22→INT8 重量化 `p3_requant_i8`：先按 `127*S`（正）或 `128*S`（负）做
+  32 位饱和判定；需要舍入的分支分子必然 `< 2^31`，因此用一次 RV32 `divu`
+  和 `remainder = numerator - q*S` 完成精确 RNE，再饱和到 INT8。
+- `course_p3_silu_q11(int16_t)`：输入已是饱和 Q5.11 int16，原 clamp 可省，
+  RNE/32 后直接访问共享的 `course_silu_q11_q6_lut`（不复制 6 KB LUT）。
+- `p3_bf16_rne` 内联 BF16 RNE。
+- 同样位精确的快速路径用于 `mini_native_scalar_expert`（NanoChat 的 P3 专家）。
+
+位精确验证：6,000,000 组随机 scale/数值边界（含最大最小 scale、half-even 边界）
+与原 helper 0 差异；Nano expert 50,000 组随机权重/输入 0 差异；`student_mini_execute`
+1000 条输入与 golden 0 差异。
+
+## 4. 先预测、再验证
+
+改动前记录在 `evidence/01-prediction.md`（在首次优化 RTL 运行之前写入）：
+
+| 项目 | 改动前预测 | 实测 | 偏差与原因 |
+|---|---|---|---|
+| P3 指令数/行 | ~8.5k–10k（0.35× 基线） | 11,987 / 37,125 = 0.323× | 预测略保守，内联后指令更少 |
+| 2-row P3 cycles | 35k–45k（基线 100k–107k） | 36.6k（P3-MINI-02，基线 102k） | 落在区间内 |
+| P3 单题加速 | 2.2×–2.8× | 逐题几何平均 2.361×（对重建基线） | 符合 |
+| 全部 1000 题几何平均 | 约 1.34× | 1.4155× | 偏高，原因是 P1/P2/P3 的 ibus 字节都显著下降（I-cache 流量收益），CPI 不是常数 |
+| Nano 整次会话 | 只要 P3 占比≥4% 就 ≥2% | +23.3%（主指标 1.304×） | 代码布局同时使 ibus 下降 71.6%，收益高于纯 P3 占比估计 |
+
+## 5. 正确性与 RTL 结果
+
+- 重建基线 RTL 1000/1000 PASS；优化后 RTL 1000/1000 PASS，逐位 0 差异，
+  状态 0 差异；原始记录 `evidence/raw/{base_rtl1000,opt_rtl1000}/console.log`。
+- 优化后 RTL 运行（limit 1000）与 combined 运行的 1000 条记录均通过校验。
+
+| 算子 | 记录 | 基线均 cycles | 优化后均 cycles | 逐题几何平均 | 基线均指令 | 优化后均指令 | 基线 ibus 字节 | 优化后 ibus 字节 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| P1 | 330 | 23,770.4 | 22,063.8 | 1.1007× | 12,589.8 | 12,580.4 | 9,693.8 | 7,254.9 |
+| P2 | 340 | 37,058.5 | 34,536.6 | 1.0995× | 19,772.0 | 19,776.4 | 12,482.1 | 8,720.8 |
+| P3 | 330 | 76,792.9 | 26,321.9 | 2.3614× | 37,125.3 | 11,987.1 | 32,591.8 | 6,880.6 |
+| 全部 | 1000 | — | — | **1.4155×** | — | — | — | — |
+
+- 最差逐题加速 1.0182×；变慢 >5% 的题 0 个；变慢题清单为空。
+- 对照冻结包记录：P3 77,619.48→26,321.94（2.949×），全部 1000 题几何平均 1.5073×。
+- P1/P2 没有算法改动（指令数几乎不变），其周期下降来自代码布局变化导致
+  ibus 字节下降；报告不把它归功于“优化了 P1/P2 算法”。
+
+## 6. 消融与瓶颈解释（数据见 `evidence/04-ablation.md`）
+
+| 变体 | T1 | T2 | P3 均 cycles | P3 均指令 | P3 ibus | P3 dbus | 相对基线 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 基线 | 关 | 关 | 76,792.9 | 37,125.3 | 32,591.8 | 10,275.8 | 1.000× |
+| 关闭 T1 | 关 | 开 | 51,369.6 | 22,076.8 | 25,368.6 | 5,114.0 | 1.495× |
+| 关闭 T2 | 开 | 关 | 51,591.8 | 25,718.4 | 16,672.6 | 8,723.5 | 1.488× |
+| 全部开启 | 开 | 开 | 26,321.9 | 11,987.1 | 6,880.6 | 4,643.5 | 2.918× |
+
+三个变体各自 1000/1000 逐位通过。仅 T1 时软浮点/调用开销下降但 64 位除法仍在；
+仅 T2 时除法消失但每轮仍有重复 word/浮点乘法；两者同时开启把指令数降到基线的
+32.3%，并把 ibus 字节降到 21.1%。计数器（minstret、接受的总线字节）与汇编
+观察一致：基线 P3 内层每次迭代调用 `__udivdi3/__umoddi3`、`__mulsf3` 等，
+CPI≈2；优化后热点线性展开，I-cache 取指流量大幅下降。
+
+## 7. NanoChat（`evidence/05-nanochat.md`）
+
+同一镜像、同一问题“你好呀”：token 均为 `[23,52,109,4]`。
+
+| 指标 | 基线 | 优化后 | 提速 |
+|---|---:|---:|---:|
+| 首 token cycles | 2,617,086 | 1,950,259 | 1.342× |
+| 后 3 个 token 平均 cycles | 733,142 | 581,558 | 1.261× |
+| 整次会话 cycles（P3 主指标） | 4,816,724 | 3,695,186 | **1.304×（+23.3%）** |
+| P3 expert 算子累计 cycles | 883,065 | 287,840 | 3.068× |
+
+会话计数 p1/p2/p3 = 1/3/18，相同；整次会话 ibus 从 1,546,336 降到 439,040 字节。
+归因：P3 算子直接节省 595,225 cycles（总节省的 53.1%），其余来自固件布局
+导致的取指流量下降；两者均为本次固件改动的同条件实测结果。
+
+## 8. 代价、取舍与未测项
+
+- 代码大小：`student_mini_scalar.o .text` 3,244→4,888 B（+1,644 B）；
+  `operator_scalar.o .text` 3,528→3,608 B（+80 B）；`student_mini_native_nano.o`
+  .text 6,244→7,100 B（+856 B）。重建固件 ROM 10,440→10,882 words（+442 words，
+  +1,768 B，+4.2%），仍小于 25×512=12,800 words 上限；冻结包原镜像为 12,558 words。
+- 访存流量：P3 平均 ibus 32,592→6,881 B（-78.9%），dbus 10,276→4,644 B（-54.8%）。
+- 变慢题：0 题（最差仍快 1.8%）。
+- 优化后物理代价（新实测，详见第 9 节与 `evidence/07-physical-final.md`）：
+  重建物理顶层设计面积 10.409 mm²（13 个 SRAM 宏 9.387 mm² + 逻辑/时钟等
+  1.022 mm²；fill 单元另计）；最终 6_final.v 功能网表 88,812 个标准单元
+  +13 宏（gatesim 88,825 instances）；最终布线总长 14.819 m、via 895,338；
+  门级 SAIF 功耗/能耗：P1/P2/P3 10 窗均值总功耗 **158.040/159.890/174.476 mW**，
+  每窗能量 **21.214/21.226/35.786 µJ**（SAIF 注释 ≥98.156%；SRAM 宏内部动态
+  功耗未计，仅宏漏电/引脚电容计入，详见第 9 节）。
+  **不能**把冻结包原 CPU 顶层 8.915 mm² / 184.026 mW 当成优化后结果：
+  两者宏边界（37 vs 13）和实现不同。
+- **未测项（如实写未测/HOLD）**：
+  * NanoChat 在最终布线后 6_final.v 上的门级复验未测（物理 ROM 只含 opt1000 BIOS）；
+  * 优化前物理网表未重建，因此没有“同条件布线后网表提速”实测；
+  * 几何宏引脚接触审计脚本（需 OpenROAD Python 绑定）未运行；
+  * **VSS 电源网孤立岛问题未修复，课程平台 PDN 审计 FAIL/HOLD**（VDD 在删除
+    13 个布线 obstruction 后 PASS，VSS 在宏间通道 PSM-0069）。
+- 方案取舍（两个以上方案，含落选代价）：
+  1. 只做 T1：P3 1.488×，指令 25,718，ROM 增量较小，但保留 64 位除法热点；
+  2. 只做 T2：P3 1.495×，指令 22,077，dbus 仍高（8,723 B），收益被每轮
+     `word()`/软浮点掩盖；
+  3. T1+T2（采用）：P3 2.918×，Nano 会话 +23.3%，代价是 ROM +442 words 与
+     重新签核需求；
+  4. 改 VexRiscv 微架构（加分支预测/改 cache）：会影响全部负载与 CPU 物理
+     实现，且需要完整重做综合/布局布线，风险高，未采用。
+  5. 物理实现方案：冻结包 25 ROM bank 独立硬宏 + 顶层（37 宏）方案在重建流程中
+     遇到严重路由拥塞/耗时且缺原始 bank 边界输入；本次采用 25 bank 扁平化
+     +13 SRAM 宏 + 栅格化宏视图（面积/线长与冻结基线不同，见第 9 节披露）。
+
+## 9. 优化后物理重签核与门级复验（最终结果）
+
+方案 2 从重建 SoC 从零实现，最终变体 **`hierflat_dfi2`**，10 ns 时钟，
+tt 25°C 1.8V。完整边界披露、收敛链、限制与 B1 手算见
+`evidence/07-physical-final.md` 与 `evidence/06-physical-status.md`；
+主要实测：
+
+| 项目 | 最终实测 | 证据 |
+|---|---|---|
+| Setup WNS/TNS | **+0.021784 ns / 0.0**（独立 STA：6_final.odb + 6_final.spef） | `work_phys/final_dfi2/final_metrics.log`、`final_metrics.json` |
+| Hold WNS | **+0.202363 ns** | 同上 |
+| 详细布线 DRC | **0**（`5_route_drc.rpt` 0 字节） | `work_phys/final_dfi2/reports/` |
+| 天线 | **0**（`drt_antennas.log` 0 字节；`check_antennas=0`） | 同上、`audit_route.log` |
+| 面积/单元 | 10.409 mm² 设计面积；88,812 逻辑/时钟/tap 等标准单元 +13 宏（fill 1,405,575 另计）；宏 9.387 mm² | `final_metrics.log` |
+| 线长/via | 14,819,231 µm / 895,338 vias | WSL `work_phys/antfix6.log` |
+| 门级 1000 题 | 最终 6_final.v 全量 90,682,397 cycles 重放 0 mismatch（布线前 `merged_dfi` 同 trace 0 mismatch） | `work_gate/verilator_final_report.json`、`work_phys/final_dfi2/` |
+| 门级功耗/能耗 | P1/P2/P3 均值 **158.040/159.890/174.476 mW**（动态 157.522/159.371/173.957，漏电 0.519 mW）；每窗能量 21.214/21.226/35.786 µJ；SAIF 注释 ≥98.156%；宏内部动态未计 | `evidence/final_dfi2/power_summary.json`、`power_p3-seed01.rpt` |
+
+**限制与未完成（不冒充 PASS）**：
+1. ORFS `final_report.tcl` 在写出 6_final.v/.sdc/.def/.odb/.spef 后于
+   `analyze_power_grid -net VSS` 报 **PSM-0069** 中止（6_report.json 不完整）；
+   独立 STA/面积/功耗复算已补上，但课程平台审计 `audit_platform_route.tcl`
+   的 **PDN VDD/VSS 检查为 FAIL**（删除 13 个布线 obstruction 后 VDD PASS；
+   VSS 在 `data_mem_quad2/quad3` 间 30.36 µm 宏间通道内为孤立岛，PSM-0069）。
+   因此完整物理签核中电源网连通项为 **FAIL/HOLD**；D.2 清单明文的
+   timing/hold≥0、DRC=0、天线=0 三项已满足。
+2. 6_final.odb 写于删除 routing obstruction 之前，含 13 个仅用于布线的宏区
+   met3 阻塞框；6_final.def/v 已由 `final_outputs.tcl` 删除后写出。
+3. 宏引脚几何接触审计未运行（无 OpenROAD Python 绑定）；Tcl 审计给出 13 宏、
+   26/26 电源连接、5,473 信号引脚、0 unrouted。
+4. NanoChat 布线后门级复验未测/HOLD；物理网表 ROM 是 opt1000 的 10,882 words BIOS。
+5. 优化后物理实现是 13 宏扁平顶层、重建 VexRiscv profile、栅格化 SRAM LEF
+   抽象（非原宏 GDS LVS 等价）；冻结包 37 宏原签核数字只属于原基线。
+6. DFI 输出寄存器边界保留 1-cycle/169-bit，DFI co-sim 1000 条 payload 0 差异，
+   但逐记录周期偏移 min −13 / max +155 / mean +37.288 cycles，门级复验按 DFI
+   trace 的预期输出逐周期比对。
+
+## 10. 理解（C 部分）
+
+- **原理**：P1 是 Top-K 稀疏注意力（Q5.11 分数、Q1.15 exp、Q5.11 分数加权平均
+  后 BF16-RNE 输出）；P2 是分块在线 softmax 合并；P3 是 16 维 INT8 expert
+  MLP：INT8×INT8→INT32 点积，经 FP32 scale 量化到 Q5.11，SiLU 查表后与 up
+  门控相乘，以 Q22 定点重量化到 INT8，再点积 down 投影并按 `intermediate_scale*down_scale*route`
+  转 BF16。GPU 侧同一算子在 Vortex 上执行，有并行 warp/thread、L1/local memory
+  与独立功耗域；CPU 侧为 VexRiscv RV32IM 标量固件，无硬件浮点，软浮点与
+  64 位除法库调用是主要额外成本。
+- **瓶颈**：基线 P3 平均 76,793 cycles / 37,125 指令（CPI≈2.07），反汇编显示
+  热点在 16 次内层循环里的 64 位除法库调用、软浮点乘、逐字节 `word()` 调用
+  和重复的 LUT 查表；消融证明单独去掉任一项只到 ~1.49×，两项联合到 2.92×。
+  物理实现上，重建网表把 ROM bank 展平后出现跨宏长线，最差半周期
+  tag_mem→data_mem/DFI 路径约 4.8 ns 数据径（10 ns 约束下需局部重定时/驱动
+  调整），经时钟延迟/复合门/缓冲树 ECO 后收敛到 +0.0218 ns，说明在
+  10 ns、sky130 下长线负载与单元驱动选择比单元数更决定时序。
+- **实验设计**：所有变体使用同一冻结输入（SHA 校验）、同一时钟 10 ns、同一
+  Verilator/RISC-V 工具链、同一种子 1–10；每次只切换 T1/T2 一个因素；用
+  `minstret`、`mcycle`、ibus/dbus 字节计数器和原始输出逐位比对做交叉验证。
+  测量边界固定为 `student_mini_execute` 调用前后的 `mcycle`，没有缩短测试、
+  跳过校验、换输入或读 golden。物理/功耗对照另列：Tiny 固定窗口 30 个
+  （10 seed × P1/P2/P3），SAIF 由最终 6_final.v 门级 gatesim 生成，再在同一
+  6_final.odb/SPEF 上 `report_power`；向量无关静态功耗仅作报告对照。
+- **反思与迁移**：手算模型假设 CPI 不变，只按指令数预测 P3 2.2–2.8×，
+  实测 2.36×（逐题几何平均）/2.92×（均值），偏差来自 ibus 字节下降 79% 的
+  I-cache/总线收益；说明在 ROM 取指的小 cache 系统里，代码体积与布局和
+  算术指令同样重要。门级物理实现中，逻辑努力手算对 12 级关键段高估 4.3%，
+  而长线 Elmore 半耦合估算低估 STA 抽取连线延时 41%（耦合占 71%），说明
+  到 10 ns 边界时必须用抽取 SPEF 校核，不能只看门级 LE 或理想 RC。换到带硬件
+  乘法累加/浮点或更大 I-cache 的 CPU，T2 的除法收益会显著缩小，T1 的外提
+  收益仍在；换到有 64 位除法指令或 GPU 并行执行时，应重新预测并验证，不能
+  直接外推本数字。
+
+## 11. 复现与证据索引
+
+- 优化源码：`evidence/source/`；补丁：`evidence/opt_software.patch`；
+  重建补丁：`evidence/reconstruction.patch`。
+- 原始 RTL 日志/产物：`evidence/raw/{base_rtl1000,opt_rtl1000,abl_t1,abl_t2,base_combined,opt_combined}/`。
+- 汇总：`evidence/{base_1000.json,opt1_1000.json,abl_t1_1000.json,abl_t2_1000.json,speedup_v1.json,base_nano.json,opt_nano.json}`。
+- 物理最终证据：`evidence/07-physical-final.md`、`evidence/06-physical-status.md`；
+  大产物在 `work_phys/final_dfi2/`（6_final.v/.sdc/.def/.odb/.spef、final_metrics、
+  final_selected_paths、audit、PDN 测试、功耗/门级报告等）。
+- 环境/工具日志：`evidence/versions.json`、`evidence/00-INDEX.md`、
+  `evidence/SHA256SUMS`。
+- 未完成/限制：NanoChat 布线后门级复验 HOLD；优化前物理网表未重建；
+  几何宏引脚审计未运行；物理 PDN VSS 孤立岛审计 FAIL/HOLD（见第 9 节）。

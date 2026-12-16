@@ -1,0 +1,34 @@
+{
+  "status": 0,
+  "count": 4,
+  "cycles": 4816724,
+  "instructions": 2738471,
+  "ibus_bytes": 1546336,
+  "dbus_bytes": 705990,
+  "dma_bytes": 0,
+  "tokens": [
+    23,
+    52,
+    109,
+    4
+  ],
+  "elapsed_cycles": [
+    2617086,
+    3325523,
+    4059146,
+    4816512
+  ],
+  "op1_cycles": 189368,
+  "op2_cycles": 200372,
+  "op3_cycles": 883065,
+  "complete_count": 4,
+  "p1_calls": 1,
+  "p2_calls": 3,
+  "p3_calls": 18,
+  "first_token_cycles": 2617086,
+  "per_token_cycles_after_first": [
+    708437,
+    733623,
+    757366
+  ]
+}

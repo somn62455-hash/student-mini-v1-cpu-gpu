@@ -1,0 +1,207 @@
+{
+  "status": "HOLD",
+  "physical_evidence_complete": false,
+  "bindings": {
+    "/home/nay/cpup3/opt/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v": "f74417c861b32b918c1eb7347bb6465f2aec49b63f44aeac54cf33953a44bae1",
+    "/home/nay/cpup3/opt/sources/shared/rtl/course_csr.sv": "11be8320df1fc30f4c50981339137c5ba8ba06fc800d8dfd86eb20d7df4ff748",
+    "/home/nay/cpup3/opt/sources/shared/rtl/litex_wishbone_csr_bridge.sv": "cd68949a826b3ecc29c10e108fe8e2fa7ca26f3eb6fb2079f75c52c9ae8246b5",
+    "/home/nay/cpup3/opt/sources/shared/rtl/litex_descriptor_engine.sv": "7b10ac5626ae2da580be2f972926957520badd02162cc856adfffa7e03ea6c54",
+    "/home/nay/cpup3/opt/sources/shared/rtl/litex_native_dma_bridge.sv": "1a1c5df084a6b2098e6d4b9c40603481648a51ec515f87bb3327796143a29a68",
+    "/home/nay/cpup3/opt/sources/exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv": "dd757adb90ef1324fed153d9e70ec804f27d155bd767750f36c3b150287a7c3d",
+    "/home/nay/cpup3/opt/sources/shared/rtl/student_mini_native_dma_bridge.sv": "2bec75369ddc5bf3c6f5a0fbafbda6d58bd4e2d71d5d2cd9f977a65a669e3f97",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim.v": "3a3a33b7e597db106ecb62a1d333ff9b948c10dbb061cf15cd61a2b64199b535",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_mem_1.init": "32271c1643ede0c0fb73c3d16daa4502ae58380926bd0c92c61735dfee8cecf2",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_mem_4.init": "9c20e75a3c9e47ba6dc0011c0805dcde04614926dd6ee6325a9465b012e326d9",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_rom.init": "d07338dcef351668e5ff471c6c439486786edc9d611cdc6abb38f8d2ae812900",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_mem_3.init": "851946906ee1bcd471e20f9ef18cf709a83da96f6dd10f2bd60ee84ca85fb1a7",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_mem.init": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_sram.init": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/sim_mem_2.init": "4950cd5f068e04b928ba48446a14bb3cd09b9012fbc0600032fa4597884440e2",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/soc/gateware/build_sim.sh": "55edcaf92be51139f3c324272dc86ed6f7e946896b09e6249f2f9d4ceb3edab8",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/inputs.json": "cd9fc10dedcb1fcb75918d543501392adc9e98275be10b45b67ef4a4243ae4cb",
+    "/home/nay/cpup3/opt/sources/build/student-mini/cpu/273ac3a74cb6b95b08da21bfcacd5de5dd3fe178789ca10265e9525d9b75b25e/completion.json": "3d984bb6fb872ae634dc0b56bd01a13b203cc9d712555d416036b2e864873dfd",
+    "/home/nay/cpup3/opt/sources/scripts/export_student_mini_cpu_boundary.py": "489eb2413e638f33fccfbae8ade75af10848c85756eebed796ccf8a2daacb24a",
+    "/usr/bin/yosys": "30aa795bec7533dac08bad56309edb6ac70dd33f017c28082d3c1dae1012112f"
+  },
+  "external_boundary": "DFI SDRAM model only; the actual on-chip LiteDRAM controller/adapter is retained",
+  "top_memories": [
+    {
+      "name": "data_mem_grain0",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain1",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain10",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain11",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain12",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain13",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain14",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain15",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain2",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain3",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain4",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain5",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain6",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain7",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain8",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "data_mem_grain9",
+      "words": 512,
+      "width_bits": 8,
+      "bytes": 512
+    },
+    {
+      "name": "mem",
+      "words": 17,
+      "width_bits": 8,
+      "bytes": 17
+    },
+    {
+      "name": "rom",
+      "words": 10882,
+      "width_bits": 32,
+      "bytes": 43528
+    },
+    {
+      "name": "sram",
+      "words": 2048,
+      "width_bits": 32,
+      "bytes": 8192
+    },
+    {
+      "name": "storage",
+      "words": 16,
+      "width_bits": 10,
+      "bytes": 20
+    },
+    {
+      "name": "storage_1",
+      "words": 16,
+      "width_bits": 10,
+      "bytes": 20
+    },
+    {
+      "name": "storage_2",
+      "words": 8,
+      "width_bits": 25,
+      "bytes": 25
+    },
+    {
+      "name": "storage_3",
+      "words": 8,
+      "width_bits": 25,
+      "bytes": 25
+    },
+    {
+      "name": "storage_4",
+      "words": 8,
+      "width_bits": 25,
+      "bytes": 25
+    },
+    {
+      "name": "storage_5",
+      "words": 8,
+      "width_bits": 25,
+      "bytes": 25
+    },
+    {
+      "name": "storage_6",
+      "words": 3,
+      "width_bits": 130,
+      "bytes": 48
+    },
+    {
+      "name": "storage_7",
+      "words": 3,
+      "width_bits": 38,
+      "bytes": 14
+    },
+    {
+      "name": "tag_mem",
+      "words": 512,
+      "width_bits": 22,
+      "bytes": 1408
+    }
+  ],
+  "extraction_complete": true,
+  "reason": "Actual on-chip source boundary extracted; DFI replay/equivalence, ASIC reset semantics, mapped memories and routed power remain unqualified",
+  "elapsed_seconds": 3.7489708730008715,
+  "artifacts": {
+    "extract.ys": "926196962864938a2a71338942ccb65a75444cf8d356bf78efb5dd0600250d17",
+    "boundary.v": "d006b080a3caad3a23ac1af072d2079ad35a9a3a679eaa91ff5bafbb94962bc2",
+    "boundary.json": "f6315ce035ff890f10a64d5d5de7571bc69ddda74a26074a0abf7eedd0df50c0",
+    "sim-dfi-boundary.v": "6647287b6e2392859fb9883feab58a0c4a7a76ca4bee4a1094740ffc525692be",
+    "yosys.log": "f719384d0c36729502806e5134c2d76f4af13150562d81780390f7d30d9fcfb9"
+  }
+}

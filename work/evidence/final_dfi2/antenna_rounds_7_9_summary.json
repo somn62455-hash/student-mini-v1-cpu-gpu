@@ -1,0 +1,58 @@
+{
+  "variant": "hierflat_dfi2",
+  "rounds": [
+    {
+      "round": 7,
+      "mode": "default",
+      "rc": 0,
+      "seconds": 760.1,
+      "log": "/home/nay/cpup3/work_phys/antenna_dfi2_clean/antenna7.log",
+      "drc_report": "/home/nay/cpup3/tools/orfs/flow/reports/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_route_drc.antenna7.rpt",
+      "antenna_report": "/home/nay/cpup3/tools/orfs/flow/reports/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/drt_antennas.antenna7.log",
+      "antenna_before": 24,
+      "antenna_after": 6,
+      "drc_after": 0,
+      "diodes_inserted": 46,
+      "peak_rss_bytes": 6922383360,
+      "skipped": false,
+      "complete": true,
+      "accepted": true
+    },
+    {
+      "round": 8,
+      "mode": "default",
+      "rc": 0,
+      "seconds": 773.0,
+      "log": "/home/nay/cpup3/work_phys/antenna_dfi2_clean/antenna8.log",
+      "drc_report": "/home/nay/cpup3/tools/orfs/flow/reports/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_route_drc.antenna8.rpt",
+      "antenna_report": "/home/nay/cpup3/tools/orfs/flow/reports/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/drt_antennas.antenna8.log",
+      "antenna_before": 6,
+      "antenna_after": 1,
+      "drc_after": 0,
+      "diodes_inserted": 17,
+      "peak_rss_bytes": 6916136960,
+      "skipped": false,
+      "complete": true,
+      "accepted": true
+    },
+    {
+      "round": 9,
+      "mode": "default",
+      "rc": 0,
+      "seconds": 740.9,
+      "log": "/home/nay/cpup3/work_phys/antenna_dfi2_clean/antenna9.log",
+      "drc_report": "/home/nay/cpup3/tools/orfs/flow/reports/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/5_route_drc.antenna9.rpt",
+      "antenna_report": "/home/nay/cpup3/tools/orfs/flow/reports/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/drt_antennas.antenna9.log",
+      "antenna_before": 1,
+      "antenna_after": 1,
+      "drc_after": 0,
+      "diodes_inserted": 11,
+      "peak_rss_bytes": 6911488000,
+      "skipped": false,
+      "complete": true
+    }
+  ],
+  "accepted_round": 8,
+  "route_drc_errors": 0,
+  "antenna_nets_after": 1
+}
