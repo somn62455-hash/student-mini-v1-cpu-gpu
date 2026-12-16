@@ -1,0 +1,4 @@
+n=1000000
+scale_q5_11 half_up_mismatch=575 rate=0.000575 trunc_mismatch=39052 rate=0.039052
+requant_q22 half_up_mismatch=715 rate=0.000715 trunc_mismatch=111664 rate=0.111664
+bf16 half_up_mismatch=11 rate=0.000011 trunc_mismatch=500464 rate=0.500464

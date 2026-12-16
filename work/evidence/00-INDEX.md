@@ -11,6 +11,8 @@
 | `06-physical-status.md` | 最终物理重签核状态摘要与限制（PDN 修复后 VDD/VSS PASS、完整 6_report；Nano 门级 HOLD 等） |
 | `07-physical-final.md` | 最终物理/门级/功耗实测、PDN 修复与 B1 手算、DFI 边界披露与偏差 |
 | `08-nanochat-12q.md` | NanoChat 12 道冻结题逐 token 对齐 + 3 道开放题 RTL 原文、原因解释与 A3 证据 |
+| `09-report-supplements.md` | B2.3 方案速度/面积/功耗/代价对比、C1 换格式/舍入实验、C3 排除其他解释对照、C4 迁移预测 |
+| `format_alt_experiment.log`, `format_alt_experiment.c` | 100 万组边界样本上 RNE vs half-up/截断的 Q5.11/Q22/BF16 不一致率实验 |
 | `nano12/` | Nano-only RTL 测试 SoC 的构建/运行证据：results.json、逐题 console/result 日志、自定义 prompt 容量镜像头/manifest、bios.bin、sim.v 与脚本 |
 | `final_dfi2_pdnfix/` | **PDN 修复后最终小证据**：complete 6_report.json/log（73 指标 errors=0）、final_metrics/hold、audit VDD/VSS PASS、DRC/天线 0 报告、power_summary、门级/gatesim 记录（6_final.v 哈希未变）、修复与验证脚本 |
 | `final_dfi2/` | 修复前历史快照（旧 6_report 533 B、旧 PDN FAIL 审计/测试日志、旧 final_metrics/功耗/门级记录），仅历史对照 |

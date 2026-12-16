@@ -40,9 +40,14 @@
 - B3.1 时序方程：见 `07-physical-final.md` 的 setup/hold 实际数值代入核对；
   B3.2 条件（10 ns、1.8 V、tt 25°C、SAIF 100 MHz）已写明。
 - B 其余：报告保留预测/验证/取舍/条件/未完成声明（`REPORT.md`、`01-prediction.md`、
-  `04-ablation.md`、`05-nanochat.md`）；物理实现边界差异已披露。
+  `04-ablation.md`、`05-nanochat.md`）；B2.3 已补方案速度/代码-面积/功耗代价表
+  （未单独测功耗标注 HOLD），B4.3 列明引用/改动/未完成，物理实现边界差异已披露；
+  详见 `09-report-supplements.md`。
 - C：报告给出原理、瓶颈、消融/控制变量、预测偏差与迁移分析，并新增物理关键路径
-  LE/Elmore/αCV²f 偏差与适用范围讨论。
+  LE/Elmore/αCV²f 偏差与适用范围讨论；C1 补 100 万组 RNE vs half-up/截断格式实验
+  （`format_alt_experiment.log`）；C3 用未改算法 P1/P2 的指令/ibus/cycles 对照量化
+  布局效应并写明测量边界；C4 给出换 CPU/格式/工艺的可验证预测，详见
+  `09-report-supplements.md`。
 
 ## 明确未完成/已知缺陷（不冒充完成）
 
