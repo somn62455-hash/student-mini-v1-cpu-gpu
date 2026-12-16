@@ -1,0 +1,46 @@
+{
+  "index": 10,
+  "slug": "frozen10",
+  "domain": "arithmetic",
+  "question": "1+1是多少？",
+  "prompt_tokens": [
+    1,
+    2,
+    7,
+    6,
+    7,
+    73,
+    49,
+    59,
+    111,
+    3
+  ],
+  "status": 0,
+  "count": 5,
+  "cycles": 5779544,
+  "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+  ],
+  "decoded_text": "等于二。",
+  "expected_tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+  ],
+  "token_match": true,
+  "op_cycles": {
+    "1": 353918,
+    "2": 362053,
+    "3": 464478
+  },
+  "complete": true,
+  "elapsed_s": 16.5,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q10_frozen10",
+  "console_sha256": "d2d437309554b06903a000a393ca1bf40676533930f12eeccb9b459bda62f39c"
+}

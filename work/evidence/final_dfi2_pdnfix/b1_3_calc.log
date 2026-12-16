@@ -1,0 +1,9 @@
+NEW_SPEF nets 90843 total_cap_pF 2667.685174285
+OLD_SPEF nets 90843 total_cap_pF 2667.685157885 delta_pF 0.000016400
+p1 seed1 window 1 cycles 13697 toggles 175275991 toggle/net/cyc 0.1175 alpha 0.0588 P_hand_sw_mW 50.8 reported_sw_mW 80.5 reported_internal_mW 72.5 reported_total_mW 153.4 dynamic 152.9 leakage 0.519 energy_uJ 21.015 annot% 98.16
+p2 seed1 window 331 cycles 13326 toggles 182718804 toggle/net/cyc 0.1259 alpha 0.063 P_hand_sw_mW 54.4 reported_sw_mW 87.0 reported_internal_mW 73.8 reported_total_mW 161.4 dynamic 160.8 leakage 0.519 energy_uJ 21.502 annot% 98.16
+p3 seed1 window 661 cycles 20471 toggles 316323318 toggle/net/cyc 0.1419 alpha 0.071 P_hand_sw_mW 61.3 reported_sw_mW 98.6 reported_internal_mW 76.4 reported_total_mW 175.5 dynamic 175.0 leakage 0.519 energy_uJ 35.922 annot% 98.16
+SUMMARY
+p1 {"seeds": 10, "mean_total_mw": 158.04038660717197, "mean_dynamic_mw": 157.5216829776764, "mean_leakage_mw": 0.518703629495576, "mean_energy_j": 2.1214237768841966e-05, "min_annotation_percent": 98.15624036979969}
+p2 {"seeds": 10, "mean_total_mw": 159.890493133571, "mean_dynamic_mw": 159.37178805470467, "mean_leakage_mw": 0.5187050788663328, "mean_energy_j": 2.1225760165566637e-05, "min_annotation_percent": 98.15624036979969}
+p3 {"seeds": 10, "mean_total_mw": 174.4761398236733, "mean_dynamic_mw": 173.95743802189827, "mean_leakage_mw": 0.5187018017750233, "mean_energy_j": 3.5785907415956316e-05, "min_annotation_percent": 98.15624036979969}

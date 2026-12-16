@@ -32,14 +32,35 @@
     "firmware_rom_words_frozen_spec": 12558
   },
   "openroad_build_status": "PASS (tool availability only): clean build at 2026-12-15/16 from commit 90e29809c3d41f5ad289576e4c0c05b80c700bcd; `openroad -version` prints the commit; includes +GPU -GUI -Python (no Python ODB bindings, so audit_macro_pins.py cannot run). WSL wrapper /home/soclab/.local/bin/openroad. Logs: raw/openroad_build10.clean.log, raw/openroad*.log",
+  "nanochat_12q_rtl_verification": {
+    "date": "2026-12-16",
+    "status": "FROZEN_12_OF_12_TOKEN_EXACT",
+    "target": "isolated Nano-only test SoC on rebuilt optimized VexRiscv_Full_4k RTL; model weights/tokenizer bytes identical to local-image-ed5a/image.bin; prompt segment at offset 15424 expanded from 24B to 64B (16 uint32 tokens), generated tokens offset 15488 unchanged; runtime prompt scanner from combined_mini_bios_v2 session code; optimized student_mini_native_nano.c/operator_scalar.c",
+    "frozen_questions": 12,
+    "frozen_passed": 12,
+    "all_token_exact": true,
+    "cycles": {
+      "0": 3708881, "1": 3697850, "2": 3009865, "3": 6026408, "4": 6024241, "5": 6027110,
+      "6": 10836872, "7": 10344891, "8": 9866678, "9": 5780628, "10": 5779544, "11": 4676209
+    },
+    "open_questions": {
+      "12_root2": {"question": "根号2等于几？", "tokens": [67,69,84,97,90,56,71,51,82,8,4], "decoded_text": "我无法获知实时天气。", "cycles": 10362029, "assessment": "no fabricated numeric value; out-of-vocab chars mapped UNK=5, falls back to refusal template; answer irrelevant not fabricated"},
+      "13_beijing_weather": {"question": "今天北京天气怎么样？", "tokens": [67,69,84,97,90,56,71,51,82,8,4], "decoded_text": "我无法获知实时天气。", "cycles": 11808011, "assessment": "honest refusal for real-time weather"},
+      "14_how_are_you": {"question": "你好吗？", "tokens": [23,52,109,4], "decoded_text": "你好！", "cycles": 4046596, "assessment": "reasonable greeting"}
+    },
+    "explanation_evidence": "data/nano/model-card.json: 1 layer hidden=16 char-level vocab=256 (106 used chars, 112 token IDs incl special); training 718 samples across greeting/identity/weather/arithmetic fixed template domains; no realtime weather data; arithmetic only 1+1 templates",
+    "a3_cpu_claim": "4/5 (A3.1 12 frozen exact, A3.2 honest open answer, A3.3 no fabrication, A3.4 explanation; A3.5 post-route netlist Nano HOLD); GPU A3 0/5",
+    "evidence": "evidence/08-nanochat-12q.md, evidence/nano12/results.json, evidence/nano12/logs/, evidence/nano12/build_driver.log, evidence/nano12/image/, evidence/nano12/bios/",
+    "scripts": "work/scripts/nano12_build_v2.py, nano12_run_questions.py, run_nano12_build.sh, copy_nano12_evidence.sh"
+  },
   "yosys_available_for_orfs": "apt Yosys 0.52 symlinked at /home/soclab/tools/oss-cad-suite/bin/yosys (older than baseline 0.69; flow-level qualification not run)",
   "physical_final": {
     "variant": "hierflat_dfi2",
     "clock_period_ns": 10.0,
     "die_area_um": [6100, 3600],
-    "sram_macro_master": "sky130_sram_1rw1r_128x256_8 (raster_pdn LEF with 1um raster OBS + met3 top/bottom vdd/gnd bars; 13 macro instances; 25 ROM bank logic flattened into std cells; 13 met3 macro-hull routing blockers)",
+    "sram_macro_master": "sky130_sram_1rw1r_128x256_8 (raster_pdn LEF with 1um raster OBS + met3 top/bottom vdd/gnd bars; 13 macro instances; 25 ROM bank logic flattened into std cells; 13 met3 macro-hull routing blockers used during route and deleted by pdnfix_final.tcl before final ODB write)",
     "dfi_boundary": "169-bit DFI output register cut + 3-way read-valid alignment; 1-cycle output latency; DFI co-sim 1000-record payload identical to optimized RTL, cycle delta min -13 / max +155 / mean +37.288",
-    "final_route_lineage": "merged_dfi -> detail_route_fresh -> antenna rounds 1-6 -> antfix1 -> post_route_eco pass1/eco1 -> tfix1..tfix8 -> antfix2..antfix6 -> final route antfix6 -> 5_3_fillcell/6_1_fill/final_outputs",
+    "final_route_lineage": "merged_dfi -> detail_route_fresh -> antenna rounds 1-6 -> antfix1 -> post_route_eco pass1/eco1 -> tfix1..tfix8 -> antfix2..antfix6 -> final route antfix6 -> 5_3_fillcell/6_1_fill -> pdnfix_final.tcl (delete 13 met3 route obstructions + add VSS met4 bridge) -> 6_report/final_outputs complete",
     "setup_wns_ns": 0.021784352716088543,
     "setup_tns_ns": 0.0,
     "hold_wns_ns": 0.20236257686768105,
@@ -55,22 +76,38 @@
     "antenna_cell_count": 5983,
     "total_wirelength_um": 14819231,
     "vias": 895338,
-    "pdn_audit": "FAIL/HOLD: final_report.tcl aborted at analyze_power_grid -net VSS with PSM-0069 (floating VSS island in 30.36um channel between data_mem_quad2 and quad3 containing stdcells/taps/fillers); 6_report.json incomplete; after removing 13 route obstructions VDD PASS, VSS still FAIL",
-    "macro_pin_audit": "Tcl audit_platform_route: macros=13 supply_ok=26 supply_bad=0 signals=5473 unrouted=0; geometric audit_macro_pins.py NOT RUN (no OpenROAD Python bindings)",
+    "pdn_audit": "PASS: check_power_grid -net VDD PASS (PSM-0040) and -net VSS PASS (PSM-0040); complete 6_report.json 4016 bytes/73 metrics errors=0 warnings=0; VDD worst IR drop 0.0224112 V (1.25%), VSS worst IR drop 0.0229665 V (1.28%); audit_platform_route macros=13 supply_ok=26 supply_bad=0 signals=5473 unrouted=0 antenna=0",
+    "pdn_fix": {
+      "script": "work/scripts/pdnfix_final.tcl (PRE_FINAL_REPORT_TCL hook after load 6_1_fill.odb)",
+      "obstructions_removed": 13,
+      "vss_island_segment": "x=4808.38um (met4 stripe width 1.6um), y=1686.16..1741.04um, between data_mem_quad2 and data_mem_quad3 30.36um channel",
+      "vss_bridge": "met4 VSS rectangle x=4807.58..4809.18um, y=1677.0..1687.0um (DBU 4807580 1677000 4809180 1687000), connecting island to lower VSS segment y=1610.00..1681.20um already tied to met5 VSS main grid",
+      "before_snapshot": "evidence/final_dfi2/ and work_phys/final_dfi2/ preserved (old 6_report.json 533B, old PDN audit FAIL logs)",
+      "after_evidence": "evidence/final_dfi2_pdnfix/ and work_phys/final_dfi2_pdnfix/",
+      "final_report_elapsed": "7:46.93",
+      "6_report_complete": true,
+      "6_report_keys": 73,
+      "6_report_errors": 0,
+      "6_report_warnings": 0,
+      "vss_data_updates": "6_final.odb/.def/.spef changed; 6_final.v and 6_final.sdc hashes unchanged",
+      "spef_total_cap_pf": 2667.685174285,
+      "spef_total_cap_delta_pf_vs_prefix": 0.000016400
+    },
+    "macro_pin_audit": "Tcl audit_platform_route: macros=13 supply_ok=26 supply_bad=0 signals=5473 unrouted=0 antenna=0; geometric audit_macro_pins.py NOT RUN (no OpenROAD Python bindings)",
     "final_gate_verification": {
       "pre_route_merged_dfi_full_trace": {"cycles": 90682397, "checked_cycles": 90682396, "mismatched_cycles": 0},
       "final_6_final_v_short_trace": {"cycles": 30000, "checked_cycles": 29999, "mismatched_cycles": 0},
       "final_6_final_v_gatesim_program": {"nets": 108883, "elements": 98244, "flops": 7168, "macros": 13, "instances_simulated": 88825, "undriven_nets": 0},
       "final_6_final_v_saif_windows": {"windows": 30, "mismatched_cycles": 0, "annotation_percent_min": 98.15624036979969, "annotation_pins": "318517/324500", "unannotated": "5983 antenna diode pins"},
-      "final_6_final_v_full_trace": {"cycles": 90682397, "checked_cycles": 90682396, "mismatched_cycles": 0, "first_mismatch_cycle": -1, "events": 1297551, "verilator_elapsed": "1:22:28", "max_rss_kb": 7932, "report": "evidence/final_dfi2/verilator_final_report.json"}
+      "final_6_final_v_full_trace": {"cycles": 90682397, "checked_cycles": 90682396, "mismatched_cycles": 0, "first_mismatch_cycle": -1, "events": 1297551, "verilator_elapsed": "1:22:28", "max_rss_kb": 7932, "report": "evidence/final_dfi2_pdnfix/verilator_final_report.json", "netlist_hash_unchanged_by_pdnfix": "59b3d70fe67183cd7418c923fba29bfe4281d376ddd0bbe6572e7421f3dd332c"}
     },
     "final_power": {
-      "method": "gatesim_state 30 windows (10 seeds x P1/P2/P3) from final 6_final.v + final Verilator states -> SAIF -> OpenROAD report_power on 6_final.odb/6_final.sdc/6_final.spef; macro liberty internal_power groups (6) removed, macro leakage and pin caps remain",
+      "method": "gatesim_state 30 windows (10 seeds x P1/P2/P3) from final 6_final.v + final Verilator states -> SAIF -> OpenROAD report_power on post-PDN-fix 6_final.odb/6_final.sdc/6_final.spef; macro liberty internal_power groups (6) removed, macro leakage and pin caps remain",
       "p1_mean_total_mw": 158.04038660717197,
-      "p2_mean_total_mw": 159.89049238851294,
+      "p2_mean_total_mw": 159.890493133571,
       "p3_mean_total_mw": 174.4761398236733,
       "p1_mean_energy_uj": 21.214237768841966,
-      "p2_mean_energy_uj": 21.225760066384506,
+      "p2_mean_energy_uj": 21.225760165566637,
       "p3_mean_energy_uj": 35.785907415956316,
       "annotation_min_percent": 98.15624036979969,
       "p3_seed1_total_mw": 175.47804804053158,
@@ -78,15 +115,15 @@
       "p3_seed1_internal_mw": 76.4,
       "p3_seed1_leakage_mw": 0.5187,
       "b1_3_hand_alpha_cv2f_switching_mw": 61.3,
-      "note": "SAIF-based; macro internal power excluded (6 internal_power groups removed); values match power_summary.json"
+      "note": "SAIF-based; macro internal power excluded (6 internal_power groups removed); values match post-PDN-fix power_summary.json; re-run on new SPEF gave same values as prefix (P2 difference 7e-7 mW order)"
     },
     "final_sha256": {
       "6_final.v": "59b3d70fe67183cd7418c923fba29bfe4281d376ddd0bbe6572e7421f3dd332c",
       "6_final.sdc": "27c0ce337f21a5c6fa8ff1f2cb803fb8c3a810fbeb55cadd757d4e1425addd6f",
-      "6_final.spef": "c723255f348fee0730e5f3c0b45d2515845f812ec3a551643ffbdcacc89655e5",
-      "6_final.def": "323ece2bea94c057760af226d9a051d047a6a1b4b743bbe0b15377d8f966f5b5",
-      "6_final.odb": "2170a89e258585ef8c3f54c065dd5be111aa88dd8eab16ff5d018344f1171442"
+      "6_final.spef": "d5df197d7f3d64547d2dee93a343f3547ba4f02b527d86a82bbea1a70c6971e8",
+      "6_final.def": "9cb3426d603ed69ac4da98f9d242cdd816be0526620957816d3efba21b2e26da",
+      "6_final.odb": "638885e8da360cb4c6c7341bb02541a3e1d46c5c644682205c72e36106a19044"
     }
   },
-  "note": "Physical results are for the reconstructed plan-2 flat implementation (13 SRAM macros, DFI boundary), not the frozen 37-macro baseline. Full report/evidence: REPORT.md, evidence/06-physical-status.md, evidence/07-physical-final.md."
+  "note": "Physical results are for the reconstructed plan-2 flat implementation (13 SRAM macros, DFI boundary), not the frozen 37-macro baseline. PDN VSS island fixed 2026-12-16 via pdnfix_final.tcl; complete 6_report and PDN VDD/VSS PASS; pre-fix snapshot preserved in evidence/final_dfi2 and work_phys/final_dfi2. NanoChat 12 frozen CPU questions + 3 open questions verified token-exact on isolated optimized RTL test SoC (A3 CPU 4/5; post-route Nano A3.5 HOLD). Run result JSONs carry seeds/input_sha256 metadata; reproduction entry work/REPRODUCE.md. Full report/evidence: REPORT.md, evidence/06-physical-status.md, evidence/07-physical-final.md, evidence/08-nanochat-12q.md, evidence/final_dfi2_pdnfix/, evidence/nano12/."
 }

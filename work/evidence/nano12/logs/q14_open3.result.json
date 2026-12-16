@@ -1,0 +1,36 @@
+{
+  "index": 14,
+  "slug": "open3",
+  "domain": "open",
+  "question": "你好吗？",
+  "prompt_tokens": [
+    1,
+    2,
+    23,
+    52,
+    36,
+    111,
+    3
+  ],
+  "status": 0,
+  "count": 4,
+  "cycles": 4046596,
+  "tokens": [
+    23,
+    52,
+    109,
+    4
+  ],
+  "decoded_text": "你好！",
+  "expected_tokens": null,
+  "token_match": null,
+  "op_cycles": {
+    "1": 228962,
+    "2": 212858,
+    "3": 332549
+  },
+  "complete": true,
+  "elapsed_s": 11.3,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q14_open3",
+  "console_sha256": "4b6b0bb9e8d0e7c8aecde4553dcb9b9a3e5eb4c34c9efc4baf756d0d293045c9"
+}

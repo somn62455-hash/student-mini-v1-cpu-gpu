@@ -1,0 +1,46 @@
+{
+  "index": 12,
+  "slug": "open1",
+  "domain": "open",
+  "question": "根号2等于几？",
+  "prompt_tokens": [
+    1,
+    2,
+    5,
+    5,
+    5,
+    92,
+    16,
+    27,
+    111,
+    3
+  ],
+  "status": 0,
+  "count": 11,
+  "cycles": 10362029,
+  "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "decoded_text": "我无法获知实时天气。",
+  "expected_tokens": null,
+  "token_match": null,
+  "op_cycles": {
+    "1": 353011,
+    "2": 1084042,
+    "3": 664436
+  },
+  "complete": true,
+  "elapsed_s": 32.2,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q12_open1",
+  "console_sha256": "42257cb32d54c619823938b102084d7e74f40ef2bdff8520e5e56e3637dbb3df"
+}

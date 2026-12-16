@@ -1,0 +1,47 @@
+{
+  "index": 3,
+  "slug": "frozen03",
+  "domain": "identity",
+  "question": "你叫什么",
+  "prompt_tokens": [
+    1,
+    2,
+    23,
+    33,
+    17,
+    14,
+    3
+  ],
+  "status": 0,
+  "count": 7,
+  "cycles": 6026408,
+  "tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+  ],
+  "decoded_text": "我是小助手。",
+  "expected_tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+  ],
+  "token_match": true,
+  "op_cycles": {
+    "1": 231669,
+    "2": 471646,
+    "3": 433174
+  },
+  "complete": true,
+  "elapsed_s": 21.4,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q03_frozen03",
+  "console_sha256": "6ce96c03febb59b7b01af93fcf52a29142e008139535da7541b08580d3be1e3a"
+}

@@ -1,0 +1,59 @@
+{
+  "index": 6,
+  "slug": "frozen06",
+  "domain": "weather",
+  "question": "今天天气怎么样？",
+  "prompt_tokens": [
+    1,
+    2,
+    18,
+    51,
+    51,
+    82,
+    63,
+    14,
+    80,
+    111,
+    3
+  ],
+  "status": 0,
+  "count": 11,
+  "cycles": 10836872,
+  "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "decoded_text": "我无法获知实时天气。",
+  "expected_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "token_match": true,
+  "op_cycles": {
+    "1": 394190,
+    "2": 1140664,
+    "3": 699308
+  },
+  "complete": true,
+  "elapsed_s": 34.6,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q06_frozen06",
+  "console_sha256": "ebd2fb77c8119114432a1a59a510a4e1fdb70d0aa91c4d93ddaab4e3e55a885e"
+}

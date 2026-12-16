@@ -1,0 +1,40 @@
+{
+  "index": 1,
+  "slug": "frozen01",
+  "domain": "greeting",
+  "question": "早上好",
+  "prompt_tokens": [
+    1,
+    2,
+    70,
+    10,
+    52,
+    3
+  ],
+  "status": 0,
+  "count": 4,
+  "cycles": 3697850,
+  "tokens": [
+    23,
+    52,
+    109,
+    4
+  ],
+  "decoded_text": "你好！",
+  "expected_tokens": [
+    23,
+    52,
+    109,
+    4
+  ],
+  "token_match": true,
+  "op_cycles": {
+    "1": 189652,
+    "2": 195310,
+    "3": 297758
+  },
+  "complete": true,
+  "elapsed_s": 12.3,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q01_frozen01",
+  "console_sha256": "30ebf4dfa421140411406587792abdb2b68671eba598a10d22f67fbe7bf2539b"
+}

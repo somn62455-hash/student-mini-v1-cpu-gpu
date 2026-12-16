@@ -1,0 +1,57 @@
+{
+  "index": 8,
+  "slug": "frozen08",
+  "domain": "weather",
+  "question": "现在冷不冷？",
+  "prompt_tokens": [
+    1,
+    2,
+    87,
+    47,
+    26,
+    12,
+    26,
+    111,
+    3
+  ],
+  "status": 0,
+  "count": 11,
+  "cycles": 9866678,
+  "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "decoded_text": "我无法获知实时天气。",
+  "expected_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "token_match": true,
+  "op_cycles": {
+    "1": 308496,
+    "2": 1016288,
+    "3": 633597
+  },
+  "complete": true,
+  "elapsed_s": 32.7,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q08_frozen08",
+  "console_sha256": "95d28384c778044a1ce2eee5d8f2a21f9aec34bda56f5b3008c6914a3ffe21aa"
+}

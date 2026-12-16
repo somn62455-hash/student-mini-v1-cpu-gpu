@@ -1,0 +1,58 @@
+{
+  "index": 7,
+  "slug": "frozen07",
+  "domain": "weather",
+  "question": "今天会下雨吗？",
+  "prompt_tokens": [
+    1,
+    2,
+    18,
+    51,
+    21,
+    11,
+    107,
+    36,
+    111,
+    3
+  ],
+  "status": 0,
+  "count": 11,
+  "cycles": 10344891,
+  "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "decoded_text": "我无法获知实时天气。",
+  "expected_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "token_match": true,
+  "op_cycles": {
+    "1": 347347,
+    "2": 1076195,
+    "3": 665314
+  },
+  "complete": true,
+  "elapsed_s": 33.9,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q07_frozen07",
+  "console_sha256": "44afb4c11f7207573b91687c4fdf8b3cf2d04f68b1e16e3d368ca92ba9ef697f"
+}

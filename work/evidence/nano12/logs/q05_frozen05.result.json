@@ -1,0 +1,47 @@
+{
+  "index": 5,
+  "slug": "frozen05",
+  "domain": "identity",
+  "question": "介绍自己",
+  "prompt_tokens": [
+    1,
+    2,
+    19,
+    94,
+    96,
+    60,
+    3
+  ],
+  "status": 0,
+  "count": 7,
+  "cycles": 6027110,
+  "tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+  ],
+  "decoded_text": "我是小助手。",
+  "expected_tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+  ],
+  "token_match": true,
+  "op_cycles": {
+    "1": 228279,
+    "2": 475413,
+    "3": 434265
+  },
+  "complete": true,
+  "elapsed_s": 19.5,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q05_frozen05",
+  "console_sha256": "1c3021c8644daf08fcb339f152437636efa54716d0497a135eb2dac1acd30481"
+}

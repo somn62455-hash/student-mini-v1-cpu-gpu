@@ -1,0 +1,49 @@
+{
+  "index": 13,
+  "slug": "open2",
+  "domain": "open",
+  "question": "今天北京天气怎么样？",
+  "prompt_tokens": [
+    1,
+    2,
+    18,
+    51,
+    5,
+    5,
+    51,
+    82,
+    63,
+    14,
+    80,
+    111,
+    3
+  ],
+  "status": 0,
+  "count": 11,
+  "cycles": 11808011,
+  "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "decoded_text": "我无法获知实时天气。",
+  "expected_tokens": null,
+  "token_match": null,
+  "op_cycles": {
+    "1": 479663,
+    "2": 1258370,
+    "3": 763621
+  },
+  "complete": true,
+  "elapsed_s": 34.6,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q13_open2",
+  "console_sha256": "b2ff2a1cf6e8f72ee417ae57d326a77f85d290bacf7fb0a0fe6dae8904c14e54"
+}

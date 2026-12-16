@@ -1,0 +1,15 @@
+{"index": 2, "q": "嗨", "tokens": [23, 52, 109, 4], "expected": [23, 52, 109, 4], "match": true, "status": 0, "cycles": 3009865, "elapsed": 11.4}
+{"index": 1, "q": "早上好", "tokens": [23, 52, 109, 4], "expected": [23, 52, 109, 4], "match": true, "status": 0, "cycles": 3697850, "elapsed": 12.3}
+{"index": 3, "q": "你叫什么", "tokens": [67, 73, 58, 30, 68, 8, 4], "expected": [67, 73, 58, 30, 68, 8, 4], "match": true, "status": 0, "cycles": 6026408, "elapsed": 21.4}
+{"index": 4, "q": "你是谁呀", "tokens": [67, 73, 58, 30, 68, 8, 4], "expected": [67, 73, 58, 30, 68, 8, 4], "match": true, "status": 0, "cycles": 6024241, "elapsed": 21.4}
+{"index": 5, "q": "介绍自己", "tokens": [67, 73, 58, 30, 68, 8, 4], "expected": [67, 73, 58, 30, 68, 8, 4], "match": true, "status": 0, "cycles": 6027110, "elapsed": 19.5}
+{"index": 6, "q": "今天天气怎么样？", "tokens": [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4], "expected": [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4], "match": true, "status": 0, "cycles": 10836872, "elapsed": 34.6}
+{"index": 7, "q": "今天会下雨吗？", "tokens": [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4], "expected": [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4], "match": true, "status": 0, "cycles": 10344891, "elapsed": 33.9}
+{"index": 8, "q": "现在冷不冷？", "tokens": [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4], "expected": [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4], "match": true, "status": 0, "cycles": 9866678, "elapsed": 32.7}
+{"index": 9, "q": "一加一等于几？", "tokens": [92, 16, 15, 8, 4], "expected": [92, 16, 15, 8, 4], "match": true, "status": 0, "cycles": 5780628, "elapsed": 18.6}
+{"index": 10, "q": "1+1是多少？", "tokens": [92, 16, 15, 8, 4], "expected": [92, 16, 15, 8, 4], "match": true, "status": 0, "cycles": 5779544, "elapsed": 16.5}
+{"index": 11, "q": "一加一？", "tokens": [92, 16, 15, 8, 4], "expected": [92, 16, 15, 8, 4], "match": true, "status": 0, "cycles": 4676209, "elapsed": 15.0}
+{"index": 12, "q": "根号2等于几？", "tokens": [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4], "expected": null, "match": null, "status": 0, "cycles": 10362029, "elapsed": 32.2}
+{"index": 13, "q": "今天北京天气怎么样？", "tokens": [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4], "expected": null, "match": null, "status": 0, "cycles": 11808011, "elapsed": 34.6}
+{"index": 14, "q": "你好吗？", "tokens": [23, 52, 109, 4], "expected": null, "match": null, "status": 0, "cycles": 4046596, "elapsed": 11.3}
+rc=True

@@ -639,5 +639,40 @@
   "first_mismatches": [],
   "status_mismatches_detail": [],
   "geomean_case_speedup": 1.4159078953802873,
-  "slower_cases": []
+  "slower_cases": [],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "input_sha256": "baafeaeb6b75e03a6df72a6841d043140154d74bfcbede6011eaf69948c83bf6",
+  "metadata": {
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "records_per_case": 10,
+    "cases": 100,
+    "records": 1000,
+    "input_sha256": "baafeaeb6b75e03a6df72a6841d043140154d74bfcbede6011eaf69948c83bf6",
+    "vectors_jsonl": "data/golden/vectors.jsonl",
+    "vectors_jsonl_sha256": "b96fc48dc57b6792203c39682dc08c51c65187f03c2e8f54444f32892858b974",
+    "record_order": "100 cases x seeds 1..10, matching exported inputs.bin (1936 bytes/record)",
+    "clock_period_ns": 10.0
+  }
 }

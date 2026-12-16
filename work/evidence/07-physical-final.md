@@ -1,18 +1,23 @@
 # 优化后物理重签核与门级复验（2026-12-16，方案 2 重建流程）
 
+> 本文件为 2026-12-16 PDN 修复后的最终记录；修复前快照保留在
+> `final_dfi2/` 与 `../../work_phys/final_dfi2/`（不再作为最终签核结论）。
+
 ## 1. 结果摘要
 
 | 项目 | 实测值 | 证据 |
 |---|---|---|
-| 变体/时钟 | `hierflat_dfi2`，10 ns（`create_clock -period 10.0000`） | `../work_phys/final_dfi2/6_final.sdc`、`logs/6_report.log` |
-| Setup 裕量 | **WNS +0.021784 ns，TNS 0.0 ns**（最终 6_final.odb + 6_final.spef，tt 25°C 1.8V） | `../work_phys/final_dfi2/final_metrics.log`、`final_metrics.json` |
-| Hold 裕量 | **WNS +0.202363 ns** | 同上 |
-| 详细布线 DRC | **0**（`5_route_drc.rpt` 为 0 字节；DRT 末轮 `Number of violations = 0`） | `reports/5_route_drc.rpt`、`../work_phys/antfix6.log` |
+| 变体/时钟 | `hierflat_dfi2`，10 ns（`create_clock -period 10.0000`） | `../../work_phys/final_dfi2_pdnfix/6_final.sdc`、`logs/6_report.log` |
+| Setup 裕量 | **WNS +0.021784 ns，TNS 0.0 ns**（最终 6_final.odb + 6_final.spef，tt 25°C 1.8V） | `../../work_phys/final_dfi2_pdnfix/final_metrics.log`、`final_metrics.json` |
+| Hold 裕量 | **WNS +0.202363 ns** | 同上、`final_hold_path.log` |
+| 详细布线 DRC | **0**（`5_route_drc.rpt` 为 0 字节；DRT 末轮 `Number of violations = 0`） | `reports/5_route_drc.rpt`、`../../work_phys/antfix6.log` |
 | 天线 | **0 net / 0 pin**（`drt_antennas.log` 为 0 字节；最终 `check_antennas` 0） | `reports/drt_antennas.log`、`audit_route.log` |
+| PDN/电源网审计 | **VDD PASS / VSS PASS**（PSM-0040；VDD worst IR drop 0.0224112 V/1.25%，VSS worst IR drop 0.0229665 V/1.28%） | `../../work_phys/final_dfi2_pdnfix/audit_route.log`、`logs/6_report.json`、`logs/6_report.log` |
+| ORFS 6_report | **完整生成**（4,016 B、73 项指标，errors=0，warnings=0） | `../../work_phys/final_dfi2_pdnfix/logs/6_report.json`、`logs/6_report.log` |
 | 面积 | 设计面积 **10,409,348 µm²（10.409 mm²）**，利用率 48%；其中 13 个 SRAM 宏 9,387,421.64 µm²（9.387 mm²），其余逻辑/时钟/tap/天线/修复缓冲 1,021,926.36 µm²；另填充单元 1,405,575 个/11,014,966.73 µm² | `final_metrics.log`、`final_metrics.json` |
 | 单元统计 | 功能单元 88,812 个（时序 7,168、多输入组合 59,976、时钟缓冲 1,934、时序修复缓冲 18,470、普通缓冲 78、反相器 874、时钟反相器 312）+ 13 SRAM 宏；天线二极管 5,983、tap 160,912、fill 1,405,575 | 同上 |
-| 布线规模 | 总线长 **14,819,231 µm**（met1 7,648,198 / met2 4,326,508 / met3 2,142,216 / met4 605,166 / met5 97,142），via **895,338** | `../work_phys/antfix6.log` |
-| 6_final 产物 | `6_final.v/.sdc/.def/.odb/.spef` 均已生成并复制到 `../work_phys/final_dfi2/` | `../work_phys/final_dfi2/` |
+| 布线规模 | 总线长 **14,819,231 µm**（met1 7,648,198 / met2 4,326,508 / met3 2,142,216 / met4 605,166 / met5 97,142），via **895,338** | `../../work_phys/antfix6.log` |
+| 6_final 产物 | `6_final.v/.sdc/.def/.odb/.spef` 均已生成并复制到 `../../work_phys/final_dfi2_pdnfix/` | `../../work_phys/final_dfi2_pdnfix/` |
 
 **时序方程代入核对（B3.1）：**
 
@@ -29,32 +34,37 @@
   与 `final_metrics.log` 的 WNS +0.021784 / hold +0.202363 一致
   （数字四舍五入到 ps）。
 
-**必须同时阅读的限制披露：**
+**PDN 修复记录与必须同时阅读的限制披露：**
 
-1. 最终 `finish` 在写完 `6_final.v/.sdc/.def/.odb/.spef` 后，于 ORFS
-   `final_report.tcl` 的 IR-drop/电源网连通检查处以 **PSM-0069（VSS 连通失败）**
-   中止，未生成 ORFS 的完整 `6_report.json`（现有 `logs/6_report.json` 仅
-   533 字节占位/不完整）。上表时序/面积/功耗数字来自对最终
-   `6_final.odb` + `6_final.spef` 的独立 OpenROAD/OpenSTA 复算
-   （`final_metrics.log`），不是伪造的 ORFS 报告。
-2. PDN 物理连通性的真实状态是 **VSS FAIL/HOLD**：在 `data_mem_quad2` 与
-   `data_mem_quad3` 之间 30.36 µm 的宏间通道内，存在由标准单元/tap/filler
-   组成的孤立 VSS 岛（met1 行电源条 + met2/met3 局部形状，x≈4794.6–4820.8 µm，
-   y≈1686–1741 µm），没有 met4 VSS 条带经过该通道。删除 13 个仅用于路由阻塞的
-   obstructions 后 VDD 连通检查通过，但 VSS 仍有 PSM-0039/PSM-0069
-   （`../work_phys/final_dfi2/test_pdn_clean.log`、`audit_route.log`）。
-   该问题未修复，不能声称 PDN/电源网审计 PASS；D.2 清单明文要求的
-   setup/hold≥0、DRC=0、天线=0 三项已实测满足，但完整课程平台审计
-   （`audit_platform_route.tcl` 的 PDN 检查）为 **FAIL/未完成**。
-3. 6_final.odb 是在 `final_outputs.tcl` 删除 routing obstructions 之前写出的，
-   因此 ODB 内仍含 13 个宏区 met3 阻塞框（`deleteRoutingObstructions` 只改了
-   后续 DEF/v 输出用的内存库）；信号网与 6_final.spef 不受影响。审计脚本
-   若直接读 6_final.odb 会对 VDD 报 PSM-0043（obstruction 与宏 vdd 条带相交），
-   删除这些仅用于布线的 obstruction 后 VDD 检查通过。
-4. 几何宏引脚审计脚本 `audit_macro_pins.py` 需要 `openroad -python`，本次本地
+1. **PDN VSS 孤立岛已修复（2026-12-16）**：修复前 ORFS `final_report.tcl` 在写出
+   `6_final.v/.sdc/.def/.odb/.spef` 后于 VSS 连通检查报 **PSM-0069**，`6_report.json`
+   仅 533 B 不完整；该修复前快照保留在 `../../work_phys/final_dfi2/` 与
+   `final_dfi2/`（历史对照，不删除）。
+   修复脚本 `../scripts/pdnfix_final.tcl` 作为 `PRE_FINAL_REPORT_TCL`
+   在加载 `6_1_fill.odb` 后执行：
+   - 删除 13 个仅用于布线阶段的宏区 met3 routing obstruction；
+   - 在 VSS 上新增 met4 条带 `x=4807.58–4809.18 µm`、`y=1677.0–1687.0 µm`，
+     把 `data_mem_quad2/quad3` 间 30.36 µm 通道内孤立的 VSS met4 短段
+     （原 y=1686.16–1741.04 µm）桥接到下方已连 met5 VSS 主网的 VSS 段
+     （y=1610.00–1681.20 µm）。
+   修复后重跑 `do-6_report`（退出码 0，wall 7:46.93）：`6_report.json` 完整
+   （4,016 B、73 键，errors=0/warnings=0），日志显示
+   `[INFO PSM-0040] All shapes on net VDD are connected.` 与 VSS 同样通过，
+   `Deleted 0 routing obstructions`；最终 `audit_platform_route.tcl` 输出
+   `PLATFORM_AUDIT_MACROS macros=13 supply_ok=26 supply_bad=0 signals=5473 unrouted=0`、
+   `PLATFORM_AUDIT_PDN net=VDD status=PASS`、`net=VSS status=PASS`、
+   `PLATFORM_AUDIT_ANTENNA nets=0`、`PLATFORM_AUDIT_COMPLETE`。
+2. 修复后 `6_final.odb/.def/.spef` 哈希更新（`6_final.v` 哈希
+   `59b3d70f...` 与 `6_final.sdc` 哈希 `27c0ce33...` 均未变，信号布线/逻辑/
+   时序未改）；独立 STA 与 hold 数值不变；新 SPEF 总电容 2,667.685174 pF
+   （较修复前 +0.000016 pF），30 个 SAIF 功耗窗口重算结果与修复前一致。
+   新哈希见 `versions.json` 与 `../../work_phys/final_dfi2_pdnfix/SHA256SUMS.final`。
+3. 几何宏引脚审计脚本 `audit_macro_pins.py` 需要 `openroad -python`，本次本地
    OpenROAD 构建关闭了 Python 绑定，无法运行；已运行 Tcl 版
    `audit_platform_route.tcl`：13 宏、26/26 电源引脚连接、5,473/5,473 信号引脚
    有非空 wire、0 unrouted，宏观连通/布线存在性通过；逐几何接触审计未测/HOLD。
+4. NanoChat 布线后门级复验、优化前布线后物理网表同条件提速对照仍为
+   **未测/HOLD**（见第 4 节与 `06-physical-status.md`）。
 
 ## 2. 物理实现边界（与冻结包基线的差异，不能混用数字）
 
@@ -66,9 +76,10 @@
   顶层（扁平化为标准单元；13 个 SRAM 宏为黑盒）。因此宏数量为 **13** 而非
   冻结基线的 37，面积/线长/功耗也与冻结基线不是同一实现边界。
 - SRAM 物理视图使用 ORFS 自带 `sky130_sram_1rw1r_128x256_8` 经 1 µm 栅格化
-  OBS 的 `_raster_pdn.lef`（vdd/gnd 改为 met3 全宽条带），并加了 13 个宏
-  met3 保守布线阻塞框以消除栅格 OBS 条纹间 DRC 遗留（`antfix1` 已验证阻塞后的
-  DRT DRC0）。这是 LEF 抽象重建视图，不是原 OpenRAM 宏 GDS 的 LVS 等价版图。
+  OBS 的 `_raster_pdn.lef`（vdd/gnd 改为 met3 全宽条带）；布线阶段加了 13 个
+  宏 met3 保守布线阻塞框以消除栅格 OBS 条纹间 DRC 遗留（`antfix1` 已验证阻塞后的
+  DRT DRC0），最终 `pdnfix_final.tcl` 在写 final ODB 前删除这 13 个阻塞框。
+  这是 LEF 抽象重建视图，不是原 OpenRAM 宏 GDS 的 LVS 等价版图。
 - 为收敛 10 ns 时序，保持冻结流程的 DFI 输出寄存器边界（169 bit，1 cycle）
   与 3 路 read-valid alignment；DFI co-sim 1000 条记录的 payload
   （status/primitive/bits/selected）与原优化 RTL **0 差异**，但每记录周期
@@ -109,16 +120,22 @@
      `_3338_/_3334_` 驱动调整：WNS +0.0223 ns、hold +0.202 ns、DRC0；
    - `antfix3..6` 仅修天线/局部网络，最终 `antfix6` 独立 STA：
      **WNS +0.021784 ns、TNS 0、hold +0.202363 ns、DRC0、天线0**。
+5. PDN 修复与最终签核：`pdnfix_final.tcl`（`PRE_FINAL_REPORT_TCL`）删除 13 个
+   met3 obstruction 并增加 met4 VSS 桥接条带（x=4807.58–4809.18 µm，
+   y=1677.0–1687.0 µm）；`do-6_report`（wall 7:46.93）完整通过，VDD/VSS 均
+   PSM-0040，`audit_platform_route.tcl` 的 VDD/VSS 均 PASS、天线 0，独立 STA
+   setup +0.021784 ns / hold +0.202363 ns 不变。
 
 原始中间数据库与日志保留在 WSL `results/.../hierflat_dfi2/` 与
-`reports/.../hierflat_dfi2/`（`tfix1..8`、`antfix1..6`、`5_2_route.before-*` 等）。
+`reports/.../hierflat_dfi2/`（`tfix1..8`、`antfix1..6`、`5_2_route.before-*` 等）；
+修复前最终快照保留在 `../../work_phys/final_dfi2/` 与 `final_dfi2/`。
 
 ## 4. 门级复验（最终 6_final.v）
 
 - **布线前门级对照**（`merged_dfi.v`，DFI trace，Verilator 5.032）：
   完整 trace **90,682,397 cycles，checked 90,682,396，0 mismatch**
   （wall 1:04:37，`raw/opt1000_dfi_cosim/` 之外保存在
-  `../work_phys/final_dfi2/`/WSL `work_gate/verilator_pre_report.json`）。
+  `../../work_phys/final_dfi2/`/WSL `work_gate/verilator_pre_report.json`）。
 - **最终 6_final.v 编译**：gatesim program 108,883 nets、98,244 elements、
   7,168 flops、13 macros、88,825 instances、0 undriven；Verilator 模型 247 种 cell、
   140-bit 输入/180-bit 输出，短 trace **30,000 cycles / 0 mismatch**。
@@ -155,6 +172,11 @@
   switching 98.6 mW、leakage 0.519 mW；报告组 Clock 58.0 mW、Combinational
   82.7 mW、Sequential 34.2 mW、Macro 0.519 mW 漏电），持续 204.71 µs，
   能量 35.92 µJ。
+- **PDN 修复后重算确认**：已用修复后 `6_final.odb/sdc/spef`（新 SPEF 总电容
+  2,667.685174 pF，较修复前 +0.000016 pF）对同一 30 个门级 SAIF 窗口重跑
+  `run_gate_power_flat.py`；P1/P2/P3 均值与修复前一致（P2 仅
+  7×10⁻⁷ mW 量级显示差异，来自 SPEF 末位变化），结果写于新
+  `evidence/final_dfi2_pdnfix/power_summary.json`。
 - **重要披露**：SRAM 宏 liberty 的 `internal_power` 组（6 组）在
   `run_gate_power_flat.py` 中被剔除，**宏泄漏与引脚电容保留，宏内部动态功耗
   未计入上表**（`power_summary.json` 的 `macro_power_note`）；因此上表是门级
@@ -216,9 +238,9 @@ STA 采用含 Miller/串扰等效的耦合处理与驱动端非线性输出电�
 
 翻转率来源：最终 6_final.v gatesim 的 SAIF 窗口（`window_toggles` 为窗口内全部
 net 的逻辑翻转总次数，含 0→1 与 1→0）；电容来自最终 6_final.spef 的
-`*D_NET` 总电容之和（90,843 条有寄生网，**2,667.69 pF**）；V=1.8 V，
-f=100 MHz；取 P3 seed1 窗口（20,471 cycles、316,323,318 toggles、
-108,883 gatesim nets）：
+`*D_NET` 总电容之和（90,843 条有寄生网，**2,667.685174 pF**，较 PDN 修复前
++0.000016 pF）；V=1.8 V，f=100 MHz；取 P3 seed1 窗口（20,471 cycles、
+316,323,318 toggles、108,883 gatesim nets）：
 
 - 平均每 net 每 cycle 翻转次数 = 316,323,318 / (108,883 × 20,471) = **0.1419**，
   折合 0→1 活动因子 α ≈ **0.0710**；
@@ -251,9 +273,17 @@ f=100 MHz；取 P3 seed1 窗口（20,471 cycles、316,323,318 toggles、
 
 ## 7. 证据文件
 
-- 最终物理报告/日志：`../work_phys/final_dfi2/`（6_final.* 五个产物、
-  final_metrics.log/json、final_selected_paths.log、audit_route.log、
-  test_pdn_clean.log、finish.log、reports/、logs/）。
+- 修复后最终物理报告/日志：`../../work_phys/final_dfi2_pdnfix/`（6_final.v/.sdc/
+  .def/.odb/.spef、final_metrics.log/json、final_hold_path.log、audit_route.log、
+  logs/6_report.json/log（完整）、reports/、power_summary.json、
+  SHA256SUMS.final 等）；小证据在 `final_dfi2_pdnfix/`。
+- 修复前快照（仅历史对照，不删除）：`../../work_phys/final_dfi2/`、`final_dfi2/`
+  （含 533 B 旧 `logs/6_report.json`、旧 `audit_route.log`、旧 `test_pdn_clean.log`）。
+- 修复脚本与预检脚本：`../scripts/pdnfix_final.tcl`、
+  `run_pdnfix_6report.sh`、`run_pdnfix_validate.sh`、`run_power_pdnfix.sh`、
+  `collect_final_metrics_pdnfix.py`、`b1_3_calc_pdnfix.py`，以及
+  `work_scripts/pdnfix_test.tcl`、`check_bridge_region.py`（副本在
+  `final_dfi2_pdnfix/scripts/`）。
 - 原始 DRC/天线报告：`reports/5_route_drc.rpt`（0 字节）、`reports/drt_antennas.log`
   （0 字节）；布线/ECO/天线日志在 WSL `work_phys/{tfix*,antfix*,antenna_dfi2*}`。
 - 元数据/哈希：`versions.json`、`SHA256SUMS`。

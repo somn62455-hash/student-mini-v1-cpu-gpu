@@ -1,0 +1,12 @@
+PDNFIX deleted_obstructions 13
+PDNFIX net=_d02000114b5b0000_p_odb__dbNet swires_before=1
+PDNFIX layer=_4864eaea4a5b0000_p_odb__dbTechLayer
+PDNFIX swire=_e49d8f384b5b0000_p_odb__dbSWire
+PDNFIX sbox=_e0f151394b5b0000_p_odb__dbSBox
+PDNFIX swires_after=2
+[INFO PSM-0040] All shapes on net VDD are connected.
+PDNFIX VDD_PASS
+[INFO PSM-0040] All shapes on net VSS are connected.
+PDNFIX VSS_PASS
+PDNFIX BRIDGE x1=4807580 y1=1677000 x2=4809180 y2=1687000
+PDNFIX DONE

@@ -1,0 +1,55 @@
+FINAL_METRICS wns=0.021784352716088543 tns=0.0 hold=0.20236257686768105
+max_delay/setup group asynchronous
+
+                                      Required    Actual
+Endpoint                                 Delay     Delay     Slack
+------------------------------------------------------------------
+litex_descriptor_engine.address_q[17]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   13.4426    6.6598    6.7827 (MET)
+litex_descriptor_engine.address_q[16]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   13.4427    6.6599    6.7828 (MET)
+litex_descriptor_engine.address_q[19]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   13.4422    6.6593    6.7830 (MET)
+litex_descriptor_engine.address_q[21]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   13.4426    6.6579    6.7847 (MET)
+litex_descriptor_engine.address_q[18]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   13.4481    6.6600    6.7880 (MET)
+accelerator_shell.accel_cmd_desc_addr_o[18]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   13.4482    6.6601    6.7881 (MET)
+accelerator_shell.accel_cmd_desc_addr_o[17]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   13.4474    6.6589    6.7885 (MET)
+litex_descriptor_engine.address_q[20]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   13.4476    6.6591    6.7885 (MET)
+
+max_delay/setup group core_clock
+
+                                      Required    Actual
+Endpoint                                 Delay     Delay     Slack
+------------------------------------------------------------------
+VexRiscv.dBus_cmd_payload_address[22]$_DFFE_PP_/DE (sky130_fd_sc_hd__edfxtp_1)   12.8522   12.8304    0.0218 (MET)
+VexRiscv.dBus_cmd_payload_address[15]$_DFFE_PP_/DE (sky130_fd_sc_hd__edfxtp_1)   12.8525   12.8305    0.0220 (MET)
+VexRiscv.dBus_cmd_payload_address[8]$_DFFE_PP_/DE (sky130_fd_sc_hd__edfxtp_1)   12.8523   12.8296    0.0227 (MET)
+VexRiscv.dBus_cmd_payload_address[11]$_DFFE_PP_/DE (sky130_fd_sc_hd__edfxtp_1)   12.8530   12.8301    0.0229 (MET)
+VexRiscv.dBus_cmd_payload_address[9]$_DFFE_PP_/DE (sky130_fd_sc_hd__edfxtp_1)   12.8531   12.8301    0.0229 (MET)
+VexRiscv.dBus_cmd_payload_address[27]$_DFFE_PP_/DE (sky130_fd_sc_hd__edfxtp_1)   12.8537   12.8296    0.0242 (MET)
+mini_rom_bank_14.data[27]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_2)   13.3246   13.2932    0.0315 (MET)
+VexRiscv.dBus_cmd_payload_address[29]$_DFFE_PP_/DE (sky130_fd_sc_hd__edfxtp_1)   12.8826   12.8434    0.0392 (MET)
+
+Design area 10409348 um^2 48% utilization.
+Cell type report:                         Count          Area
+  Macro                                      13    9387421.64
+  Fill cell                             1405575   11014966.73
+  Tap cell                               160912     201333.09
+  Antenna cell                             5983      14971.86
+  Buffer                                     78        874.59
+  Clock buffer                             1934      41230.79
+  Timing Repair Buffer                    18470     174224.60
+  Inverter                                  874       3430.79
+  Clock inverter                            312       3081.71
+  Sequential cell                          7168     176923.43
+  Multi-Input combinational cell          59976     405855.50
+  Total                                 1661295   21424314.73
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             3.09e-02   9.35e-04   6.60e-08   3.19e-02   5.7%
+Combinational          2.24e-03   4.64e-03   2.31e-07   6.88e-03   1.2%
+Clock                  3.04e-02   2.76e-02   2.19e-08   5.80e-02  10.3%
+Macro                  4.66e-01   0.00e+00   5.19e-04   4.66e-01  82.8%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  5.29e-01   3.32e-02   5.19e-04   5.63e-01 100.0%
+                          94.0%       5.9%       0.1%
+PDNFIX_METRICS_RC=0

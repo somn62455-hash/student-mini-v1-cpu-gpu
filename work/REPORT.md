@@ -19,12 +19,14 @@
   9.387 mm²，其余逻辑/时钟/tap/天线/修复缓冲 1.022 mm²）；最终 `6_final.v`
   门级 1000 题 DFI 全量 trace 重放 **0 mismatch**（90,682,397 cycles，checked 90,682,396，wall 1:22:28）；
   30 个 SAIF 窗口门级功耗/能耗见第 9 节与 `evidence/07-physical-final.md`。
-  **已知缺陷/限制**：ORFS `final_report.tcl` 在写出 6_final.v/.sdc/.def/.odb/.spef
-  后于 VSS 电源连通检查报 PSM-0069 中止（`data_mem_quad2/quad3` 之间 30.36 µm
-  宏间通道内存在孤立 VSS 岛），完整 `6_report.json` 未生成、课程平台
-  `audit_platform_route.tcl` 的 PDN 检查为 **FAIL/HOLD**；NanoChat 布线后门级
-  复验未做；这些均在 `evidence/06-physical-status.md`、`07-physical-final.md`
-  如实披露，不继承冻结包原签核数字（原签核 setup +0.0648/hold +0.3252 只属于原实现）。
+  **PDN 修复与签核结果**：`pdnfix_final.tcl` 删除 13 个仅用于布线的 met3
+  routing obstruction，并新增 met4 VSS 桥接条带（x=4807.58–4809.18 µm，
+  y=1677.0–1687.0 µm）连接 `data_mem_quad2/quad3` 间孤立 VSS 岛；重跑 ORFS
+  `6_report` 成功（完整 73 项指标，errors=0/warnings=0），课程平台
+  `audit_platform_route.tcl` 的 PDN 检查为 **VDD PASS / VSS PASS**、天线 0。
+  NanoChat 布线后门级复验未做；这些均在 `evidence/06-physical-status.md`、
+  `evidence/07-physical-final.md` 如实披露，不继承冻结包原签核数字
+  （原签核 setup +0.0648/hold +0.3252 只属于原实现）。
 
 ## 2. 基线与环境重建
 
@@ -143,6 +145,33 @@ CPI≈2；优化后热点线性展开，I-cache 取指流量大幅下降。
 归因：P3 算子直接节省 595,225 cycles（总节省的 53.1%），其余来自固件布局
 导致的取指流量下降；两者均为本次固件改动的同条件实测结果。
 
+### 7.1 12 道冻结题与开放问题 RTL 复验（2026-12-16 补测）
+
+为补齐 A3，在上文同一重建优化后 VexRiscv RTL 上新增隔离的 Nano-only 测试 SoC：
+模型权重/tokenizer 与 `local-image-ed5a/image.bin` 字节一致，仅把 prompt 段容量从
+24 B 扩到 64 B（16 tokens，仍不改模型/数值逻辑），用运行时 prompt 扫描固件逐题执行
+（构建与日志见 `evidence/nano12/`、`evidence/08-nanochat-12q.md`）。
+
+- **12 道冻结题 12/12 PASS**：生成 token 序列与 `data/nano/sessions.json` 逐项一致，
+  解码文本等于 `expected_text`（例如 greeting→“你好！”，identity→“我是小助手。”，
+  weather→“我无法获知实时天气。”，arithmetic→“等于二。”），每题 status=0；
+  逐题 tokens/cycles 表见 `evidence/08-nanochat-12q.md`。
+- **开放问题 RTL 实际输出**：
+  - “今天北京天气怎么样？”→“我无法获知实时天气。”（11,808,011 cycles，如实拒答）；
+  - “你好吗？”→“你好！”（4,046,596 cycles，合理问候）；
+  - “根号2等于几？”→“我无法获知实时天气。”（10,362,029 cycles，未编造数值；
+    “根/号”不在 112 个有效字符词表内、映射 UNK=5，模型回落到已学拒答模板，
+    属答非所问而非编造事实，如实保留）。
+- **原因解释（A3.4）**：`data/nano/model-card.json` 记录该模型为 1 层、hidden=16、
+  vocab=256 字符级小模型（有效字符 106 个、参数 11,344），训练 718 条仅覆盖
+  greeting/identity/weather/arithmetic 四个固定领域（各约 178–180 条模板答案），
+  没有实时天气数据源且算术训练仅覆盖 1+1 等基础模板；因此输出由已学领域模板决定，
+  天气类问题如实拒答，词表外数学问题回落到拒答模板。逐题原始 console 在
+  `evidence/nano12/logs/`。
+- **限制**：A3.5 仍为 **未测/HOLD**——上述为隔离 Nano-only RTL 测试 SoC，最终布线后
+  `6_final.v` 的 ROM 仍是 opt1000 1000 题 BIOS，不含 NanoChat ROM，未做布线后网表
+  NanoChat 复现；GPU 未做。
+
 ## 8. 代价、取舍与未测项
 
 - 代码大小：`student_mini_scalar.o .text` 3,244→4,888 B（+1,644 B）；
@@ -164,8 +193,7 @@ CPI≈2；优化后热点线性展开，I-cache 取指流量大幅下降。
   * NanoChat 在最终布线后 6_final.v 上的门级复验未测（物理 ROM 只含 opt1000 BIOS）；
   * 优化前物理网表未重建，因此没有“同条件布线后网表提速”实测；
   * 几何宏引脚接触审计脚本（需 OpenROAD Python 绑定）未运行；
-  * **VSS 电源网孤立岛问题未修复，课程平台 PDN 审计 FAIL/HOLD**（VDD 在删除
-    13 个布线 obstruction 后 PASS，VSS 在宏间通道 PSM-0069）。
+  * PDN 电源网已修复并通过 VDD/VSS 审计（见第 9 节），不再列为缺陷。
 - 方案取舍（两个以上方案，含落选代价）：
   1. 只做 T1：P3 1.488×，指令 25,718，ROM 增量较小，但保留 64 位除法热点；
   2. 只做 T2：P3 1.495×，指令 22,077，dbus 仍高（8,723 B），收益被每轮
@@ -187,31 +215,39 @@ tt 25°C 1.8V。完整边界披露、收敛链、限制与 B1 手算见
 
 | 项目 | 最终实测 | 证据 |
 |---|---|---|
-| Setup WNS/TNS | **+0.021784 ns / 0.0**（独立 STA：6_final.odb + 6_final.spef） | `work_phys/final_dfi2/final_metrics.log`、`final_metrics.json` |
+| Setup WNS/TNS | **+0.021784 ns / 0.0**（独立 STA：6_final.odb + 6_final.spef） | `work_phys/final_dfi2_pdnfix/final_metrics.log`、`final_metrics.json` |
 | Hold WNS | **+0.202363 ns** | 同上 |
-| 详细布线 DRC | **0**（`5_route_drc.rpt` 0 字节） | `work_phys/final_dfi2/reports/` |
+| 详细布线 DRC | **0**（`5_route_drc.rpt` 0 字节） | `work_phys/final_dfi2_pdnfix/reports/` |
 | 天线 | **0**（`drt_antennas.log` 0 字节；`check_antennas=0`） | 同上、`audit_route.log` |
+| PDN/电源网审计 | **VDD PASS / VSS PASS**（PSM-0040；VDD worst IR 0.0224112 V/1.25%，VSS worst IR 0.0229665 V/1.28%） | `final_dfi2_pdnfix/audit_route.log`、`logs/6_report.json` |
+| ORFS 6_report | **完整生成**（73 项指标，errors=0，warnings=0） | `final_dfi2_pdnfix/logs/6_report.json`、`6_report.log` |
 | 面积/单元 | 10.409 mm² 设计面积；88,812 逻辑/时钟/tap 等标准单元 +13 宏（fill 1,405,575 另计）；宏 9.387 mm² | `final_metrics.log` |
 | 线长/via | 14,819,231 µm / 895,338 vias | WSL `work_phys/antfix6.log` |
-| 门级 1000 题 | 最终 6_final.v 全量 90,682,397 cycles 重放 0 mismatch（布线前 `merged_dfi` 同 trace 0 mismatch） | `work_gate/verilator_final_report.json`、`work_phys/final_dfi2/` |
-| 门级功耗/能耗 | P1/P2/P3 均值 **158.040/159.890/174.476 mW**（动态 157.522/159.371/173.957，漏电 0.519 mW）；每窗能量 21.214/21.226/35.786 µJ；SAIF 注释 ≥98.156%；宏内部动态未计 | `evidence/final_dfi2/power_summary.json`、`power_p3-seed01.rpt` |
+| 门级 1000 题 | 最终 6_final.v（PDN 修复前后 SHA 均为 `59b3d70f...`）全量 90,682,397 cycles 重放 0 mismatch（布线前 `merged_dfi` 同 trace 0 mismatch） | `work_gate/verilator_final_report.json`、`work_phys/final_dfi2_pdnfix/` |
+| 门级功耗/能耗 | P1/P2/P3 均值 **158.040/159.890/174.476 mW**（动态 157.522/159.371/173.957，漏电 0.519 mW）；每窗能量 21.214/21.226/35.786 µJ；SAIF 注释 ≥98.156%；宏内部动态未计 | `evidence/final_dfi2_pdnfix/power_summary.json`、`power_p3-seed01.rpt` |
 
-**限制与未完成（不冒充 PASS）**：
-1. ORFS `final_report.tcl` 在写出 6_final.v/.sdc/.def/.odb/.spef 后于
-   `analyze_power_grid -net VSS` 报 **PSM-0069** 中止（6_report.json 不完整）；
-   独立 STA/面积/功耗复算已补上，但课程平台审计 `audit_platform_route.tcl`
-   的 **PDN VDD/VSS 检查为 FAIL**（删除 13 个布线 obstruction 后 VDD PASS；
-   VSS 在 `data_mem_quad2/quad3` 间 30.36 µm 宏间通道内为孤立岛，PSM-0069）。
-   因此完整物理签核中电源网连通项为 **FAIL/HOLD**；D.2 清单明文的
-   timing/hold≥0、DRC=0、天线=0 三项已满足。
-2. 6_final.odb 写于删除 routing obstruction 之前，含 13 个仅用于布线的宏区
-   met3 阻塞框；6_final.def/v 已由 `final_outputs.tcl` 删除后写出。
-3. 宏引脚几何接触审计未运行（无 OpenROAD Python 绑定）；Tcl 审计给出 13 宏、
-   26/26 电源连接、5,473 信号引脚、0 unrouted。
-4. NanoChat 布线后门级复验未测/HOLD；物理网表 ROM 是 opt1000 的 10,882 words BIOS。
-5. 优化后物理实现是 13 宏扁平顶层、重建 VexRiscv profile、栅格化 SRAM LEF
-   抽象（非原宏 GDS LVS 等价）；冻结包 37 宏原签核数字只属于原基线。
-6. DFI 输出寄存器边界保留 1-cycle/169-bit，DFI co-sim 1000 条 payload 0 差异，
+**PDN 修复记录与限制**：
+1. PDN VSS 孤立岛已修复：在 `data_mem_quad2/quad3` 间 30.36 µm 宏间通道，原
+   VSS macro-grid met4 条带（x=4808.38 µm）只有 y=1686.16–1741.04 µm 的短段，
+   两侧 gap 5 µm 内与相邻段断开且未与 met5 VSS 条带相交。`pdnfix_final.tcl`
+   （`PRE_FINAL_REPORT_TCL`）在 final 阶段删除 13 个仅用于布线的 met3
+   obstruction，并在 VSS 上新增 met4 条带 x=4807.58–4809.18 µm、
+   y=1677.0–1687.0 µm，桥接下方已接主网的 VSS 段；重跑 `6_report` 成功，
+   `audit_platform_route.tcl` 输出 `PLATFORM_AUDIT_MACROS macros=13 supply_ok=26
+   supply_bad=0 signals=5473 unrouted=0`、`PLATFORM_AUDIT_PDN net=VDD status=PASS`、
+   `net=VSS status=PASS`、`PLATFORM_AUDIT_ANTENNA nets=0`。修复前快照仍保留在
+   `work_phys/final_dfi2/` 与 `evidence/final_dfi2/`。
+2. 修复后 `6_final.odb/.def/.spef` 哈希更新（`6_final.v` 与 `6_final.sdc`
+   哈希未变）；独立 STA/hold 数值不变，30 窗 SAIF 功耗复算结果一致
+   （SPEF 总电容 2,667.685174 pF，较修复前 +0.000016 pF）。最终 ODB 已无
+   routing obstruction（`Deleted 0 routing obstructions`）。
+3. 剩余限制：宏引脚几何接触审计未运行（无 OpenROAD Python 绑定；Tcl 审计给出
+   13 宏、26/26 电源连接、5,473 信号引脚、0 unrouted）；NanoChat 布线后门级
+   复验未测/HOLD（物理网表 ROM 是 opt1000 的 10,882 words BIOS）；没有另建
+   优化前布线后网表做同条件提速对照；物理实现是 13 宏扁平顶层、重建 VexRiscv
+   profile、栅格化 SRAM LEF 抽象（非原宏 GDS LVS 等价），冻结包 37 宏原签核数字
+   只属于原基线。
+4. DFI 输出寄存器边界保留 1-cycle/169-bit，DFI co-sim 1000 条 payload 0 差异，
    但逐记录周期偏移 min −13 / max +155 / mean +37.288 cycles，门级复验按 DFI
    trace 的预期输出逐周期比对。
 
@@ -255,9 +291,11 @@ tt 25°C 1.8V。完整边界披露、收敛链、限制与 B1 手算见
 - 原始 RTL 日志/产物：`evidence/raw/{base_rtl1000,opt_rtl1000,abl_t1,abl_t2,base_combined,opt_combined}/`。
 - 汇总：`evidence/{base_1000.json,opt1_1000.json,abl_t1_1000.json,abl_t2_1000.json,speedup_v1.json,base_nano.json,opt_nano.json}`。
 - 物理最终证据：`evidence/07-physical-final.md`、`evidence/06-physical-status.md`；
-  大产物在 `work_phys/final_dfi2/`（6_final.v/.sdc/.def/.odb/.spef、final_metrics、
-  final_selected_paths、audit、PDN 测试、功耗/门级报告等）。
+  修复后小证据在 `evidence/final_dfi2_pdnfix/`，大产物在
+  `work_phys/final_dfi2_pdnfix/`（6_final.v/.sdc/.def/.odb/.spef、
+  final_metrics、final_hold_path、audit_route、complete 6_report、功耗/门级报告等）；
+  修复前快照保留在 `evidence/final_dfi2/` 与 `work_phys/final_dfi2/`。
 - 环境/工具日志：`evidence/versions.json`、`evidence/00-INDEX.md`、
   `evidence/SHA256SUMS`。
 - 未完成/限制：NanoChat 布线后门级复验 HOLD；优化前物理网表未重建；
-  几何宏引脚审计未运行；物理 PDN VSS 孤立岛审计 FAIL/HOLD（见第 9 节）。
+  几何宏引脚审计未运行（PDN VDD/VSS 已 PASS，见第 9 节）。

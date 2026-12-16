@@ -1,0 +1,43 @@
+{
+  "index": 11,
+  "slug": "frozen11",
+  "domain": "arithmetic",
+  "question": "一加一？",
+  "prompt_tokens": [
+    1,
+    2,
+    9,
+    29,
+    9,
+    111,
+    3
+  ],
+  "status": 0,
+  "count": 5,
+  "cycles": 4676209,
+  "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+  ],
+  "decoded_text": "等于二。",
+  "expected_tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+  ],
+  "token_match": true,
+  "op_cycles": {
+    "1": 229286,
+    "2": 285286,
+    "3": 365221
+  },
+  "complete": true,
+  "elapsed_s": 15.0,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q11_frozen11",
+  "console_sha256": "17f07c64480fe66b4dd070dd1affe412e4c8ef992d5425e6a7b88f33eaee334a"
+}

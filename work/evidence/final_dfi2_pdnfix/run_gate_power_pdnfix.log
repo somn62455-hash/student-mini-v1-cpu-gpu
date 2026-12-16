@@ -1,0 +1,28 @@
+{
+  "p1": {
+    "seeds": 10,
+    "mean_total_mw": 158.04038660717197,
+    "mean_dynamic_mw": 157.5216829776764,
+    "mean_leakage_mw": 0.518703629495576,
+    "mean_energy_j": 2.1214237768841966e-05,
+    "min_annotation_percent": 98.15624036979969
+  },
+  "p2": {
+    "seeds": 10,
+    "mean_total_mw": 159.890493133571,
+    "mean_dynamic_mw": 159.37178805470467,
+    "mean_leakage_mw": 0.5187050788663328,
+    "mean_energy_j": 2.1225760165566637e-05,
+    "min_annotation_percent": 98.15624036979969
+  },
+  "p3": {
+    "seeds": 10,
+    "mean_total_mw": 174.4761398236733,
+    "mean_dynamic_mw": 173.95743802189827,
+    "mean_leakage_mw": 0.5187018017750233,
+    "mean_energy_j": 3.5785907415956316e-05,
+    "min_annotation_percent": 98.15624036979969
+  }
+}
+wrote /home/nay/cpup3/work_phys/power_dfi2_pdnfix/power_summary.json
+PDNFIX_POWER_RC=0

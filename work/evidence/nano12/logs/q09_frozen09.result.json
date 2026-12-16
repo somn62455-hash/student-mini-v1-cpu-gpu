@@ -1,0 +1,46 @@
+{
+  "index": 9,
+  "slug": "frozen09",
+  "domain": "arithmetic",
+  "question": "一加一等于几？",
+  "prompt_tokens": [
+    1,
+    2,
+    9,
+    29,
+    9,
+    92,
+    16,
+    27,
+    111,
+    3
+  ],
+  "status": 0,
+  "count": 5,
+  "cycles": 5780628,
+  "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+  ],
+  "decoded_text": "等于二。",
+  "expected_tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+  ],
+  "token_match": true,
+  "op_cycles": {
+    "1": 351961,
+    "2": 360183,
+    "3": 462142
+  },
+  "complete": true,
+  "elapsed_s": 18.6,
+  "run_dir": "/home/nay/cpup3/work_nano12/runs/q09_frozen09",
+  "console_sha256": "63da20f390ae8b119676c2706023c8ad5e3d844ce05d5f3f9e41b018f63d101e"
+}

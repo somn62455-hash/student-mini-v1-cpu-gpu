@@ -1,5 +1,8 @@
 # NanoChat CPU 会话（P3 整次会话指标）
 
+> 补充（2026-12-16）：12 道冻结题逐 token 全对齐 + 3 道开放问题的真实 RTL 运行记录、
+> 回答原文和原因解释见 **`08-nanochat-12q.md`**（A3 补测；A3.5 布线后门级仍 HOLD）。
+
 - 测试问题："你好呀"（镜像目录 `local-image-ed5a`，`image.bin` SHA-256
   `4db433925cc2ba45974dbe54b5332d55754b96b2740051b0e9b642685c72dd78`，
   prompt tokens `[1,2,23,52,37,3]`，由包内 `build/student-mini/selected-native-image/ed5a...`

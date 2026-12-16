@@ -1,0 +1,23 @@
+	Command being timed: "/home/nay/cpup3/work_gate/vsim_dfi_final/obj/Vgate_tb /home/nay/cpup3/work_gate/opt1000_dfi_cosim/port-trace.txt /home/nay/cpup3/work_gate/verilator_final_report.json --dump-state-at 761163:/home/nay/cpup3/work_gate/states_dfi/win_1.state --dump-state-at 825957:/home/nay/cpup3/work_gate/states_dfi/win_2.state --dump-state-at 890809:/home/nay/cpup3/work_gate/states_dfi/win_3.state --dump-state-at 955670:/home/nay/cpup3/work_gate/states_dfi/win_4.state --dump-state-at 1020620:/home/nay/cpup3/work_gate/states_dfi/win_5.state --dump-state-at 1084749:/home/nay/cpup3/work_gate/states_dfi/win_6.state --dump-state-at 1148761:/home/nay/cpup3/work_gate/states_dfi/win_7.state --dump-state-at 1213744:/home/nay/cpup3/work_gate/states_dfi/win_8.state --dump-state-at 1278678:/home/nay/cpup3/work_gate/states_dfi/win_9.state --dump-state-at 1343998:/home/nay/cpup3/work_gate/states_dfi/win_10.state --dump-state-at 24758831:/home/nay/cpup3/work_gate/states_dfi/win_331.state --dump-state-at 24823085:/home/nay/cpup3/work_gate/states_dfi/win_332.state --dump-state-at 24887341:/home/nay/cpup3/work_gate/states_dfi/win_333.state --dump-state-at 24950668:/home/nay/cpup3/work_gate/states_dfi/win_334.state --dump-state-at 25014099:/home/nay/cpup3/work_gate/states_dfi/win_335.state --dump-state-at 25077507:/home/nay/cpup3/work_gate/states_dfi/win_336.state --dump-state-at 25141728:/home/nay/cpup3/work_gate/states_dfi/win_337.state --dump-state-at 25206062:/home/nay/cpup3/work_gate/states_dfi/win_338.state --dump-state-at 25270280:/home/nay/cpup3/work_gate/states_dfi/win_339.state --dump-state-at 25334918:/home/nay/cpup3/work_gate/states_dfi/win_340.state --dump-state-at 50536923:/home/nay/cpup3/work_gate/states_dfi/win_661.state --dump-state-at 50628629:/home/nay/cpup3/work_gate/states_dfi/win_662.state --dump-state-at 50720328:/home/nay/cpup3/work_gate/states_dfi/win_663.state --dump-state-at 50812156:/home/nay/cpup3/work_gate/states_dfi/win_664.state --dump-state-at 50903636:/home/nay/cpup3/work_gate/states_dfi/win_665.state --dump-state-at 50995433:/home/nay/cpup3/work_gate/states_dfi/win_666.state --dump-state-at 51086789:/home/nay/cpup3/work_gate/states_dfi/win_667.state --dump-state-at 51179256:/home/nay/cpup3/work_gate/states_dfi/win_668.state --dump-state-at 51270801:/home/nay/cpup3/work_gate/states_dfi/win_669.state --dump-state-at 51362641:/home/nay/cpup3/work_gate/states_dfi/win_670.state"
+	User time (seconds): 4835.84
+	System time (seconds): 0.40
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:22:28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7932
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 29
+	Minor (reclaiming a frame) page faults: 394
+	Voluntary context switches: 87
+	Involuntary context switches: 36176
+	Swaps: 0
+	File system inputs: 52672
+	File system outputs: 25456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

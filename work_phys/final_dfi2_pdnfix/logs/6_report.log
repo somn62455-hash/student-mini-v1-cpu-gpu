@@ -1,0 +1,87 @@
+OpenROAD 90e29809c3d41f5ad289576e4c0c05b80c700bcd 
+Features included (+) or not (-): +GPU -GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty /home/nay/cpup3/tools/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_liberty /home/nay/cpup3/tools/orfs/flow/platforms/sky130ram/sky130_sram_1rw1r_128x256_8/sky130_sram_1rw1r_128x256_8_TT_1p8V_25C.lib
+read_db ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_1_fill.odb
+Took 7 seconds: read_db ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_1_fill.odb
+read_sdc ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_1_fill.sdc
+source /home/nay/cpup3/tools/orfs/flow/platforms/sky130hd/setRC.tcl
+source /mnt/d/student-mini-v1-cpu-gpu/work/scripts/pdnfix_final.tcl
+PDNFIX deleted_obstructions 13
+PDNFIX added_vss_bridge swire=_045b08296f580000_p_odb__dbSWire sbox=_00afca296f580000_p_odb__dbSBox
+PDNFIX swires_after=2
+write_db ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_final.odb
+Took 11 seconds: write_db ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_final.odb
+write_sdc -no_timestamp ./results/sky130hd/cpu_student_mini_physical_top_asic/hierflat_dfi2/6_final.sdc
+Deleted 0 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /home/nay/cpup3/tools/orfs/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation cpu_student_mini_physical_top_asic (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 589230 rc segments
+[INFO RCX-0439] Coupling Cap extraction cpu_student_mini_physical_top_asic ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 9% of 1102142 wires extracted
+[INFO RCX-0442] 26% of 1102142 wires extracted
+[INFO RCX-0442] 34% of 1102142 wires extracted
+[INFO RCX-0442] 41% of 1102142 wires extracted
+[INFO RCX-0442] 47% of 1102142 wires extracted
+[INFO RCX-0442] 54% of 1102142 wires extracted
+[INFO RCX-0442] 62% of 1102142 wires extracted
+[INFO RCX-0442] 67% of 1102142 wires extracted
+[INFO RCX-0442] 76% of 1102142 wires extracted
+[INFO RCX-0442] 84% of 1102142 wires extracted
+[INFO RCX-0442] 90% of 1102142 wires extracted
+[INFO RCX-0442] 100% of 1102142 wires extracted
+[INFO RCX-0045] Extract 93392 nets, 680070 rsegs, 680070 caps, 1378541 ccs
+[INFO RCX-0443] 93392 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 5.63e-01 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.78e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 5.11e-05 V
+Worstcase IR drop: 2.24e-02 V
+Percentage drop  : 1.25 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 5.63e-01 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 2.30e-02 V
+Average voltage  : 3.86e-05 V
+Average IR drop  : 3.86e-05 V
+Worstcase IR drop: 2.30e-02 V
+Percentage drop  : 1.28 %
+######################################
+Cell type report:                         Count          Area
+  Macro                                      13    9387421.64
+  Fill cell                             1405575   11014966.73
+  Tap cell                               160912     201333.09
+  Antenna cell                             5983      14971.86
+  Buffer                                     78        874.59
+  Clock buffer                             1934      41230.79
+  Timing Repair Buffer                    18470     174224.60
+  Inverter                                  874       3430.79
+  Clock inverter                            312       3081.71
+  Sequential cell                          7168     176923.43
+  Multi-Input combinational cell          59976     405855.50
+  Total                                 1661295   21424314.73
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 10409348 um^2 48% utilization.
+Elapsed time: 7:46.93[h:]min:sec. CPU time: user 467.78 sys 59.77 (112%). Peak memory: 5824264KB.
+Log                       Ext     Elapsed/s Peak Memory/MB sha1sum result [0:20)
+6_report                                466           5687                  N/A

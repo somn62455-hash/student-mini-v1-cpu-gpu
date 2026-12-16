@@ -1,0 +1,75 @@
+SEL_TIMING wns=0.021784352716088543 tns=0.0 hold=0.20236257686768105
+=== DETAIL VexRiscv.dBus_cmd_payload_address[22]$_DFFE_PP_/DE
+Startpoint: tag_mem.0.0.storage.storage
+            (falling edge-triggered flip-flop clocked by core_clock)
+Endpoint: VexRiscv.dBus_cmd_payload_address[22]$_DFFE_PP_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                            5.000    5.000   clock core_clock (fall edge)
+                            3.508    8.508   clock network delay (propagated)
+                   0.332    0.000    8.508 v tag_mem.0.0.storage.storage/clk1 (sky130_sram_1rw1r_128x256_8)
+     1    0.028    0.016    0.511    9.019 v tag_mem.0.0.storage.storage/dout1[94] (sky130_sram_1rw1r_128x256_8)
+                   0.012    0.003    9.022 v wire43413/A (sky130_fd_sc_hd__buf_4)
+     1    0.025    0.049    0.143    9.165 v wire43413/X (sky130_fd_sc_hd__buf_4)
+                   0.049    0.002    9.167 v place41105/A (sky130_fd_sc_hd__buf_12)
+     1    0.010    0.024    0.121    9.288 v place41105/X (sky130_fd_sc_hd__buf_12)
+                   0.024    0.000    9.288 v _26215_/A1 (sky130_fd_sc_hd__mux2i_4)
+     1    0.012    0.178    0.162    9.450 ^ _26215_/Y (sky130_fd_sc_hd__mux2i_4)
+                   0.178    0.001    9.451 ^ place41085/A (sky130_fd_sc_hd__buf_12)
+     3    0.016    0.036    0.130    9.581 ^ place41085/X (sky130_fd_sc_hd__buf_12)
+                   0.036    0.001    9.581 ^ _26835_/A2 (sky130_fd_sc_hd__a211o_1)
+     1    0.005    0.066    0.123    9.704 ^ _26835_/X (sky130_fd_sc_hd__a211o_1)
+                   0.066    0.000    9.704 ^ _26842_/B (sky130_fd_sc_hd__nand4_1)
+     1    0.003    0.086    0.082    9.786 v _26842_/Y (sky130_fd_sc_hd__nand4_1)
+                   0.086    0.000    9.787 v place37089/A (sky130_fd_sc_hd__buf_4)
+     1    0.009    0.031    0.154    9.940 v place37089/X (sky130_fd_sc_hd__buf_4)
+                   0.031    0.000    9.940 v _26867_/B (sky130_fd_sc_hd__nor4_4)
+     1    0.008    0.229    0.270   10.211 ^ _26867_/Y (sky130_fd_sc_hd__nor4_4)
+                   0.229    0.000   10.211 ^ place35639/A (sky130_fd_sc_hd__buf_4)
+     2    0.015    0.055    0.175   10.386 ^ place35639/X (sky130_fd_sc_hd__buf_4)
+                   0.055    0.000   10.387 ^ _26868_/D (sky130_fd_sc_hd__nand4_4)
+     1    0.010    0.110    0.107   10.494 v _26868_/Y (sky130_fd_sc_hd__nand4_4)
+                   0.110    0.000   10.494 v place31975/A (sky130_fd_sc_hd__buf_12)
+     2    0.020    0.029    0.155   10.649 v place31975/X (sky130_fd_sc_hd__buf_12)
+                   0.029    0.001   10.650 v rebuffer45676/A (sky130_fd_sc_hd__buf_16)
+     2    0.058    0.049    0.139   10.789 v rebuffer45676/X (sky130_fd_sc_hd__buf_16)
+                   0.050    0.004   10.793 v _26871_/A1 (sky130_fd_sc_hd__a21oi_4)
+     2    0.017    0.208    0.172   10.965 ^ _26871_/Y (sky130_fd_sc_hd__a21oi_4)
+                   0.208    0.001   10.966 ^ place30112/A (sky130_fd_sc_hd__buf_12)
+     2    0.124    0.147    0.223   11.188 ^ place30112/X (sky130_fd_sc_hd__buf_12)
+                   0.148    0.007   11.195 ^ rebuffer45711/A (sky130_fd_sc_hd__buf_16)
+     2    0.203    0.220    0.230   11.425 ^ rebuffer45711/X (sky130_fd_sc_hd__buf_16)
+                   0.239    0.050   11.475 ^ _26873_/B1 (sky130_fd_sc_hd__o21ai_4)
+     1    0.017    0.111    0.116   11.591 v _26873_/Y (sky130_fd_sc_hd__o21ai_4)
+                   0.111    0.001   11.592 v _26874_/A (sky130_fd_sc_hd__nand2_8)
+     1    0.015    0.092    0.087   11.679 ^ _26874_/Y (sky130_fd_sc_hd__nand2_8)
+                   0.092    0.000   11.679 ^ place28738/A (sky130_fd_sc_hd__buf_16)
+     2    0.164    0.173    0.178   11.857 ^ place28738/X (sky130_fd_sc_hd__buf_16)
+                   0.230    0.077   11.934 ^ place28736/A (sky130_fd_sc_hd__buf_16)
+     1    0.246    0.260    0.278   12.213 ^ place28736/X (sky130_fd_sc_hd__buf_16)
+                   0.272    0.043   12.255 ^ rebuffer45706/A (sky130_fd_sc_hd__buf_16)
+     3    0.237    0.253    0.285   12.540 ^ rebuffer45706/X (sky130_fd_sc_hd__buf_16)
+                   0.260    0.034   12.574 ^ rebuffer44721/A (sky130_fd_sc_hd__buf_12)
+     2    0.020    0.042    0.148   12.723 ^ rebuffer44721/X (sky130_fd_sc_hd__buf_12)
+                   0.042    0.001   12.724 ^ place28733/A (sky130_fd_sc_hd__buf_12)
+     5    0.030    0.049    0.104   12.828 ^ place28733/X (sky130_fd_sc_hd__buf_12)
+                   0.049    0.002   12.830 ^ VexRiscv.dBus_cmd_payload_address[22]$_DFFE_PP_/DE (sky130_fd_sc_hd__edfxtp_1)
+                                    12.830   data arrival time
+
+                           10.000   10.000   clock core_clock (rise edge)
+                            3.126   13.126   clock network delay (propagated)
+                            0.000   13.126   clock reconvergence pessimism
+                                    13.126 ^ VexRiscv.dBus_cmd_payload_address[22]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+                           -0.274   12.852   library setup time
+                                    12.852   data required time
+---------------------------------------------------------------------------------
+                                    12.852   data required time
+                                   -12.830   data arrival time
+---------------------------------------------------------------------------------
+                                     0.022   slack (MET)
+
+

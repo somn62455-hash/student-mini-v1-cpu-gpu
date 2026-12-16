@@ -1,0 +1,701 @@
+[
+  {
+    "index": 0,
+    "slug": "frozen00",
+    "domain": "greeting",
+    "question": "你好呀",
+    "prompt_tokens": [
+      1,
+      2,
+      23,
+      52,
+      37,
+      3
+    ],
+    "status": 0,
+    "count": 4,
+    "cycles": 3708881,
+    "tokens": [
+      23,
+      52,
+      109,
+      4
+    ],
+    "decoded_text": "你好！",
+    "expected_tokens": [
+      23,
+      52,
+      109,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 193433,
+      "2": 195846,
+      "3": 299397
+    },
+    "complete": true,
+    "elapsed_s": 11.1,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q00_frozen00",
+    "console_sha256": "08e760c8de4bb3ed907b8dfdab79768fe3022162fbb8aaca340bf24cfe2f4b9b"
+  },
+  {
+    "index": 1,
+    "slug": "frozen01",
+    "domain": "greeting",
+    "question": "早上好",
+    "prompt_tokens": [
+      1,
+      2,
+      70,
+      10,
+      52,
+      3
+    ],
+    "status": 0,
+    "count": 4,
+    "cycles": 3697850,
+    "tokens": [
+      23,
+      52,
+      109,
+      4
+    ],
+    "decoded_text": "你好！",
+    "expected_tokens": [
+      23,
+      52,
+      109,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 189652,
+      "2": 195310,
+      "3": 297758
+    },
+    "complete": true,
+    "elapsed_s": 12.3,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q01_frozen01",
+    "console_sha256": "30ebf4dfa421140411406587792abdb2b68671eba598a10d22f67fbe7bf2539b"
+  },
+  {
+    "index": 2,
+    "slug": "frozen02",
+    "domain": "greeting",
+    "question": "嗨",
+    "prompt_tokens": [
+      1,
+      2,
+      46,
+      3
+    ],
+    "status": 0,
+    "count": 4,
+    "cycles": 3009865,
+    "tokens": [
+      23,
+      52,
+      109,
+      4
+    ],
+    "decoded_text": "你好！",
+    "expected_tokens": [
+      23,
+      52,
+      109,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 111551,
+      "2": 154957,
+      "3": 232920
+    },
+    "complete": true,
+    "elapsed_s": 11.4,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q02_frozen02",
+    "console_sha256": "e1a2115e504b6647725a4284aeb5d20465612e6daef1bca3d7aed2ea01345e85"
+  },
+  {
+    "index": 3,
+    "slug": "frozen03",
+    "domain": "identity",
+    "question": "你叫什么",
+    "prompt_tokens": [
+      1,
+      2,
+      23,
+      33,
+      17,
+      14,
+      3
+    ],
+    "status": 0,
+    "count": 7,
+    "cycles": 6026408,
+    "tokens": [
+      67,
+      73,
+      58,
+      30,
+      68,
+      8,
+      4
+    ],
+    "decoded_text": "我是小助手。",
+    "expected_tokens": [
+      67,
+      73,
+      58,
+      30,
+      68,
+      8,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 231669,
+      "2": 471646,
+      "3": 433174
+    },
+    "complete": true,
+    "elapsed_s": 21.4,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q03_frozen03",
+    "console_sha256": "6ce96c03febb59b7b01af93fcf52a29142e008139535da7541b08580d3be1e3a"
+  },
+  {
+    "index": 4,
+    "slug": "frozen04",
+    "domain": "identity",
+    "question": "你是谁呀",
+    "prompt_tokens": [
+      1,
+      2,
+      23,
+      73,
+      103,
+      37,
+      3
+    ],
+    "status": 0,
+    "count": 7,
+    "cycles": 6024241,
+    "tokens": [
+      67,
+      73,
+      58,
+      30,
+      68,
+      8,
+      4
+    ],
+    "decoded_text": "我是小助手。",
+    "expected_tokens": [
+      67,
+      73,
+      58,
+      30,
+      68,
+      8,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 228031,
+      "2": 473787,
+      "3": 434170
+    },
+    "complete": true,
+    "elapsed_s": 21.4,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q04_frozen04",
+    "console_sha256": "b91fb2e45ab51605d4e25edcbabd05356d0c9ccd2f94d235edeb5fc701c1aec0"
+  },
+  {
+    "index": 5,
+    "slug": "frozen05",
+    "domain": "identity",
+    "question": "介绍自己",
+    "prompt_tokens": [
+      1,
+      2,
+      19,
+      94,
+      96,
+      60,
+      3
+    ],
+    "status": 0,
+    "count": 7,
+    "cycles": 6027110,
+    "tokens": [
+      67,
+      73,
+      58,
+      30,
+      68,
+      8,
+      4
+    ],
+    "decoded_text": "我是小助手。",
+    "expected_tokens": [
+      67,
+      73,
+      58,
+      30,
+      68,
+      8,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 228279,
+      "2": 475413,
+      "3": 434265
+    },
+    "complete": true,
+    "elapsed_s": 19.5,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q05_frozen05",
+    "console_sha256": "1c3021c8644daf08fcb339f152437636efa54716d0497a135eb2dac1acd30481"
+  },
+  {
+    "index": 6,
+    "slug": "frozen06",
+    "domain": "weather",
+    "question": "今天天气怎么样？",
+    "prompt_tokens": [
+      1,
+      2,
+      18,
+      51,
+      51,
+      82,
+      63,
+      14,
+      80,
+      111,
+      3
+    ],
+    "status": 0,
+    "count": 11,
+    "cycles": 10836872,
+    "tokens": [
+      67,
+      69,
+      84,
+      97,
+      90,
+      56,
+      71,
+      51,
+      82,
+      8,
+      4
+    ],
+    "decoded_text": "我无法获知实时天气。",
+    "expected_tokens": [
+      67,
+      69,
+      84,
+      97,
+      90,
+      56,
+      71,
+      51,
+      82,
+      8,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 394190,
+      "2": 1140664,
+      "3": 699308
+    },
+    "complete": true,
+    "elapsed_s": 34.6,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q06_frozen06",
+    "console_sha256": "ebd2fb77c8119114432a1a59a510a4e1fdb70d0aa91c4d93ddaab4e3e55a885e"
+  },
+  {
+    "index": 7,
+    "slug": "frozen07",
+    "domain": "weather",
+    "question": "今天会下雨吗？",
+    "prompt_tokens": [
+      1,
+      2,
+      18,
+      51,
+      21,
+      11,
+      107,
+      36,
+      111,
+      3
+    ],
+    "status": 0,
+    "count": 11,
+    "cycles": 10344891,
+    "tokens": [
+      67,
+      69,
+      84,
+      97,
+      90,
+      56,
+      71,
+      51,
+      82,
+      8,
+      4
+    ],
+    "decoded_text": "我无法获知实时天气。",
+    "expected_tokens": [
+      67,
+      69,
+      84,
+      97,
+      90,
+      56,
+      71,
+      51,
+      82,
+      8,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 347347,
+      "2": 1076195,
+      "3": 665314
+    },
+    "complete": true,
+    "elapsed_s": 33.9,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q07_frozen07",
+    "console_sha256": "44afb4c11f7207573b91687c4fdf8b3cf2d04f68b1e16e3d368ca92ba9ef697f"
+  },
+  {
+    "index": 8,
+    "slug": "frozen08",
+    "domain": "weather",
+    "question": "现在冷不冷？",
+    "prompt_tokens": [
+      1,
+      2,
+      87,
+      47,
+      26,
+      12,
+      26,
+      111,
+      3
+    ],
+    "status": 0,
+    "count": 11,
+    "cycles": 9866678,
+    "tokens": [
+      67,
+      69,
+      84,
+      97,
+      90,
+      56,
+      71,
+      51,
+      82,
+      8,
+      4
+    ],
+    "decoded_text": "我无法获知实时天气。",
+    "expected_tokens": [
+      67,
+      69,
+      84,
+      97,
+      90,
+      56,
+      71,
+      51,
+      82,
+      8,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 308496,
+      "2": 1016288,
+      "3": 633597
+    },
+    "complete": true,
+    "elapsed_s": 32.7,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q08_frozen08",
+    "console_sha256": "95d28384c778044a1ce2eee5d8f2a21f9aec34bda56f5b3008c6914a3ffe21aa"
+  },
+  {
+    "index": 9,
+    "slug": "frozen09",
+    "domain": "arithmetic",
+    "question": "一加一等于几？",
+    "prompt_tokens": [
+      1,
+      2,
+      9,
+      29,
+      9,
+      92,
+      16,
+      27,
+      111,
+      3
+    ],
+    "status": 0,
+    "count": 5,
+    "cycles": 5780628,
+    "tokens": [
+      92,
+      16,
+      15,
+      8,
+      4
+    ],
+    "decoded_text": "等于二。",
+    "expected_tokens": [
+      92,
+      16,
+      15,
+      8,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 351961,
+      "2": 360183,
+      "3": 462142
+    },
+    "complete": true,
+    "elapsed_s": 18.6,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q09_frozen09",
+    "console_sha256": "63da20f390ae8b119676c2706023c8ad5e3d844ce05d5f3f9e41b018f63d101e"
+  },
+  {
+    "index": 10,
+    "slug": "frozen10",
+    "domain": "arithmetic",
+    "question": "1+1是多少？",
+    "prompt_tokens": [
+      1,
+      2,
+      7,
+      6,
+      7,
+      73,
+      49,
+      59,
+      111,
+      3
+    ],
+    "status": 0,
+    "count": 5,
+    "cycles": 5779544,
+    "tokens": [
+      92,
+      16,
+      15,
+      8,
+      4
+    ],
+    "decoded_text": "等于二。",
+    "expected_tokens": [
+      92,
+      16,
+      15,
+      8,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 353918,
+      "2": 362053,
+      "3": 464478
+    },
+    "complete": true,
+    "elapsed_s": 16.5,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q10_frozen10",
+    "console_sha256": "d2d437309554b06903a000a393ca1bf40676533930f12eeccb9b459bda62f39c"
+  },
+  {
+    "index": 11,
+    "slug": "frozen11",
+    "domain": "arithmetic",
+    "question": "一加一？",
+    "prompt_tokens": [
+      1,
+      2,
+      9,
+      29,
+      9,
+      111,
+      3
+    ],
+    "status": 0,
+    "count": 5,
+    "cycles": 4676209,
+    "tokens": [
+      92,
+      16,
+      15,
+      8,
+      4
+    ],
+    "decoded_text": "等于二。",
+    "expected_tokens": [
+      92,
+      16,
+      15,
+      8,
+      4
+    ],
+    "token_match": true,
+    "op_cycles": {
+      "1": 229286,
+      "2": 285286,
+      "3": 365221
+    },
+    "complete": true,
+    "elapsed_s": 15.0,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q11_frozen11",
+    "console_sha256": "17f07c64480fe66b4dd070dd1affe412e4c8ef992d5425e6a7b88f33eaee334a"
+  },
+  {
+    "index": 12,
+    "slug": "open1",
+    "domain": "open",
+    "question": "根号2等于几？",
+    "prompt_tokens": [
+      1,
+      2,
+      5,
+      5,
+      5,
+      92,
+      16,
+      27,
+      111,
+      3
+    ],
+    "status": 0,
+    "count": 11,
+    "cycles": 10362029,
+    "tokens": [
+      67,
+      69,
+      84,
+      97,
+      90,
+      56,
+      71,
+      51,
+      82,
+      8,
+      4
+    ],
+    "decoded_text": "我无法获知实时天气。",
+    "expected_tokens": null,
+    "token_match": null,
+    "op_cycles": {
+      "1": 353011,
+      "2": 1084042,
+      "3": 664436
+    },
+    "complete": true,
+    "elapsed_s": 32.2,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q12_open1",
+    "console_sha256": "42257cb32d54c619823938b102084d7e74f40ef2bdff8520e5e56e3637dbb3df"
+  },
+  {
+    "index": 13,
+    "slug": "open2",
+    "domain": "open",
+    "question": "今天北京天气怎么样？",
+    "prompt_tokens": [
+      1,
+      2,
+      18,
+      51,
+      5,
+      5,
+      51,
+      82,
+      63,
+      14,
+      80,
+      111,
+      3
+    ],
+    "status": 0,
+    "count": 11,
+    "cycles": 11808011,
+    "tokens": [
+      67,
+      69,
+      84,
+      97,
+      90,
+      56,
+      71,
+      51,
+      82,
+      8,
+      4
+    ],
+    "decoded_text": "我无法获知实时天气。",
+    "expected_tokens": null,
+    "token_match": null,
+    "op_cycles": {
+      "1": 479663,
+      "2": 1258370,
+      "3": 763621
+    },
+    "complete": true,
+    "elapsed_s": 34.6,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q13_open2",
+    "console_sha256": "b2ff2a1cf6e8f72ee417ae57d326a77f85d290bacf7fb0a0fe6dae8904c14e54"
+  },
+  {
+    "index": 14,
+    "slug": "open3",
+    "domain": "open",
+    "question": "你好吗？",
+    "prompt_tokens": [
+      1,
+      2,
+      23,
+      52,
+      36,
+      111,
+      3
+    ],
+    "status": 0,
+    "count": 4,
+    "cycles": 4046596,
+    "tokens": [
+      23,
+      52,
+      109,
+      4
+    ],
+    "decoded_text": "你好！",
+    "expected_tokens": null,
+    "token_match": null,
+    "op_cycles": {
+      "1": 228962,
+      "2": 212858,
+      "3": 332549
+    },
+    "complete": true,
+    "elapsed_s": 11.3,
+    "run_dir": "/home/nay/cpup3/work_nano12/runs/q14_open3",
+    "console_sha256": "4b6b0bb9e8d0e7c8aecde4553dcb9b9a3e5eb4c34c9efc4baf756d0d293045c9"
+  }
+]
