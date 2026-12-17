@@ -1,0 +1,32 @@
+{
+ "label": "variant-B-fastpath-noinline",
+ "ordinal_count": 330,
+ "passed": 330,
+ "failed": [],
+ "by_operator": {
+  "p3": {
+   "records": 330,
+   "passed": 330,
+   "baseline_cycles": 98464821,
+   "candidate_cycles": 43446730,
+   "baseline_instructions": 8910929,
+   "candidate_instructions": 3770118,
+   "total_speedup": 2.2663344514075052,
+   "geomean_speedup": 1.9018856046251924,
+   "min_speedup": 1.0076668409130511,
+   "max_speedup": 2.5491532224589757,
+   "geomean_gain": 0.9018856046251924,
+   "regressions_over_5pct": 0,
+   "regressions": [],
+   "slow_any": []
+  }
+ },
+ "all": {
+  "records": 330,
+  "geomean_speedup": 1.9018856046251924,
+  "min_speedup": 1.0076668409130511,
+  "max_speedup": 2.5491532224589757,
+  "total_speedup": 2.2663344514075052,
+  "regressions_over_5pct": 0
+ }
+}

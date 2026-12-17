@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "problems": [],
+  "problem_count": 0,
+  "computed": {
+    "records": 1000,
+    "passed": 1000,
+    "geomean_all": 1.2700842200848101,
+    "by_operator": {
+      "p1": {
+        "n": 330,
+        "geomean": 1.0291627691161436,
+        "min": 0.9970441231794486,
+        "max": 1.067059215180392,
+        "below_1": 10,
+        "regress_over_5pct": []
+      },
+      "p2": {
+        "n": 340,
+        "geomean": 1.0552509371771421,
+        "min": 0.9943426114505545,
+        "max": 1.113507684011863,
+        "below_1": 10,
+        "regress_over_5pct": []
+      },
+      "p3": {
+        "n": 330,
+        "geomean": 1.8971271420931308,
+        "min": 1.0141950629057697,
+        "max": 2.5348086897899096,
+        "below_1": 0,
+        "regress_over_5pct": []
+      }
+    }
+  },
+  "identity": {
+    "candidate_boundary": "/home/soclab/gpup3/01_design/boundary_icache3",
+    "baseline_boundary": "/home/soclab/gpup3/01_design/boundary_icache3",
+    "project_banked_candidate_sha256": "f3f4b81739053f04ddb72aae82251473926a6dd7bc90a29df438e96a7a07356a",
+    "project_banked_baseline_sha256": "f3f4b81739053f04ddb72aae82251473926a6dd7bc90a29df438e96a7a07356a",
+    "hardware_identical": true,
+    "candidate_status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS",
+    "baseline_status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS"
+  },
+  "bindings": {
+    "candidate_records_sha256": "bd8f03d2ad6a77c4bfd4dce9cb73faab3eb93a5eed8c96ee1286f6bf79506eb8",
+    "summary_sha256": "04ac06ae488da7c51e98675747533ab6252be8ca984471df0602342920046007",
+    "golden_sha256": "b96fc48dc57b6792203c39682dc08c51c65187f03c2e8f54444f32892858b974",
+    "baseline_records_sha256": "bfb03b3df6b760b400818af8f890701462e971d2e7ecbe38c715cb97925a8fee"
+  }
+}

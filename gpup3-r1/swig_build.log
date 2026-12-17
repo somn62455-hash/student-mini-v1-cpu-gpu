@@ -1,0 +1,1337 @@
++ test -d Tools/config
++ aclocal -I Tools/config
++ autoheader
++ automake --add-missing --copy --force-missing
+configure.ac:23: installing 'Tools/config/compile'
+configure.ac:11: installing 'Tools/config/config.guess'
+configure.ac:11: installing 'Tools/config/config.sub'
+configure.ac:12: installing 'Tools/config/install-sh'
+configure.ac:12: installing 'Tools/config/missing'
+Source/Makefile.am: installing 'Tools/config/depcomp'
++ autoconf
++ cd CCache
++ autoreconf
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+checking dependency style of g++... gcc3
+checking maximum warning verbosity option... -Wall -W -pedantic for C++ -Wall -W -pedantic for C
+checking CFLAGS to compile SWIG executable... -g -O2 -Wall -W -pedantic
+checking CXXFLAGS to compile SWIG executable... -g -O2 -Wall -W -pedantic
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking whether to enable PCRE2 support... yes
+checking whether to use local PCRE2... no
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for pcre2-config... /usr/bin/pcre2-config
+checking whether to enable ccache-swig... yes
+
+Checking packages required for SWIG developers.
+Note : None of the following packages are required for users to compile and install SWIG from the distributed tarball
+
+checking for bison... bison
+
+Checking for installed target languages and other information in order to compile and run
+the examples and test-suite invoked by 'make check'.
+Note : None of the following packages are required for users to compile and install SWIG from the distributed tarball
+
+checking for boostlib >=  (102000)... yes
+checking SO... .so
+checking LDSHARED... $(CC) -shared
+checking CXXSHARED... $(CC) -shared
+checking TRYLINKINGWITHCXX... CXXSHARED= $(CXX) -shared 
+checking CCSHARED... -fPIC
+checking RPATH... -Xlinker -rpath $(exec_prefix)/lib -Xlinker -rpath .
+checking LINKFORSHARED... -Xlinker -export-dynamic
+checking CFLAGS to use for testing (PLATCFLAGS)... 
+checking whether to attempt to enable C++11 and later C++ standards testing... yes
+checking whether g++ supports C++20 features with -std=c++20... yes
+checking whether C++11 to C++20 testing is enabled... yes
+checking CXXFLAGS to use for testing (PLATCXXFLAGS)... -std=c++20
+checking if compiler supports pre-compiled headers... yes
+checking for dlopen in -ldl... yes
+checking for shl_load in -ldld... no
+checking for main in -lieee... no
+checking for pkg-config... /usr/bin/pkg-config
+checking for android... no
+checking for adb... no
+checking for ant... no
+checking for ndk-build... no
+checking for mono-csc... no
+checking for gmcs... no
+checking for mcs... no
+checking for cscc... no
+checking for dmd... no
+checking for ldmd2... no
+checking for ldc2... no
+checking for gdmd... no
+checking for go... no
+checking for gccgo... no
+checking for guile-config... no
+checking for java JDK... no (JAVA_HOME is not defined)
+checking for java... no
+checking for kaffe... no
+checking for guavac... no
+checking for javac... no
+checking for java include file jni.h... not found
+checking for node... no
+checking for nodejs... no
+checking for JavaScriptCore/Webkit... not found
+checking for V8 Javascript v8.h... not found
+checking for lua5.4... no
+checking for lua5.3... no
+checking for lua5.2... no
+checking for lua5.1... no
+checking for lua... no
+checking for mzscheme... no
+checking for mzc... no
+checking for ocamlc... no
+checking for camlp4... no
+checking for ocamldlgen... no
+checking for ocamlfind... no
+checking for ocamlmktop... no
+checking for octave-cli... no
+checking for perl... perl
+checking for Perl5 header files... /usr/lib/x86_64-linux-gnu/perl/5.38/CORE
+checking for Perl5 library... perl
+checking for Perl5 ccflags... -D_REENTRANT -D_GNU_SOURCE -DDEBIAN -fwrapv -fno-strict-aliasing -pipe -I/usr/local/include -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64
+checking for Perl5 ccdlflags... -Wl,-E
+checking for Perl5 cccdlflags... -fPIC
+checking for Perl5 ldflags...  -fstack-protector-strong -L/usr/local/lib
+checking for Perl5 Test::More module... found
+checking for php8.3... no
+checking for php8.2... no
+checking for php8.1... no
+checking for php8.0... no
+checking for php... no
+checking for python... no
+checking for python2.7... no
+checking for python3... python3
+checking for python3-config... python3-config
+checking for python3 major version number... 3
+checking for Python 3.x os.name... posix
+checking for Python 3.x path separator... /
+checking for Python 3.x prefix... /usr
+checking for Python 3.x exec-prefix... /usr
+checking for Python 3.x version... python3.12
+checking for Python 3.x lib dir... lib
+checking for Python 3.x header files... -I/usr/include/python3.12 -I/usr/include/python3.12
+checking for Python 3.x library directory... /usr/lib
+checking for Python 3.x library... -lpython3.12
+checking for pycodestyle... no
+checking for abi3audit... no
+checking for R... no
+checking for ruby... no
+checking for Ruby header files... could not figure out how to run ruby
+checking for scilab... no
+checking for Tcl configuration... found /usr/lib/tcl8.6/tclConfig.sh
+checking for Tcl header files... -I/usr/include/tcl8.6
+checking for Tcl library... -L/usr/lib/x86_64-linux-gnu -ltcl8.6
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating Examples/Makefile
+config.status: creating Examples/test-suite/errors/Makefile
+config.status: creating Examples/test-suite/c/Makefile
+config.status: creating Examples/test-suite/csharp/Makefile
+config.status: creating Examples/test-suite/d/Makefile
+config.status: creating Examples/test-suite/go/Makefile
+config.status: creating Examples/test-suite/guile/Makefile
+config.status: creating Examples/test-suite/java/Makefile
+config.status: creating Examples/test-suite/javascript/Makefile
+config.status: creating Examples/test-suite/lua/Makefile
+config.status: creating Examples/test-suite/mzscheme/Makefile
+config.status: creating Examples/test-suite/ocaml/Makefile
+config.status: creating Examples/test-suite/octave/Makefile
+config.status: creating Examples/test-suite/perl5/Makefile
+config.status: creating Examples/test-suite/php/Makefile
+config.status: creating Examples/test-suite/python/Makefile
+config.status: creating Examples/test-suite/r/Makefile
+config.status: creating Examples/test-suite/ruby/Makefile
+config.status: creating Examples/test-suite/scilab/Makefile
+config.status: creating Examples/test-suite/tcl/Makefile
+config.status: creating Source/Makefile
+config.status: creating Tools/javascript/Makefile
+config.status: creating preinst-swig
+config.status: creating CCache/ccache_swig_config.h
+config.status: creating Source/Include/swigconfig.h
+config.status: executing depfiles commands
+config.status: executing Examples commands
+=== configuring in CCache (/home/soclab/src/swig-4.3.0/CCache)
+configure: running /bin/bash ./configure --disable-option-checking '--prefix=/usr/local'  --cache-file=/dev/null --srcdir=.
+configure: Configuring ccache
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking how to run the C preprocessor... gcc -E
+checking for a BSD-compatible install... /usr/bin/install -c
+checking for dirent.h that defines DIR... yes
+checking for library containing opendir... none required
+checking for sys/wait.h that is POSIX.1 compatible... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for ctype.h... yes
+checking for strings.h... (cached) yes
+checking for stdlib.h... (cached) yes
+checking for string.h... (cached) yes
+checking for pwd.h... yes
+checking for sys/time.h... yes
+checking for realpath... yes
+checking for snprintf... yes
+checking for vsnprintf... yes
+checking for vasprintf... yes
+checking for asprintf... yes
+checking for mkstemp... yes
+checking for gethostname... yes
+checking for getpwuid... yes
+checking for utimes... yes
+checking for compar_fn_t in stdlib.h... yes
+checking for C99 vsnprintf... yes
+checking for zlib.h... yes
+checking for gzdopen in -lz... yes
+configure: creating ./config.status
+config.status: creating config_win32.h
+config.status: creating Makefile
+config.status: creating config.h
+
+The SWIG test-suite and examples are configured for the following languages:
+c perl5 python tcl 
+
+mkdir -p Lib
+test -z "1" || make -C CCache
+echo "/* SWIG warning codes - generated from swigwarn.h - do not edit */" > Lib/swigwarn.swg
+cat Source/Include/swigwarn.h | grep "^#define WARN\|/\*.*\*/\|^[ \t]*$" | sed 's/^#define \(WARN.*[0-9][0-9]*\)\(.*\)$/%define SWIG\1 %enddef\2/' >> Lib/swigwarn.swg
+make[1]: Entering directory '/home/soclab/src/swig-4.3.0/Source'
+bison -d -Wall -Werror  --output=CParse/parser.c ./CParse/parser.y
+bison -d -Wall -Werror  --output=CParse/parser.c ./CParse/parser.y
+make[1]: Entering directory '/home/soclab/src/swig-4.3.0/CCache'
+gcc -g -O2 -Wall -W -I.   -c -o ccache.o ccache.c
+gcc -g -O2 -Wall -W -I.   -c -o mdfour.o mdfour.c
+gcc -g -O2 -Wall -W -I.   -c -o hash.o hash.c
+gcc -g -O2 -Wall -W -I.   -c -o execute.o execute.c
+gcc -g -O2 -Wall -W -I.   -c -o util.o util.c
+gcc -g -O2 -Wall -W -I.   -c -o args.o args.c
+gcc -g -O2 -Wall -W -I.   -c -o stats.o stats.c
+gcc -g -O2 -Wall -W -I.   -c -o cleanup.o cleanup.c
+gcc -g -O2 -Wall -W -I.   -c -o snprintf.o snprintf.c
+gcc -g -O2 -Wall -W -I.   -c -o unify.o unify.c
+gcc -g -O2 -Wall -W -I.  -o ccache-swig ccache.o mdfour.o hash.o execute.o util.o args.o stats.o cleanup.o snprintf.o unify.o -lz 
+make[1]: Leaving directory '/home/soclab/src/swig-4.3.0/CCache'
+make  all-am
+make[2]: Entering directory '/home/soclab/src/swig-4.3.0/Source'
+depbase=`echo CParse/cscanner.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT CParse/cscanner.o -MD -MP -MF $depbase.Tpo -c -o CParse/cscanner.o CParse/cscanner.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo CParse/parser.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT CParse/parser.o -MD -MP -MF $depbase.Tpo -c -o CParse/parser.o CParse/parser.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo CParse/templ.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT CParse/templ.o -MD -MP -MF $depbase.Tpo -c -o CParse/templ.o CParse/templ.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo CParse/util.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT CParse/util.o -MD -MP -MF $depbase.Tpo -c -o CParse/util.o CParse/util.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo DOH/base.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT DOH/base.o -MD -MP -MF $depbase.Tpo -c -o DOH/base.o DOH/base.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo DOH/file.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT DOH/file.o -MD -MP -MF $depbase.Tpo -c -o DOH/file.o DOH/file.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo DOH/fio.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT DOH/fio.o -MD -MP -MF $depbase.Tpo -c -o DOH/fio.o DOH/fio.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo DOH/hash.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT DOH/hash.o -MD -MP -MF $depbase.Tpo -c -o DOH/hash.o DOH/hash.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo DOH/list.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT DOH/list.o -MD -MP -MF $depbase.Tpo -c -o DOH/list.o DOH/list.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo DOH/memory.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT DOH/memory.o -MD -MP -MF $depbase.Tpo -c -o DOH/memory.o DOH/memory.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo DOH/string.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT DOH/string.o -MD -MP -MF $depbase.Tpo -c -o DOH/string.o DOH/string.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo DOH/void.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT DOH/void.o -MD -MP -MF $depbase.Tpo -c -o DOH/void.o DOH/void.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Doxygen/csharpdoc.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Doxygen/csharpdoc.o -MD -MP -MF $depbase.Tpo -c -o Doxygen/csharpdoc.o Doxygen/csharpdoc.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Doxygen/doxyentity.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Doxygen/doxyentity.o -MD -MP -MF $depbase.Tpo -c -o Doxygen/doxyentity.o Doxygen/doxyentity.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Doxygen/doxyparser.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Doxygen/doxyparser.o -MD -MP -MF $depbase.Tpo -c -o Doxygen/doxyparser.o Doxygen/doxyparser.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Doxygen/doxytranslator.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Doxygen/doxytranslator.o -MD -MP -MF $depbase.Tpo -c -o Doxygen/doxytranslator.o Doxygen/doxytranslator.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Doxygen/javadoc.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Doxygen/javadoc.o -MD -MP -MF $depbase.Tpo -c -o Doxygen/javadoc.o Doxygen/javadoc.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Doxygen/pydoc.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Doxygen/pydoc.o -MD -MP -MF $depbase.Tpo -c -o Doxygen/pydoc.o Doxygen/pydoc.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/allocate.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/allocate.o -MD -MP -MF $depbase.Tpo -c -o Modules/allocate.o Modules/allocate.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/contract.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/contract.o -MD -MP -MF $depbase.Tpo -c -o Modules/contract.o Modules/contract.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/c.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/c.o -MD -MP -MF $depbase.Tpo -c -o Modules/c.o Modules/c.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/csharp.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/csharp.o -MD -MP -MF $depbase.Tpo -c -o Modules/csharp.o Modules/csharp.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/d.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/d.o -MD -MP -MF $depbase.Tpo -c -o Modules/d.o Modules/d.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/directors.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/directors.o -MD -MP -MF $depbase.Tpo -c -o Modules/directors.o Modules/directors.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/emit.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/emit.o -MD -MP -MF $depbase.Tpo -c -o Modules/emit.o Modules/emit.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/go.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/go.o -MD -MP -MF $depbase.Tpo -c -o Modules/go.o Modules/go.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/guile.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/guile.o -MD -MP -MF $depbase.Tpo -c -o Modules/guile.o Modules/guile.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/interface.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/interface.o -MD -MP -MF $depbase.Tpo -c -o Modules/interface.o Modules/interface.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/java.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/java.o -MD -MP -MF $depbase.Tpo -c -o Modules/java.o Modules/java.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/javascript.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/javascript.o -MD -MP -MF $depbase.Tpo -c -o Modules/javascript.o Modules/javascript.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/lang.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/lang.o -MD -MP -MF $depbase.Tpo -c -o Modules/lang.o Modules/lang.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/lua.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/lua.o -MD -MP -MF $depbase.Tpo -c -o Modules/lua.o Modules/lua.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/main.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/main.o -MD -MP -MF $depbase.Tpo -c -o Modules/main.o Modules/main.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/mzscheme.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/mzscheme.o -MD -MP -MF $depbase.Tpo -c -o Modules/mzscheme.o Modules/mzscheme.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/nested.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/nested.o -MD -MP -MF $depbase.Tpo -c -o Modules/nested.o Modules/nested.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/ocaml.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/ocaml.o -MD -MP -MF $depbase.Tpo -c -o Modules/ocaml.o Modules/ocaml.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/octave.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/octave.o -MD -MP -MF $depbase.Tpo -c -o Modules/octave.o Modules/octave.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/overload.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/overload.o -MD -MP -MF $depbase.Tpo -c -o Modules/overload.o Modules/overload.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/perl5.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/perl5.o -MD -MP -MF $depbase.Tpo -c -o Modules/perl5.o Modules/perl5.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/php.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/php.o -MD -MP -MF $depbase.Tpo -c -o Modules/php.o Modules/php.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/python.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/python.o -MD -MP -MF $depbase.Tpo -c -o Modules/python.o Modules/python.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/r.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/r.o -MD -MP -MF $depbase.Tpo -c -o Modules/r.o Modules/r.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/ruby.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/ruby.o -MD -MP -MF $depbase.Tpo -c -o Modules/ruby.o Modules/ruby.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/scilab.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/scilab.o -MD -MP -MF $depbase.Tpo -c -o Modules/scilab.o Modules/scilab.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/swigmain.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/swigmain.o -MD -MP -MF $depbase.Tpo -c -o Modules/swigmain.o Modules/swigmain.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/tcl8.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/tcl8.o -MD -MP -MF $depbase.Tpo -c -o Modules/tcl8.o Modules/tcl8.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/typepass.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/typepass.o -MD -MP -MF $depbase.Tpo -c -o Modules/typepass.o Modules/typepass.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/utils.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/utils.o -MD -MP -MF $depbase.Tpo -c -o Modules/utils.o Modules/utils.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Modules/xml.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Modules/xml.o -MD -MP -MF $depbase.Tpo -c -o Modules/xml.o Modules/xml.cxx &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Preprocessor/cpp.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Preprocessor/cpp.o -MD -MP -MF $depbase.Tpo -c -o Preprocessor/cpp.o Preprocessor/cpp.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Preprocessor/expr.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Preprocessor/expr.o -MD -MP -MF $depbase.Tpo -c -o Preprocessor/expr.o Preprocessor/expr.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/cwrap.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/cwrap.o -MD -MP -MF $depbase.Tpo -c -o Swig/cwrap.o Swig/cwrap.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/deprecate.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/deprecate.o -MD -MP -MF $depbase.Tpo -c -o Swig/deprecate.o Swig/deprecate.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/error.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/error.o -MD -MP -MF $depbase.Tpo -c -o Swig/error.o Swig/error.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/extend.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/extend.o -MD -MP -MF $depbase.Tpo -c -o Swig/extend.o Swig/extend.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/fragment.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/fragment.o -MD -MP -MF $depbase.Tpo -c -o Swig/fragment.o Swig/fragment.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/getopt.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/getopt.o -MD -MP -MF $depbase.Tpo -c -o Swig/getopt.o Swig/getopt.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/include.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/include.o -MD -MP -MF $depbase.Tpo -c -o Swig/include.o Swig/include.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/misc.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/misc.o -MD -MP -MF $depbase.Tpo -c -o Swig/misc.o Swig/misc.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/naming.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/naming.o -MD -MP -MF $depbase.Tpo -c -o Swig/naming.o Swig/naming.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/parms.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/parms.o -MD -MP -MF $depbase.Tpo -c -o Swig/parms.o Swig/parms.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/scanner.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/scanner.o -MD -MP -MF $depbase.Tpo -c -o Swig/scanner.o Swig/scanner.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/stype.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/stype.o -MD -MP -MF $depbase.Tpo -c -o Swig/stype.o Swig/stype.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/symbol.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/symbol.o -MD -MP -MF $depbase.Tpo -c -o Swig/symbol.o Swig/symbol.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/tree.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/tree.o -MD -MP -MF $depbase.Tpo -c -o Swig/tree.o Swig/tree.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/typemap.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/typemap.o -MD -MP -MF $depbase.Tpo -c -o Swig/typemap.o Swig/typemap.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/typeobj.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/typeobj.o -MD -MP -MF $depbase.Tpo -c -o Swig/typeobj.o Swig/typeobj.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/typesys.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/typesys.o -MD -MP -MF $depbase.Tpo -c -o Swig/typesys.o Swig/typesys.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo Swig/wrapfunc.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H   -I../Source/Include -I../Source/CParse -I../Source/Include -I../Source/DOH -I../Source/CParse -I../Source/Doxygen -I../Source/Preprocessor -I../Source/Swig -I../Source/Modules   -g -O2 -Wall -W -pedantic -MT Swig/wrapfunc.o -MD -MP -MF $depbase.Tpo -c -o Swig/wrapfunc.o Swig/wrapfunc.c &&\
+mv -f $depbase.Tpo $depbase.Po
+g++  -g -O2 -Wall -W -pedantic   -o eswig CParse/cscanner.o CParse/parser.o CParse/templ.o CParse/util.o DOH/base.o DOH/file.o DOH/fio.o DOH/hash.o DOH/list.o DOH/memory.o DOH/string.o DOH/void.o Doxygen/csharpdoc.o Doxygen/doxyentity.o Doxygen/doxyparser.o Doxygen/doxytranslator.o Doxygen/javadoc.o Doxygen/pydoc.o Modules/allocate.o Modules/contract.o Modules/c.o Modules/csharp.o Modules/d.o Modules/directors.o Modules/emit.o Modules/go.o Modules/guile.o Modules/interface.o Modules/java.o Modules/javascript.o Modules/lang.o Modules/lua.o Modules/main.o Modules/mzscheme.o Modules/nested.o Modules/ocaml.o Modules/octave.o Modules/overload.o Modules/perl5.o Modules/php.o Modules/python.o Modules/r.o Modules/ruby.o Modules/scilab.o Modules/swigmain.o Modules/tcl8.o Modules/typepass.o Modules/utils.o Modules/xml.o Preprocessor/cpp.o Preprocessor/expr.o Swig/cwrap.o Swig/deprecate.o Swig/error.o Swig/extend.o Swig/fragment.o Swig/getopt.o Swig/include.o Swig/misc.o Swig/naming.o Swig/parms.o Swig/scanner.o Swig/stype.o Swig/symbol.o Swig/tree.o Swig/typemap.o Swig/typeobj.o Swig/typesys.o Swig/wrapfunc.o  -ldl  -lpcre2-8
+cp -f ../Source/eswig ../swig
+make[2]: Leaving directory '/home/soclab/src/swig-4.3.0/Source'
+make[1]: Leaving directory '/home/soclab/src/swig-4.3.0/Source'
+Installing SWIG executable
+Installing /usr/local/bin/swig
+Installing the SWIG library
+Installing /usr/local/share/swig/4.3.0/attribute.i
+Installing /usr/local/share/swig/4.3.0/carrays.i
+Installing /usr/local/share/swig/4.3.0/cdata.i
+Installing /usr/local/share/swig/4.3.0/cmalloc.i
+Installing /usr/local/share/swig/4.3.0/constraints.i
+Installing /usr/local/share/swig/4.3.0/cpointer.i
+Installing /usr/local/share/swig/4.3.0/cstring.i
+Installing /usr/local/share/swig/4.3.0/cwstring.i
+Installing /usr/local/share/swig/4.3.0/exception.i
+Installing /usr/local/share/swig/4.3.0/intrusive_ptr.i
+Installing /usr/local/share/swig/4.3.0/inttypes.i
+Installing /usr/local/share/swig/4.3.0/math.i
+Installing /usr/local/share/swig/4.3.0/shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/std_except.i
+Installing /usr/local/share/swig/4.3.0/stdint.i
+Installing /usr/local/share/swig/4.3.0/stl.i
+Installing /usr/local/share/swig/4.3.0/swigarch.i
+Installing /usr/local/share/swig/4.3.0/swigrun.i
+Installing /usr/local/share/swig/4.3.0/wchar.i
+Installing /usr/local/share/swig/4.3.0/windows.i
+Installing /usr/local/share/swig/4.3.0/allkw.swg
+Installing /usr/local/share/swig/4.3.0/director_common.swg
+Installing /usr/local/share/swig/4.3.0/director_guard.swg
+Installing /usr/local/share/swig/4.3.0/runtime.swg
+Installing /usr/local/share/swig/4.3.0/swig.swg
+Installing /usr/local/share/swig/4.3.0/swigcompat.swg
+Installing /usr/local/share/swig/4.3.0/swigerrors.swg
+Installing /usr/local/share/swig/4.3.0/swigfragments.swg
+Installing /usr/local/share/swig/4.3.0/swiginit.swg
+Installing /usr/local/share/swig/4.3.0/swiglabels.swg
+Installing /usr/local/share/swig/4.3.0/swigrun.swg
+Installing /usr/local/share/swig/4.3.0/swigwarn.swg
+Installing /usr/local/share/swig/4.3.0/swigwarnings.swg
+Installing /usr/local/share/swig/4.3.0/unique_ptr.swg
+Installing language specific files for typemaps
+Installing /usr/local/share/swig/4.3.0/typemaps/attribute.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/carrays.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/cdata_begin.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/cdata_end.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/cmalloc.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/cpointer.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/cstring.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/cstrings.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/cwstring.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/enumint.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/exception.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/factory.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/fragments.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/implicit.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/inoutlist.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/misctypes.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/primtypes.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/ptrtypes.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/std_except.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/std_string.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/std_string_view.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/std_strings.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/std_wstring.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/string.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/strings.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/swigmacros.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/swigmove.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/swigobject.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/swigtype.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/swigtypemaps.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/typemaps.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/valtypes.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/void.swg
+Installing /usr/local/share/swig/4.3.0/typemaps/wstring.swg
+Installing language specific files for tcl
+Installing /usr/local/share/swig/4.3.0/tcl/argcargv.i
+Installing /usr/local/share/swig/4.3.0/tcl/attribute.i
+Installing /usr/local/share/swig/4.3.0/tcl/carrays.i
+Installing /usr/local/share/swig/4.3.0/tcl/cmalloc.i
+Installing /usr/local/share/swig/4.3.0/tcl/cpointer.i
+Installing /usr/local/share/swig/4.3.0/tcl/cstring.i
+Installing /usr/local/share/swig/4.3.0/tcl/cwstring.i
+Installing /usr/local/share/swig/4.3.0/tcl/exception.i
+Installing /usr/local/share/swig/4.3.0/tcl/factory.i
+Installing /usr/local/share/swig/4.3.0/tcl/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/tcl/std_common.i
+Installing /usr/local/share/swig/4.3.0/tcl/std_deque.i
+Installing /usr/local/share/swig/4.3.0/tcl/std_except.i
+Installing /usr/local/share/swig/4.3.0/tcl/std_map.i
+Installing /usr/local/share/swig/4.3.0/tcl/std_pair.i
+Installing /usr/local/share/swig/4.3.0/tcl/std_string.i
+Installing /usr/local/share/swig/4.3.0/tcl/std_string_view.i
+Installing /usr/local/share/swig/4.3.0/tcl/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/tcl/std_vector.i
+Installing /usr/local/share/swig/4.3.0/tcl/std_wstring.i
+Installing /usr/local/share/swig/4.3.0/tcl/stl.i
+Installing /usr/local/share/swig/4.3.0/tcl/swigmove.i
+Installing /usr/local/share/swig/4.3.0/tcl/tclinterp.i
+Installing /usr/local/share/swig/4.3.0/tcl/tclresult.i
+Installing /usr/local/share/swig/4.3.0/tcl/tclsh.i
+Installing /usr/local/share/swig/4.3.0/tcl/typemaps.i
+Installing /usr/local/share/swig/4.3.0/tcl/wish.i
+Installing /usr/local/share/swig/4.3.0/tcl/tcl8.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclapi.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclerrors.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclfragments.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclinit.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclkw.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclmacros.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclopers.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclprimtypes.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclrun.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclruntime.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclstrings.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tcltypemaps.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tcluserdir.swg
+Installing /usr/local/share/swig/4.3.0/tcl/tclwstrings.swg
+Installing language specific files for perl5
+Installing /usr/local/share/swig/4.3.0/perl5/argcargv.i
+Installing /usr/local/share/swig/4.3.0/perl5/attribute.i
+Installing /usr/local/share/swig/4.3.0/perl5/carrays.i
+Installing /usr/local/share/swig/4.3.0/perl5/cmalloc.i
+Installing /usr/local/share/swig/4.3.0/perl5/cpointer.i
+Installing /usr/local/share/swig/4.3.0/perl5/cstring.i
+Installing /usr/local/share/swig/4.3.0/perl5/exception.i
+Installing /usr/local/share/swig/4.3.0/perl5/factory.i
+Installing /usr/local/share/swig/4.3.0/perl5/perlmain.i
+Installing /usr/local/share/swig/4.3.0/perl5/reference.i
+Installing /usr/local/share/swig/4.3.0/perl5/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/perl5/std_common.i
+Installing /usr/local/share/swig/4.3.0/perl5/std_deque.i
+Installing /usr/local/share/swig/4.3.0/perl5/std_except.i
+Installing /usr/local/share/swig/4.3.0/perl5/std_list.i
+Installing /usr/local/share/swig/4.3.0/perl5/std_map.i
+Installing /usr/local/share/swig/4.3.0/perl5/std_pair.i
+Installing /usr/local/share/swig/4.3.0/perl5/std_string.i
+Installing /usr/local/share/swig/4.3.0/perl5/std_string_view.i
+Installing /usr/local/share/swig/4.3.0/perl5/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/perl5/std_vector.i
+Installing /usr/local/share/swig/4.3.0/perl5/stl.i
+Installing /usr/local/share/swig/4.3.0/perl5/swigmove.i
+Installing /usr/local/share/swig/4.3.0/perl5/typemaps.i
+Installing /usr/local/share/swig/4.3.0/perl5/director.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perl5.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perlerrors.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perlfragments.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perlhead.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perlinit.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perlkw.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perlmacros.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perlopers.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perlprimtypes.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perlrun.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perlruntime.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perlstrings.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perltypemaps.swg
+Installing /usr/local/share/swig/4.3.0/perl5/perluserdir.swg
+Installing /usr/local/share/swig/4.3.0/perl5/Makefile.pl
+Installing /usr/local/share/swig/4.3.0/perl5/noembed.h
+Installing language specific files for python
+Installing /usr/local/share/swig/4.3.0/python/argcargv.i
+Installing /usr/local/share/swig/4.3.0/python/attribute.i
+Installing /usr/local/share/swig/4.3.0/python/boost_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/python/carrays.i
+Installing /usr/local/share/swig/4.3.0/python/ccomplex.i
+Installing /usr/local/share/swig/4.3.0/python/cmalloc.i
+Installing /usr/local/share/swig/4.3.0/python/complex.i
+Installing /usr/local/share/swig/4.3.0/python/cpointer.i
+Installing /usr/local/share/swig/4.3.0/python/cstring.i
+Installing /usr/local/share/swig/4.3.0/python/cwstring.i
+Installing /usr/local/share/swig/4.3.0/python/embed.i
+Installing /usr/local/share/swig/4.3.0/python/exception.i
+Installing /usr/local/share/swig/4.3.0/python/factory.i
+Installing /usr/local/share/swig/4.3.0/python/file.i
+Installing /usr/local/share/swig/4.3.0/python/implicit.i
+Installing /usr/local/share/swig/4.3.0/python/pyabc.i
+Installing /usr/local/share/swig/4.3.0/python/pybuffer.i
+Installing /usr/local/share/swig/4.3.0/python/pyname_compat.i
+Installing /usr/local/share/swig/4.3.0/python/std_alloc.i
+Installing /usr/local/share/swig/4.3.0/python/std_array.i
+Installing /usr/local/share/swig/4.3.0/python/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/python/std_basic_string.i
+Installing /usr/local/share/swig/4.3.0/python/std_char_traits.i
+Installing /usr/local/share/swig/4.3.0/python/std_common.i
+Installing /usr/local/share/swig/4.3.0/python/std_complex.i
+Installing /usr/local/share/swig/4.3.0/python/std_container.i
+Installing /usr/local/share/swig/4.3.0/python/std_deque.i
+Installing /usr/local/share/swig/4.3.0/python/std_except.i
+Installing /usr/local/share/swig/4.3.0/python/std_filesystem.i
+Installing /usr/local/share/swig/4.3.0/python/std_ios.i
+Installing /usr/local/share/swig/4.3.0/python/std_iostream.i
+Installing /usr/local/share/swig/4.3.0/python/std_list.i
+Installing /usr/local/share/swig/4.3.0/python/std_map.i
+Installing /usr/local/share/swig/4.3.0/python/std_multimap.i
+Installing /usr/local/share/swig/4.3.0/python/std_multiset.i
+Installing /usr/local/share/swig/4.3.0/python/std_pair.i
+Installing /usr/local/share/swig/4.3.0/python/std_set.i
+Installing /usr/local/share/swig/4.3.0/python/std_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/python/std_sstream.i
+Installing /usr/local/share/swig/4.3.0/python/std_streambuf.i
+Installing /usr/local/share/swig/4.3.0/python/std_string.i
+Installing /usr/local/share/swig/4.3.0/python/std_string_view.i
+Installing /usr/local/share/swig/4.3.0/python/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/python/std_unordered_map.i
+Installing /usr/local/share/swig/4.3.0/python/std_unordered_multimap.i
+Installing /usr/local/share/swig/4.3.0/python/std_unordered_multiset.i
+Installing /usr/local/share/swig/4.3.0/python/std_unordered_set.i
+Installing /usr/local/share/swig/4.3.0/python/std_vector.i
+Installing /usr/local/share/swig/4.3.0/python/std_vectora.i
+Installing /usr/local/share/swig/4.3.0/python/std_wios.i
+Installing /usr/local/share/swig/4.3.0/python/std_wiostream.i
+Installing /usr/local/share/swig/4.3.0/python/std_wsstream.i
+Installing /usr/local/share/swig/4.3.0/python/std_wstreambuf.i
+Installing /usr/local/share/swig/4.3.0/python/std_wstring.i
+Installing /usr/local/share/swig/4.3.0/python/stl.i
+Installing /usr/local/share/swig/4.3.0/python/swigmove.i
+Installing /usr/local/share/swig/4.3.0/python/typemaps.i
+Installing /usr/local/share/swig/4.3.0/python/wchar.i
+Installing /usr/local/share/swig/4.3.0/python/builtin.swg
+Installing /usr/local/share/swig/4.3.0/python/director.swg
+Installing /usr/local/share/swig/4.3.0/python/director_py_mutex.swg
+Installing /usr/local/share/swig/4.3.0/python/pyapi.swg
+Installing /usr/local/share/swig/4.3.0/python/pybackward.swg
+Installing /usr/local/share/swig/4.3.0/python/pyclasses.swg
+Installing /usr/local/share/swig/4.3.0/python/pycomplex.swg
+Installing /usr/local/share/swig/4.3.0/python/pycontainer.swg
+Installing /usr/local/share/swig/4.3.0/python/pydocs.swg
+Installing /usr/local/share/swig/4.3.0/python/pyerrors.swg
+Installing /usr/local/share/swig/4.3.0/python/pyfragments.swg
+Installing /usr/local/share/swig/4.3.0/python/pyhead.swg
+Installing /usr/local/share/swig/4.3.0/python/pyinit.swg
+Installing /usr/local/share/swig/4.3.0/python/pyiterators.swg
+Installing /usr/local/share/swig/4.3.0/python/pymacros.swg
+Installing /usr/local/share/swig/4.3.0/python/pyopers.swg
+Installing /usr/local/share/swig/4.3.0/python/pyprimtypes.swg
+Installing /usr/local/share/swig/4.3.0/python/pyrun.swg
+Installing /usr/local/share/swig/4.3.0/python/pyruntime.swg
+Installing /usr/local/share/swig/4.3.0/python/pystdcommon.swg
+Installing /usr/local/share/swig/4.3.0/python/pystrings.swg
+Installing /usr/local/share/swig/4.3.0/python/python.swg
+Installing /usr/local/share/swig/4.3.0/python/pythonkw.swg
+Installing /usr/local/share/swig/4.3.0/python/pythreads.swg
+Installing /usr/local/share/swig/4.3.0/python/pytypemaps.swg
+Installing /usr/local/share/swig/4.3.0/python/pyuserdir.swg
+Installing /usr/local/share/swig/4.3.0/python/pywstrings.swg
+Installing language specific files for guile
+Installing /usr/local/share/swig/4.3.0/guile/argcargv.i
+Installing /usr/local/share/swig/4.3.0/guile/cdata.i
+Installing /usr/local/share/swig/4.3.0/guile/cplusplus.i
+Installing /usr/local/share/swig/4.3.0/guile/guile.i
+Installing /usr/local/share/swig/4.3.0/guile/guilemain.i
+Installing /usr/local/share/swig/4.3.0/guile/interpreter.i
+Installing /usr/local/share/swig/4.3.0/guile/list-vector.i
+Installing /usr/local/share/swig/4.3.0/guile/pointer-in-out.i
+Installing /usr/local/share/swig/4.3.0/guile/ports.i
+Installing /usr/local/share/swig/4.3.0/guile/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/guile/std_common.i
+Installing /usr/local/share/swig/4.3.0/guile/std_deque.i
+Installing /usr/local/share/swig/4.3.0/guile/std_except.i
+Installing /usr/local/share/swig/4.3.0/guile/std_map.i
+Installing /usr/local/share/swig/4.3.0/guile/std_pair.i
+Installing /usr/local/share/swig/4.3.0/guile/std_string.i
+Installing /usr/local/share/swig/4.3.0/guile/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/guile/std_vector.i
+Installing /usr/local/share/swig/4.3.0/guile/stl.i
+Installing /usr/local/share/swig/4.3.0/guile/swigmove.i
+Installing /usr/local/share/swig/4.3.0/guile/swigrun.i
+Installing /usr/local/share/swig/4.3.0/guile/typemaps.i
+Installing /usr/local/share/swig/4.3.0/guile/guile_scm.swg
+Installing /usr/local/share/swig/4.3.0/guile/guile_scm_run.swg
+Installing /usr/local/share/swig/4.3.0/guile/common.scm
+Installing language specific files for java
+Installing /usr/local/share/swig/4.3.0/java/argcargv.i
+Installing /usr/local/share/swig/4.3.0/java/arrays_java.i
+Installing /usr/local/share/swig/4.3.0/java/boost_intrusive_ptr.i
+Installing /usr/local/share/swig/4.3.0/java/boost_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/java/cdata.i
+Installing /usr/local/share/swig/4.3.0/java/std_array.i
+Installing /usr/local/share/swig/4.3.0/java/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/java/std_common.i
+Installing /usr/local/share/swig/4.3.0/java/std_deque.i
+Installing /usr/local/share/swig/4.3.0/java/std_except.i
+Installing /usr/local/share/swig/4.3.0/java/std_list.i
+Installing /usr/local/share/swig/4.3.0/java/std_map.i
+Installing /usr/local/share/swig/4.3.0/java/std_pair.i
+Installing /usr/local/share/swig/4.3.0/java/std_set.i
+Installing /usr/local/share/swig/4.3.0/java/std_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/java/std_string.i
+Installing /usr/local/share/swig/4.3.0/java/std_string_view.i
+Installing /usr/local/share/swig/4.3.0/java/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/java/std_unordered_map.i
+Installing /usr/local/share/swig/4.3.0/java/std_unordered_set.i
+Installing /usr/local/share/swig/4.3.0/java/std_vector.i
+Installing /usr/local/share/swig/4.3.0/java/std_wstring.i
+Installing /usr/local/share/swig/4.3.0/java/stl.i
+Installing /usr/local/share/swig/4.3.0/java/swiginterface.i
+Installing /usr/local/share/swig/4.3.0/java/swigmove.i
+Installing /usr/local/share/swig/4.3.0/java/typemaps.i
+Installing /usr/local/share/swig/4.3.0/java/various.i
+Installing /usr/local/share/swig/4.3.0/java/director.swg
+Installing /usr/local/share/swig/4.3.0/java/enums.swg
+Installing /usr/local/share/swig/4.3.0/java/enumsimple.swg
+Installing /usr/local/share/swig/4.3.0/java/enumtypesafe.swg
+Installing /usr/local/share/swig/4.3.0/java/enumtypeunsafe.swg
+Installing /usr/local/share/swig/4.3.0/java/java.swg
+Installing /usr/local/share/swig/4.3.0/java/javahead.swg
+Installing /usr/local/share/swig/4.3.0/java/javakw.swg
+Installing language specific files for mzscheme
+Installing /usr/local/share/swig/4.3.0/mzscheme/argcargv.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/cdata.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/std_common.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/std_deque.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/std_map.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/std_pair.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/std_string.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/std_vector.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/stl.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/swigmove.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/typemaps.i
+Installing /usr/local/share/swig/4.3.0/mzscheme/mzrun.swg
+Installing /usr/local/share/swig/4.3.0/mzscheme/mzscheme.swg
+Installing language specific files for ruby
+Installing /usr/local/share/swig/4.3.0/ruby/argcargv.i
+Installing /usr/local/share/swig/4.3.0/ruby/attribute.i
+Installing /usr/local/share/swig/4.3.0/ruby/boost_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/ruby/carrays.i
+Installing /usr/local/share/swig/4.3.0/ruby/cmalloc.i
+Installing /usr/local/share/swig/4.3.0/ruby/cpointer.i
+Installing /usr/local/share/swig/4.3.0/ruby/cstring.i
+Installing /usr/local/share/swig/4.3.0/ruby/embed.i
+Installing /usr/local/share/swig/4.3.0/ruby/exception.i
+Installing /usr/local/share/swig/4.3.0/ruby/factory.i
+Installing /usr/local/share/swig/4.3.0/ruby/file.i
+Installing /usr/local/share/swig/4.3.0/ruby/progargcargv.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_alloc.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_array.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_basic_string.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_char_traits.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_common.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_complex.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_container.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_deque.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_except.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_functors.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_ios.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_iostream.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_list.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_map.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_multimap.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_multiset.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_pair.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_queue.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_set.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_sstream.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_stack.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_streambuf.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_string.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_string_view.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_unordered_map.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_unordered_multimap.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_unordered_multiset.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_unordered_set.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_vector.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_vectora.i
+Installing /usr/local/share/swig/4.3.0/ruby/std_wstring.i
+Installing /usr/local/share/swig/4.3.0/ruby/stl.i
+Installing /usr/local/share/swig/4.3.0/ruby/swigmove.i
+Installing /usr/local/share/swig/4.3.0/ruby/timeval.i
+Installing /usr/local/share/swig/4.3.0/ruby/typemaps.i
+Installing /usr/local/share/swig/4.3.0/ruby/director.swg
+Installing /usr/local/share/swig/4.3.0/ruby/ruby.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyapi.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyautodoc.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyclasses.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubycomplex.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubycontainer.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubycontainer_extended.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubydef.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyerrors.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyfragments.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyhead.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyinit.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyiterators.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubykw.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubymacros.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyopers.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyprimtypes.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyrun.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyruntime.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubystdautodoc.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubystdcommon.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubystdcommon_forward.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubystdfunctors.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubystrings.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubytracking.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubytypemaps.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubyuserdir.swg
+Installing /usr/local/share/swig/4.3.0/ruby/rubywstrings.swg
+Installing /usr/local/share/swig/4.3.0/ruby/Makefile.swig
+Installing /usr/local/share/swig/4.3.0/ruby/extconf.rb
+Installing language specific files for php
+Installing /usr/local/share/swig/4.3.0/php/argcargv.i
+Installing /usr/local/share/swig/4.3.0/php/cdata.i
+Installing /usr/local/share/swig/4.3.0/php/const.i
+Installing /usr/local/share/swig/4.3.0/php/factory.i
+Installing /usr/local/share/swig/4.3.0/php/phpinterfaces.i
+Installing /usr/local/share/swig/4.3.0/php/phppointers.i
+Installing /usr/local/share/swig/4.3.0/php/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/php/std_common.i
+Installing /usr/local/share/swig/4.3.0/php/std_deque.i
+Installing /usr/local/share/swig/4.3.0/php/std_map.i
+Installing /usr/local/share/swig/4.3.0/php/std_pair.i
+Installing /usr/local/share/swig/4.3.0/php/std_string.i
+Installing /usr/local/share/swig/4.3.0/php/std_string_view.i
+Installing /usr/local/share/swig/4.3.0/php/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/php/std_vector.i
+Installing /usr/local/share/swig/4.3.0/php/stl.i
+Installing /usr/local/share/swig/4.3.0/php/swigmove.i
+Installing /usr/local/share/swig/4.3.0/php/typemaps.i
+Installing /usr/local/share/swig/4.3.0/php/utils.i
+Installing /usr/local/share/swig/4.3.0/php/director.swg
+Installing /usr/local/share/swig/4.3.0/php/php.swg
+Installing /usr/local/share/swig/4.3.0/php/phpinit.swg
+Installing /usr/local/share/swig/4.3.0/php/phpkw.swg
+Installing /usr/local/share/swig/4.3.0/php/phprun.swg
+Installing language specific files for ocaml
+Installing /usr/local/share/swig/4.3.0/ocaml/carray.i
+Installing /usr/local/share/swig/4.3.0/ocaml/cdata.i
+Installing /usr/local/share/swig/4.3.0/ocaml/cstring.i
+Installing /usr/local/share/swig/4.3.0/ocaml/ocaml.i
+Installing /usr/local/share/swig/4.3.0/ocaml/std_common.i
+Installing /usr/local/share/swig/4.3.0/ocaml/std_complex.i
+Installing /usr/local/share/swig/4.3.0/ocaml/std_deque.i
+Installing /usr/local/share/swig/4.3.0/ocaml/std_except.i
+Installing /usr/local/share/swig/4.3.0/ocaml/std_list.i
+Installing /usr/local/share/swig/4.3.0/ocaml/std_map.i
+Installing /usr/local/share/swig/4.3.0/ocaml/std_pair.i
+Installing /usr/local/share/swig/4.3.0/ocaml/std_string.i
+Installing /usr/local/share/swig/4.3.0/ocaml/std_vector.i
+Installing /usr/local/share/swig/4.3.0/ocaml/stl.i
+Installing /usr/local/share/swig/4.3.0/ocaml/swigmove.i
+Installing /usr/local/share/swig/4.3.0/ocaml/typecheck.i
+Installing /usr/local/share/swig/4.3.0/ocaml/typemaps.i
+Installing /usr/local/share/swig/4.3.0/ocaml/class.swg
+Installing /usr/local/share/swig/4.3.0/ocaml/director.swg
+Installing /usr/local/share/swig/4.3.0/ocaml/ocaml.swg
+Installing /usr/local/share/swig/4.3.0/ocaml/ocamlkw.swg
+Installing /usr/local/share/swig/4.3.0/ocaml/ocamlrun.swg
+Installing /usr/local/share/swig/4.3.0/ocaml/ocamlrundec.swg
+Installing /usr/local/share/swig/4.3.0/ocaml/preamble.swg
+Installing /usr/local/share/swig/4.3.0/ocaml/typeregister.swg
+Installing /usr/local/share/swig/4.3.0/ocaml/swigp4.ml
+Installing /usr/local/share/swig/4.3.0/ocaml/swig.mli
+Installing /usr/local/share/swig/4.3.0/ocaml/swig.ml
+Installing language specific files for octave
+Installing /usr/local/share/swig/4.3.0/octave/argcargv.i
+Installing /usr/local/share/swig/4.3.0/octave/attribute.i
+Installing /usr/local/share/swig/4.3.0/octave/boost_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/octave/carrays.i
+Installing /usr/local/share/swig/4.3.0/octave/cmalloc.i
+Installing /usr/local/share/swig/4.3.0/octave/exception.i
+Installing /usr/local/share/swig/4.3.0/octave/factory.i
+Installing /usr/local/share/swig/4.3.0/octave/implicit.i
+Installing /usr/local/share/swig/4.3.0/octave/std_alloc.i
+Installing /usr/local/share/swig/4.3.0/octave/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/octave/std_basic_string.i
+Installing /usr/local/share/swig/4.3.0/octave/std_char_traits.i
+Installing /usr/local/share/swig/4.3.0/octave/std_common.i
+Installing /usr/local/share/swig/4.3.0/octave/std_complex.i
+Installing /usr/local/share/swig/4.3.0/octave/std_container.i
+Installing /usr/local/share/swig/4.3.0/octave/std_deque.i
+Installing /usr/local/share/swig/4.3.0/octave/std_except.i
+Installing /usr/local/share/swig/4.3.0/octave/std_list.i
+Installing /usr/local/share/swig/4.3.0/octave/std_map.i
+Installing /usr/local/share/swig/4.3.0/octave/std_pair.i
+Installing /usr/local/share/swig/4.3.0/octave/std_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/octave/std_string.i
+Installing /usr/local/share/swig/4.3.0/octave/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/octave/std_vector.i
+Installing /usr/local/share/swig/4.3.0/octave/std_wstring.i
+Installing /usr/local/share/swig/4.3.0/octave/stl.i
+Installing /usr/local/share/swig/4.3.0/octave/swigmove.i
+Installing /usr/local/share/swig/4.3.0/octave/typemaps.i
+Installing /usr/local/share/swig/4.3.0/octave/director.swg
+Installing /usr/local/share/swig/4.3.0/octave/octave.swg
+Installing /usr/local/share/swig/4.3.0/octave/octcomplex.swg
+Installing /usr/local/share/swig/4.3.0/octave/octcontainer.swg
+Installing /usr/local/share/swig/4.3.0/octave/octfragments.swg
+Installing /usr/local/share/swig/4.3.0/octave/octiterators.swg
+Installing /usr/local/share/swig/4.3.0/octave/octopers.swg
+Installing /usr/local/share/swig/4.3.0/octave/octprimtypes.swg
+Installing /usr/local/share/swig/4.3.0/octave/octrun.swg
+Installing /usr/local/share/swig/4.3.0/octave/octruntime.swg
+Installing /usr/local/share/swig/4.3.0/octave/octstdcommon.swg
+Installing /usr/local/share/swig/4.3.0/octave/octtypemaps.swg
+Installing /usr/local/share/swig/4.3.0/octave/octuserdir.swg
+Installing /usr/local/share/swig/4.3.0/octave/octheaders.hpp
+Installing language specific files for csharp
+Installing /usr/local/share/swig/4.3.0/csharp/argcargv.i
+Installing /usr/local/share/swig/4.3.0/csharp/arrays_csharp.i
+Installing /usr/local/share/swig/4.3.0/csharp/boost_intrusive_ptr.i
+Installing /usr/local/share/swig/4.3.0/csharp/boost_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/csharp/cdata.i
+Installing /usr/local/share/swig/4.3.0/csharp/complex.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_array.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_common.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_complex.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_deque.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_except.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_list.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_map.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_pair.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_set.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_string.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_string_view.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_unordered_map.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_unordered_set.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_vector.i
+Installing /usr/local/share/swig/4.3.0/csharp/std_wstring.i
+Installing /usr/local/share/swig/4.3.0/csharp/stl.i
+Installing /usr/local/share/swig/4.3.0/csharp/swiginterface.i
+Installing /usr/local/share/swig/4.3.0/csharp/swigmove.i
+Installing /usr/local/share/swig/4.3.0/csharp/swigtype_inout.i
+Installing /usr/local/share/swig/4.3.0/csharp/typemaps.i
+Installing /usr/local/share/swig/4.3.0/csharp/wchar.i
+Installing /usr/local/share/swig/4.3.0/csharp/csharp.swg
+Installing /usr/local/share/swig/4.3.0/csharp/csharphead.swg
+Installing /usr/local/share/swig/4.3.0/csharp/csharpkw.swg
+Installing /usr/local/share/swig/4.3.0/csharp/director.swg
+Installing /usr/local/share/swig/4.3.0/csharp/enums.swg
+Installing /usr/local/share/swig/4.3.0/csharp/enumsimple.swg
+Installing /usr/local/share/swig/4.3.0/csharp/enumtypesafe.swg
+Installing language specific files for lua
+Installing /usr/local/share/swig/4.3.0/lua/_std_common.i
+Installing /usr/local/share/swig/4.3.0/lua/argcargv.i
+Installing /usr/local/share/swig/4.3.0/lua/carrays.i
+Installing /usr/local/share/swig/4.3.0/lua/cdata.i
+Installing /usr/local/share/swig/4.3.0/lua/factory.i
+Installing /usr/local/share/swig/4.3.0/lua/lua_fnptr.i
+Installing /usr/local/share/swig/4.3.0/lua/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/lua/std_common.i
+Installing /usr/local/share/swig/4.3.0/lua/std_deque.i
+Installing /usr/local/share/swig/4.3.0/lua/std_except.i
+Installing /usr/local/share/swig/4.3.0/lua/std_map.i
+Installing /usr/local/share/swig/4.3.0/lua/std_pair.i
+Installing /usr/local/share/swig/4.3.0/lua/std_string.i
+Installing /usr/local/share/swig/4.3.0/lua/std_string_view.i
+Installing /usr/local/share/swig/4.3.0/lua/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/lua/std_vector.i
+Installing /usr/local/share/swig/4.3.0/lua/stl.i
+Installing /usr/local/share/swig/4.3.0/lua/swigmove.i
+Installing /usr/local/share/swig/4.3.0/lua/typemaps.i
+Installing /usr/local/share/swig/4.3.0/lua/wchar.i
+Installing /usr/local/share/swig/4.3.0/lua/lua.swg
+Installing /usr/local/share/swig/4.3.0/lua/luakw.swg
+Installing /usr/local/share/swig/4.3.0/lua/luarun.swg
+Installing /usr/local/share/swig/4.3.0/lua/luaruntime.swg
+Installing /usr/local/share/swig/4.3.0/lua/luatypemaps.swg
+Installing language specific files for r
+Installing /usr/local/share/swig/4.3.0/r/argcargv.i
+Installing /usr/local/share/swig/4.3.0/r/boost_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/r/exception.i
+Installing /usr/local/share/swig/4.3.0/r/std_alloc.i
+Installing /usr/local/share/swig/4.3.0/r/std_common.i
+Installing /usr/local/share/swig/4.3.0/r/std_container.i
+Installing /usr/local/share/swig/4.3.0/r/std_deque.i
+Installing /usr/local/share/swig/4.3.0/r/std_except.i
+Installing /usr/local/share/swig/4.3.0/r/std_list.i
+Installing /usr/local/share/swig/4.3.0/r/std_map.i
+Installing /usr/local/share/swig/4.3.0/r/std_pair.i
+Installing /usr/local/share/swig/4.3.0/r/std_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/r/std_string.i
+Installing /usr/local/share/swig/4.3.0/r/std_vector.i
+Installing /usr/local/share/swig/4.3.0/r/stl.i
+Installing /usr/local/share/swig/4.3.0/r/swigmove.i
+Installing /usr/local/share/swig/4.3.0/r/typemaps.i
+Installing /usr/local/share/swig/4.3.0/r/r.swg
+Installing /usr/local/share/swig/4.3.0/r/rcontainer.swg
+Installing /usr/local/share/swig/4.3.0/r/rfragments.swg
+Installing /usr/local/share/swig/4.3.0/r/rkw.swg
+Installing /usr/local/share/swig/4.3.0/r/ropers.swg
+Installing /usr/local/share/swig/4.3.0/r/rrun.swg
+Installing /usr/local/share/swig/4.3.0/r/rstdcommon.swg
+Installing /usr/local/share/swig/4.3.0/r/rtype.swg
+Installing /usr/local/share/swig/4.3.0/r/srun.swg
+Installing language specific files for c
+Installing /usr/local/share/swig/4.3.0/c/boost_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/c/cdata.i
+Installing /usr/local/share/swig/4.3.0/c/std_common.i
+Installing /usr/local/share/swig/4.3.0/c/std_except.i
+Installing /usr/local/share/swig/4.3.0/c/std_map.i
+Installing /usr/local/share/swig/4.3.0/c/std_pair.i
+Installing /usr/local/share/swig/4.3.0/c/std_set.i
+Installing /usr/local/share/swig/4.3.0/c/std_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/c/std_string.i
+Installing /usr/local/share/swig/4.3.0/c/std_vector.i
+Installing /usr/local/share/swig/4.3.0/c/stl.i
+Installing /usr/local/share/swig/4.3.0/c/typemaps.i
+Installing /usr/local/share/swig/4.3.0/c/c.swg
+Installing /usr/local/share/swig/4.3.0/c/cexcept.swg
+Installing /usr/local/share/swig/4.3.0/c/cheader.swg
+Installing /usr/local/share/swig/4.3.0/c/clabels.swg
+Installing language specific files for go
+Installing /usr/local/share/swig/4.3.0/go/argcargv.i
+Installing /usr/local/share/swig/4.3.0/go/cdata.i
+Installing /usr/local/share/swig/4.3.0/go/exception.i
+Installing /usr/local/share/swig/4.3.0/go/std_array.i
+Installing /usr/local/share/swig/4.3.0/go/std_common.i
+Installing /usr/local/share/swig/4.3.0/go/std_deque.i
+Installing /usr/local/share/swig/4.3.0/go/std_except.i
+Installing /usr/local/share/swig/4.3.0/go/std_list.i
+Installing /usr/local/share/swig/4.3.0/go/std_map.i
+Installing /usr/local/share/swig/4.3.0/go/std_pair.i
+Installing /usr/local/share/swig/4.3.0/go/std_string.i
+Installing /usr/local/share/swig/4.3.0/go/std_vector.i
+Installing /usr/local/share/swig/4.3.0/go/stl.i
+Installing /usr/local/share/swig/4.3.0/go/swigmove.i
+Installing /usr/local/share/swig/4.3.0/go/typemaps.i
+Installing /usr/local/share/swig/4.3.0/go/director.swg
+Installing /usr/local/share/swig/4.3.0/go/go.swg
+Installing /usr/local/share/swig/4.3.0/go/gokw.swg
+Installing /usr/local/share/swig/4.3.0/go/goruntime.swg
+Installing /usr/local/share/swig/4.3.0/go/gostring.swg
+Installing language specific files for d
+Installing /usr/local/share/swig/4.3.0/d/argcargv.i
+Installing /usr/local/share/swig/4.3.0/d/boost_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/d/carrays.i
+Installing /usr/local/share/swig/4.3.0/d/cdata.i
+Installing /usr/local/share/swig/4.3.0/d/cpointer.i
+Installing /usr/local/share/swig/4.3.0/d/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/d/std_common.i
+Installing /usr/local/share/swig/4.3.0/d/std_deque.i
+Installing /usr/local/share/swig/4.3.0/d/std_except.i
+Installing /usr/local/share/swig/4.3.0/d/std_map.i
+Installing /usr/local/share/swig/4.3.0/d/std_pair.i
+Installing /usr/local/share/swig/4.3.0/d/std_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/d/std_string.i
+Installing /usr/local/share/swig/4.3.0/d/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/d/std_vector.i
+Installing /usr/local/share/swig/4.3.0/d/stl.i
+Installing /usr/local/share/swig/4.3.0/d/swigmove.i
+Installing /usr/local/share/swig/4.3.0/d/typemaps.i
+Installing /usr/local/share/swig/4.3.0/d/d.swg
+Installing /usr/local/share/swig/4.3.0/d/dclassgen.swg
+Installing /usr/local/share/swig/4.3.0/d/ddirectives.swg
+Installing /usr/local/share/swig/4.3.0/d/denums.swg
+Installing /usr/local/share/swig/4.3.0/d/dexception.swg
+Installing /usr/local/share/swig/4.3.0/d/dhead.swg
+Installing /usr/local/share/swig/4.3.0/d/director.swg
+Installing /usr/local/share/swig/4.3.0/d/dkw.swg
+Installing /usr/local/share/swig/4.3.0/d/dmemberfunctionpointers.swg
+Installing /usr/local/share/swig/4.3.0/d/doperators.swg
+Installing /usr/local/share/swig/4.3.0/d/dprimitives.swg
+Installing /usr/local/share/swig/4.3.0/d/dstrings.swg
+Installing /usr/local/share/swig/4.3.0/d/dswigtype.swg
+Installing /usr/local/share/swig/4.3.0/d/dvoid.swg
+Installing /usr/local/share/swig/4.3.0/d/wrapperloader.swg
+Installing language specific files for javascript
+Installing /usr/local/share/swig/4.3.0/javascript/javascriptkw.swg
+Installing language specific files for javascript/jsc
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/argcargv.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/arrays_javascript.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/ccomplex.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/cmalloc.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/complex.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/exception.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/factory.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/std_common.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/std_complex.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/std_deque.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/std_except.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/std_map.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/std_pair.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/std_string.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/std_vector.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/stl.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/swigmove.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/typemaps.i
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/javascript.swg
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/javascriptcode.swg
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/javascriptcomplex.swg
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/javascriptfragments.swg
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/javascripthelpers.swg
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/javascriptinit.swg
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/javascriptprimtypes.swg
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/javascriptrun.swg
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/javascriptruntime.swg
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/javascriptstrings.swg
+Installing /usr/local/share/swig/4.3.0/javascript/jsc/javascripttypemaps.swg
+Installing language specific files for javascript/v8
+Installing /usr/local/share/swig/4.3.0/javascript/v8/argcargv.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/arrays_javascript.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/ccomplex.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/cmalloc.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/complex.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/exception.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/factory.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/std_common.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/std_complex.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/std_deque.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/std_except.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/std_map.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/std_pair.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/std_string.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/std_vector.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/stl.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/swigmove.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/typemaps.i
+Installing /usr/local/share/swig/4.3.0/javascript/v8/javascript.swg
+Installing /usr/local/share/swig/4.3.0/javascript/v8/javascriptcode.swg
+Installing /usr/local/share/swig/4.3.0/javascript/v8/javascriptcomplex.swg
+Installing /usr/local/share/swig/4.3.0/javascript/v8/javascriptfragments.swg
+Installing /usr/local/share/swig/4.3.0/javascript/v8/javascripthelpers.swg
+Installing /usr/local/share/swig/4.3.0/javascript/v8/javascriptinit.swg
+Installing /usr/local/share/swig/4.3.0/javascript/v8/javascriptprimtypes.swg
+Installing /usr/local/share/swig/4.3.0/javascript/v8/javascriptrun.swg
+Installing /usr/local/share/swig/4.3.0/javascript/v8/javascriptruntime.swg
+Installing /usr/local/share/swig/4.3.0/javascript/v8/javascriptstrings.swg
+Installing /usr/local/share/swig/4.3.0/javascript/v8/javascripttypemaps.swg
+Installing language specific files for javascript/napi
+Installing /usr/local/share/swig/4.3.0/javascript/napi/argcargv.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/arrays_javascript.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/ccomplex.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/cmalloc.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/complex.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/exception.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/factory.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/nodejs_buffer.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/std_auto_ptr.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/std_common.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/std_complex.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/std_deque.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/std_except.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/std_map.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/std_pair.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/std_string.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/std_unique_ptr.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/std_vector.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/stl.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/swigmove.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/typemaps.i
+Installing /usr/local/share/swig/4.3.0/javascript/napi/javascript.swg
+Installing /usr/local/share/swig/4.3.0/javascript/napi/javascriptcode.swg
+Installing /usr/local/share/swig/4.3.0/javascript/napi/javascriptcomplex.swg
+Installing /usr/local/share/swig/4.3.0/javascript/napi/javascriptfragments.swg
+Installing /usr/local/share/swig/4.3.0/javascript/napi/javascriptinit.swg
+Installing /usr/local/share/swig/4.3.0/javascript/napi/javascriptprimtypes.swg
+Installing /usr/local/share/swig/4.3.0/javascript/napi/javascriptrun.swg
+Installing /usr/local/share/swig/4.3.0/javascript/napi/javascriptruntime.swg
+Installing /usr/local/share/swig/4.3.0/javascript/napi/javascriptstrings.swg
+Installing /usr/local/share/swig/4.3.0/javascript/napi/javascripttypemaps.swg
+Installing language specific files for scilab
+Installing /usr/local/share/swig/4.3.0/scilab/argcargv.i
+Installing /usr/local/share/swig/4.3.0/scilab/boost_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/scilab/carrays.i
+Installing /usr/local/share/swig/4.3.0/scilab/cmalloc.i
+Installing /usr/local/share/swig/4.3.0/scilab/cpointer.i
+Installing /usr/local/share/swig/4.3.0/scilab/exception.i
+Installing /usr/local/share/swig/4.3.0/scilab/matrix.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_alloc.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_basic_string.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_char_traits.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_common.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_container.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_deque.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_except.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_list.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_map.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_multiset.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_pair.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_set.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_shared_ptr.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_string.i
+Installing /usr/local/share/swig/4.3.0/scilab/std_vector.i
+Installing /usr/local/share/swig/4.3.0/scilab/stl.i
+Installing /usr/local/share/swig/4.3.0/scilab/swigmove.i
+Installing /usr/local/share/swig/4.3.0/scilab/typemaps.i
+Installing /usr/local/share/swig/4.3.0/scilab/sciarray.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scibool.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scichar.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scicontainer.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scidouble.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scienum.swg
+Installing /usr/local/share/swig/4.3.0/scilab/sciexception.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scifloat.swg
+Installing /usr/local/share/swig/4.3.0/scilab/sciint.swg
+Installing /usr/local/share/swig/4.3.0/scilab/sciiterators.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scilab.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scilist.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scilong.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scilonglong.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scimacros.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scimatrixbool.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scimatrixchar.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scimatrixdouble.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scimatrixint.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scimisctypes.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scipointer.swg
+Installing /usr/local/share/swig/4.3.0/scilab/sciprimtypes.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scirun.swg
+Installing /usr/local/share/swig/4.3.0/scilab/sciruntime.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scisequence.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scisequencebool.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scisequencedouble.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scisequencefloat.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scisequenceint.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scisequencepointer.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scisequencestring.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scishort.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scisignedchar.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scistdcommon.swg
+Installing /usr/local/share/swig/4.3.0/scilab/scitypemaps.swg
+Installing /usr/local/share/swig/4.3.0/scilab/sciunsignedchar.swg
+Installing /usr/local/share/swig/4.3.0/scilab/sciunsignedint.swg
+Installing /usr/local/share/swig/4.3.0/scilab/sciunsignedlong.swg
+Installing /usr/local/share/swig/4.3.0/scilab/sciunsignedshort.swg
+Installing language specific files for xml
+Installing /usr/local/share/swig/4.3.0/xml/typemaps.i
+Installing /usr/local/share/swig/4.3.0/xml/xml.swg
+Installing language specific files for std
+Installing /usr/local/share/swig/4.3.0/std/_std_deque.i
+Installing /usr/local/share/swig/4.3.0/std/std_alloc.i
+Installing /usr/local/share/swig/4.3.0/std/std_array.i
+Installing /usr/local/share/swig/4.3.0/std/std_basic_string.i
+Installing /usr/local/share/swig/4.3.0/std/std_char_traits.i
+Installing /usr/local/share/swig/4.3.0/std/std_common.i
+Installing /usr/local/share/swig/4.3.0/std/std_container.i
+Installing /usr/local/share/swig/4.3.0/std/std_deque.i
+Installing /usr/local/share/swig/4.3.0/std/std_except.i
+Installing /usr/local/share/swig/4.3.0/std/std_ios.i
+Installing /usr/local/share/swig/4.3.0/std/std_iostream.i
+Installing /usr/local/share/swig/4.3.0/std/std_list.i
+Installing /usr/local/share/swig/4.3.0/std/std_map.i
+Installing /usr/local/share/swig/4.3.0/std/std_multimap.i
+Installing /usr/local/share/swig/4.3.0/std/std_multiset.i
+Installing /usr/local/share/swig/4.3.0/std/std_pair.i
+Installing /usr/local/share/swig/4.3.0/std/std_queue.i
+Installing /usr/local/share/swig/4.3.0/std/std_set.i
+Installing /usr/local/share/swig/4.3.0/std/std_sstream.i
+Installing /usr/local/share/swig/4.3.0/std/std_stack.i
+Installing /usr/local/share/swig/4.3.0/std/std_streambuf.i
+Installing /usr/local/share/swig/4.3.0/std/std_string.i
+Installing /usr/local/share/swig/4.3.0/std/std_unordered_map.i
+Installing /usr/local/share/swig/4.3.0/std/std_unordered_multimap.i
+Installing /usr/local/share/swig/4.3.0/std/std_unordered_multiset.i
+Installing /usr/local/share/swig/4.3.0/std/std_unordered_set.i
+Installing /usr/local/share/swig/4.3.0/std/std_vector.i
+Installing /usr/local/share/swig/4.3.0/std/std_vectora.i
+Installing /usr/local/share/swig/4.3.0/std/std_wios.i
+Installing /usr/local/share/swig/4.3.0/std/std_wiostream.i
+Installing /usr/local/share/swig/4.3.0/std/std_wsstream.i
+Installing /usr/local/share/swig/4.3.0/std/std_wstreambuf.i
+Installing /usr/local/share/swig/4.3.0/std/std_wstring.i
+make[1]: Entering directory '/home/soclab/src/swig-4.3.0/CCache'
+Installing ccache-swig
+Installing /usr/local/bin/ccache-swig
+/usr/bin/install -c -d /usr/local/bin
+/usr/bin/install -c -m 755 ccache-swig /usr/local/bin/ccache-swig
+make[1]: Leaving directory '/home/soclab/src/swig-4.3.0/CCache'
+Installation complete
+EXIT=0

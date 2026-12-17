@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/mnt/d/gpup3/scripts/run_gate_replay.py", line 60, in <module>
+    main()
+  File "/mnt/d/gpup3/scripts/run_gate_replay.py", line 47, in main
+    rt=json.loads((args.rtl_work/'runs'/f'{o:04d}-c0'/'record.json').read_text())
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1029, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/soclab/open-soc-ai-labs/build/student-mini/gpu-platform-rtl/46ebc63b9594d567a3fd5700643b10257a6b5352a7980242ea4f0aa9b9b37f36/runs/0942-c0/record.json'

@@ -1,0 +1,34 @@
+{
+  "label": "variant-A-inline-only",
+  "work": "/home/soclab/open-soc-ai-labs-varA/build/student-mini/gpu-platform-rtl/a6addf36139e163a6dc7e3f0758d56644b5309ed1d7b1aef232e8ed83e615352",
+  "ordinal_count": 330,
+  "passed": 330,
+  "failed": [],
+  "by_operator": {
+    "p3": {
+      "records": 330,
+      "passed": 330,
+      "baseline_cycles": 98464821,
+      "candidate_cycles": 98321520,
+      "baseline_instructions": 8910929,
+      "candidate_instructions": 8872449,
+      "total_speedup": 1.0014574733995163,
+      "geomean_speedup": 1.0026831450345122,
+      "min_speedup": 1.0001925559497076,
+      "max_speedup": 1.0073508918617615,
+      "geomean_gain": 0.002683145034512169,
+      "regressions_over_5pct": 0,
+      "regressions": [],
+      "slow_any": []
+    }
+  },
+  "all": {
+    "records": 330,
+    "geomean_speedup": 1.0026831450345122,
+    "min_speedup": 1.0001925559497076,
+    "max_speedup": 1.0073508918617615,
+    "total_speedup": 1.0014574733995163,
+    "regressions_over_5pct": 0
+  },
+  "by_category": {}
+}

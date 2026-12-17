@@ -1,0 +1,5 @@
+{"work": "/home/soclab/open-soc-ai-labs/build/student-mini/gpu-boundary/058e82ae3fd8efb0e0ad1e4c244940d4f7fe9234be40405a9335d26dd92290e6", "stage": "WAITING_FOR_SERIAL_QUEUE"}
+{"work": "/home/soclab/open-soc-ai-labs/build/student-mini/gpu-boundary/058e82ae3fd8efb0e0ad1e4c244940d4f7fe9234be40405a9335d26dd92290e6", "stage": "configure"}
+{"work": "/home/soclab/open-soc-ai-labs/build/student-mini/gpu-boundary/058e82ae3fd8efb0e0ad1e4c244940d4f7fe9234be40405a9335d26dd92290e6", "stage": "generate"}
+{"work": "/home/soclab/open-soc-ai-labs/build/student-mini/gpu-boundary/058e82ae3fd8efb0e0ad1e4c244940d4f7fe9234be40405a9335d26dd92290e6", "complete": true, "reason": "STD-FPU/PERF ASIC source generated; SRAM binding, full RTL equivalence, adapters, route and activity power remain unqualified"}
+EXIT=0

@@ -1,0 +1,7 @@
+logical RAM shapes:
+  ('VX_dp_ram_asic', 80, 64, 4) 1
+  ('VX_sp_ram_asic', 32, 256, 1) 16
+  ('VX_sp_ram_asic', 32, 1024, 4) 4
+  ('VX_sp_ram_asic', 64, 128, 8) 16
+{"out": "/home/soclab/gpup3/01_design/boundary", "artifacts": {"project-banked.v": "ce4d850a9a9c56d5de804e9b4485f1e3f92438285f5f5e7f70eed0ea54a2d240", "macros-blackboxes.v": "f35b76cc55f25c8e9727829b64aed6d05059debec3bb912d16b60cb1244898ba", "bindings.sv": "ce69ecec87e025d247ac78cdd5043c39db956da10f7c4c50340d5489a87776a9", "logical-plan.json": "b0df167416087a68d1142fc19e32ee5b4b22729a3e007d77a044ebf7e4193b30"}}
+EXIT=0

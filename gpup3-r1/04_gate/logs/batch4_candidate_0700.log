@@ -1,0 +1,8 @@
+{"ordinal": 700, "status": "FAIL", "checked_cycles": null, "mismatched_cycles": null, "seconds": 566.2588982719972, "rtl_cycles": 169614}
+{"label": "candidate", "replayed": 1, "passed": 0, "fail": [700]}
+{"ordinal": 700, "status": "FAIL", "checked_cycles": null, "mismatched_cycles": null, "seconds": 118.21622948400181, "rtl_cycles": 169614}
+{"label": "candidate", "replayed": 1, "passed": 0, "fail": [700]}
+{"ordinal": 700, "status": "FAIL", "checked_cycles": null, "mismatched_cycles": null, "seconds": 70.13243107900053, "rtl_cycles": 169614}
+{"label": "candidate", "replayed": 1, "passed": 0, "fail": [700]}
+{"ordinal": 700, "status": "PASS", "checked_cycles": 172998, "mismatched_cycles": 0, "seconds": 101.15065506599785, "rtl_cycles": 169614}
+{"label": "candidate", "replayed": 1, "passed": 1, "fail": []}

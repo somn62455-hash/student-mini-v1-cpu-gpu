@@ -1,0 +1,30 @@
+{
+  "original_engine_sha256": "c4cb059566848c53fe2af46457086f2e93621fd93367eba58ff0653fee93ee9d",
+  "fast_engine_sha256": "a39c278c048d94d1864fbdbecca61e5cd9724ee2bf8a30f67a2656c4db0c5d2f",
+  "fast_source_sha256": "85683675981224f6f240951325619a90d5bc0a81e512076a60ca35b35412473f",
+  "optimization": "Clock-cone collapse + analytic clock stats: pure combinational clock tree from clock port (30,906 buffers/inverters, 14,090 leaf clock nets, no data inputs, closed under fanout) is precomputed for clk=0/1; cone elements are removed from combinational fan lists; clock leaf groups/macro events are precomputed per edge; clock-cone SAIF T0/T1/TC are emitted analytically; input changes are applied per changed bit; output compare skips bits disabled by qualify. Falls back to original engine behavior if any structural precondition fails.",
+  "equivalence_tests": [
+    {
+      "name": "ordinal 770 baseline full production replay",
+      "old_seconds": 94.48,
+      "fast_seconds": 11.05,
+      "gatesim_json_sha256": "f0bbd52aa99c37d9b7bd1700cc42666474d288b4c20265469fad331c30fb470e",
+      "gatesim_json_identical": true,
+      "window_saif_sha256": "b71c5658c9ef450cd9e10ecc463cf3e867f1673a68ab543a7cff4f2645f62eca",
+      "window_saif_identical": true,
+      "checked_cycles": 30044,
+      "mismatched_cycles": 0,
+      "races": 0
+    },
+    {
+      "name": "ordinal 0 baseline truncated 3000-cycle trace (P1)",
+      "old_seconds": 9.76,
+      "fast_seconds": 2.18,
+      "gatesim_json_sha256": "d0f16290aa153df376743ab37373d704ea785181d97ba0a80eddf57706668ce5",
+      "gatesim_json_identical": true,
+      "window_saif_sha256": "d0dc73edc65f89a22ed6ff187c858332fb0c5e5769c5af9235998a8d05feca07",
+      "window_saif_identical": true
+    }
+  ],
+  "note": "Original engine preserved at 04_gate/engine/gatesim for the frozen 660-669 records; remaining background records use gatesim_fast after byte-identical equivalence checks (JSON + SAIF)."
+}

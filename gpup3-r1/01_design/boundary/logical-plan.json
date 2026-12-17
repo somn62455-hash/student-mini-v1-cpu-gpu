@@ -1,0 +1,50 @@
+{
+  "instance_count": 37,
+  "profile": "gpu-mini-reconstructed",
+  "schema_version": 1,
+  "source_verilog": "/home/soclab/open-soc-ai-labs/build/student-mini/gpu-boundary/058e82ae3fd8efb0e0ad1e4c244940d4f7fe9234be40405a9335d26dd92290e6/mini_Vortex/project.v",
+  "source_verilog_sha256": "5eff264bb5930e1117b66a6a2e160371d677fe667ff3d9cfa2d61d4737dc8725",
+  "variant_count": 4,
+  "variants": [
+    {
+      "data_width": 80,
+      "depth": 64,
+      "instance_count": 1,
+      "macro_name": "vortex_dp_80x64_w4",
+      "module": "VX_dp_ram_asic",
+      "physical_macro": true,
+      "port_topology": "1r1w",
+      "write_enable_width": 4
+    },
+    {
+      "data_width": 32,
+      "depth": 256,
+      "instance_count": 16,
+      "macro_name": "vortex_sp_32x256_w1",
+      "module": "VX_sp_ram_asic",
+      "physical_macro": true,
+      "port_topology": "1r1w",
+      "write_enable_width": 1
+    },
+    {
+      "data_width": 32,
+      "depth": 1024,
+      "instance_count": 4,
+      "macro_name": "vortex_sp_32x1024_w4",
+      "module": "VX_sp_ram_asic",
+      "physical_macro": true,
+      "port_topology": "1r1w",
+      "write_enable_width": 4
+    },
+    {
+      "data_width": 64,
+      "depth": 128,
+      "instance_count": 16,
+      "macro_name": "vortex_sp_64x128_w8",
+      "module": "VX_sp_ram_asic",
+      "physical_macro": true,
+      "port_topology": "1r1w",
+      "write_enable_width": 8
+    }
+  ]
+}

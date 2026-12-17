@@ -1,0 +1,49 @@
+{
+  "baseline": {
+    "workload": "P3-MINI-01 seed 1",
+    "ordinal": 660,
+    "checked_cycles": 215091,
+    "mismatched_cycles": 0,
+    "seconds": 0.00215091,
+    "total_mw": 1262.50147819519,
+    "dynamic_mw": 1262.495070695877,
+    "leakage_mw": 0.006470053904195083,
+    "energy_j": 0.002715527054464816,
+    "annotated_pins": 1485139,
+    "unannotated_pins": 0,
+    "saif_sha256": "3ef64e33e68464d857fd4ffc424f2f5e22c08f1a3edd0adf3352fcb9ef13ec87",
+    "power_json_sha256": "fdf981f2e60eded62b06edb2710fcc3fdd4f96418df4dd777c1f54c1f3bb6dcc",
+    "power_rpt_sha256": "eaba1676e6de31e5f3f462e8359c7cfad1b8b0c1ac6caec8a80fd0098199cf0f"
+  },
+  "candidate": {
+    "workload": "P3-MINI-01 seed 1",
+    "ordinal": 660,
+    "checked_cycles": 103250,
+    "mismatched_cycles": 0,
+    "seconds": 0.0010325,
+    "total_mw": 1263.893842697144,
+    "dynamic_mw": 1263.8874351978302,
+    "leakage_mw": 0.006471872893598629,
+    "energy_j": 0.0013049703925848012,
+    "annotated_pins": 1485139,
+    "unannotated_pins": 0,
+    "saif_sha256": "0617237de42f0f80964808b03b8e10e3dec38d003f322fae40ebeb6e21cc0829",
+    "power_json_sha256": "0e661622760020008d61853cbf8c6af3ce570509ecb7e97094c9f35a03d72eff",
+    "power_rpt_sha256": "582ff2a5405d5789322d571005f55f1e8d67d2c3d147ca27195f4239c44d22f1"
+  },
+  "comparison": {
+    "power_ratio": 1.0011028616805617,
+    "power_percent": 0.11028616805617286,
+    "energy_ratio": 0.4805587889243065,
+    "energy_percent": -51.94412110756935,
+    "cycle_ratio": 0.4800293829123487,
+    "package_baseline_p3_mean_mw": 1263.9101042337886,
+    "baseline_power_vs_package_p3_mean_percent": -0.11144985975506394
+  },
+  "notes": [
+    "OpenSTA 3.1.0 report_power on the packaged routed hierarchy (top + four routed block netlists, final SDC, top and per-block SPEF at instance paths), SAIF from zero-delay gatesim replay of the RTL port trace.",
+    "OpenRAM macros are represented by reconstructed clean-room Liberty models with pin capacitance 0.002 pF and no internal_power; macro access energy is not modelled (same boundary as package). Annotation: 1,485,139 pins annotated, 0 unannotated.",
+    "Baseline SAIF window checked cycles 215,091 = 2.15091 ms at 100 MHz; candidate 103,250 = 1.0325 ms.",
+    "Only P3-MINI-01 seed 1 was measured here; 10-seed power and full baseline package power are not re-measured."
+  ]
+}

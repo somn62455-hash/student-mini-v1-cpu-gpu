@@ -1,0 +1,50 @@
+{
+  "label": "candidate-pilot",
+  "work": "/home/soclab/open-soc-ai-labs-cand/build/student-mini/gpu-platform-rtl/69d14a9f4780d5a2364f7b3262cdfc8a3a870a0dfe878046b117e346b71ca84b",
+  "ordinal_count": 4,
+  "passed": 4,
+  "failed": [],
+  "by_operator": {
+    "p1": {
+      "records": 2,
+      "passed": 2,
+      "baseline_cycles": 324171,
+      "candidate_cycles": 314500,
+      "baseline_instructions": 28531,
+      "candidate_instructions": 27698,
+      "total_speedup": 1.0307503974562797,
+      "geomean_speedup": 1.0277203521650997,
+      "min_speedup": 1.0191389424857238,
+      "max_speedup": 1.0363740195014206,
+      "geomean_gain": 0.027720352165099715,
+      "regressions_over_5pct": 0,
+      "regressions": [],
+      "slow_any": []
+    },
+    "p3": {
+      "records": 2,
+      "passed": 2,
+      "baseline_cycles": 238816,
+      "candidate_cycles": 126575,
+      "baseline_instructions": 20594,
+      "candidate_instructions": 10149,
+      "total_speedup": 1.8867548884060834,
+      "geomean_speedup": 1.4665466860297527,
+      "min_speedup": 1.0144894979220487,
+      "max_speedup": 2.120040854745359,
+      "geomean_gain": 0.4665466860297527,
+      "regressions_over_5pct": 0,
+      "regressions": [],
+      "slow_any": []
+    }
+  },
+  "all": {
+    "records": 4,
+    "geomean_speedup": 1.227680690013921,
+    "min_speedup": 1.0144894979220487,
+    "max_speedup": 2.120040854745359,
+    "total_speedup": 1.2763974380774246,
+    "regressions_over_5pct": 0
+  },
+  "by_category": {}
+}

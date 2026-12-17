@@ -1,0 +1,2 @@
+{"ordinal": 31, "status": "PASS", "checked_cycles": 213412, "mismatched_cycles": 0, "seconds": 73.25943148101214, "rtl_cycles": 209936}
+{"label": "candidate", "replayed": 1, "passed": 1, "fail": []}

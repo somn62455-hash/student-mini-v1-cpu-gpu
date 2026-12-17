@@ -1,0 +1,50 @@
+{
+  "status": "GPU_BOUNDARY_ICACHE3_RECONSTRUCTED",
+  "boundary_complete": true,
+  "parent": null,
+  "source_project": "/home/soclab/open-soc-ai-labs/build/student-mini/gpu-boundary/058e82ae3fd8efb0e0ad1e4c244940d4f7fe9234be40405a9335d26dd92290e6/mini_Vortex/project.v",
+  "artifacts": {
+    "bindings.sv": "ce69ecec87e025d247ac78cdd5043c39db956da10f7c4c50340d5489a87776a9",
+    "macros-blackboxes.v": "f35b76cc55f25c8e9727829b64aed6d05059debec3bb912d16b60cb1244898ba",
+    "logical-plan.json": "b0df167416087a68d1142fc19e32ee5b4b22729a3e007d77a044ebf7e4193b30",
+    "project-banked.v": "f3f4b81739053f04ddb72aae82251473926a6dd7bc90a29df438e96a7a07356a"
+  },
+  "logical_shapes": [
+    {
+      "module": "VX_dp_ram_asic",
+      "data_width": 80,
+      "depth": 64,
+      "write_enable_width": 4,
+      "count": 1
+    },
+    {
+      "module": "VX_sp_ram_asic",
+      "data_width": 32,
+      "depth": 256,
+      "write_enable_width": 1,
+      "count": 16
+    },
+    {
+      "module": "VX_sp_ram_asic",
+      "data_width": 32,
+      "depth": 1024,
+      "write_enable_width": 4,
+      "count": 4
+    },
+    {
+      "module": "VX_sp_ram_asic",
+      "data_width": 64,
+      "depth": 128,
+      "write_enable_width": 8,
+      "count": 16
+    }
+  ],
+  "macro_counts": {
+    "vortex_sp_32x1024_w4": 1,
+    "vortex_dp_80x64_w4": 1,
+    "vortex_sp_32x256_w1": 1,
+    "vortex_sp_128x128_w16": 0,
+    "vortex_sp_64x128_w8": 1,
+    "vortex_sp_32x512_w4": 0
+  }
+}

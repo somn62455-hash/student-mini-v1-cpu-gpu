@@ -1,0 +1,1 @@
+{"label": "candidate", "ordinal": 300, "begin_cycle": 8, "exit_code": 0, "seconds": 40.494549314, "checked_cycles": 125688, "mismatched_cycles": 0, "races": 0, "macro_read_write_conflicts": 870, "rtl_cycles": 122212, "rtl_instructions": 10507, "trace_sha256": "8f9d36d01cb810156d19235e6297dc495f701825461cfff61ec65c775e051cda", "status": "PASS"}

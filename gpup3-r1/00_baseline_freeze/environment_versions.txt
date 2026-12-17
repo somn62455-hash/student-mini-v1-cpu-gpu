@@ -1,0 +1,21 @@
+date: 2026-12-15T13:31:48Z
+os: Ubuntu 24.04 LTS
+kernel: Linux asuka01 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+--- tool versions ---
+verilator: Verilator 5.050 2026-07-01 rev v5.050
+yosys: Yosys 0.69 (git sha1 9f75ca1f9, Release, GNU /usr/bin/c++ 11.4.0)
+sta: 3.1.0
+sv2v: sv2v v0.0.13-13-g493a88f
+riscv32-gcc: riscv32-unknown-elf-gcc (g2ee5e430018-dirty) 12.2.0
+warning: cucc is a work-in-progress. It is incomplete and may behave incorrectly.
+clang version 20.1.8 (https://github.com/vortexgpgpu/llvm.git 4c836512a60c0b965bb298104e084cd0f07ca962)
+--- vortex ---
+b8c5a24336026d9d029a67197160eee6b017f262 Wed Sep 30 02:22:25 2026 -0700
+toolchain commit: d0e3fed1dbc4bbc882ea7d453d339b8dde874c13
+--- orfs ---
+aabf2a397059704f68ddafe7e2c8bd1a0e7c65f5 Tue Sep 15 17:06:16 2026 +0000
+90e29809c3d41f5ad289576e4c0c05b80c700bcd Mon Sep 14 15:16:31 2026 +0000
+ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9  /home/soclab/src/orfs-clean-aabf2a/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+--- hardware sha ---
+f3f4b81739053f04ddb72aae82251473926a6dd7bc90a29df438e96a7a07356a  /home/soclab/gpup3/01_design/boundary_icache3/project-banked.v
+f35b76cc55f25c8e9727829b64aed6d05059debec3bb912d16b60cb1244898ba  /home/soclab/gpup3/01_design/boundary_icache3/macros-blackboxes.v

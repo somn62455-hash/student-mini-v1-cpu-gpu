@@ -1,0 +1,11 @@
+{"ordinal": 990, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 326079, "seconds": 20.423579713002255, "startup_crash_retries": null}
+{"ordinal": 991, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 327999, "seconds": 14.303642013001081, "startup_crash_retries": null}
+{"ordinal": 992, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 326485, "seconds": 19.608162912001717, "startup_crash_retries": null}
+{"ordinal": 993, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 330105, "seconds": 18.98255370100378, "startup_crash_retries": null}
+{"ordinal": 994, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 326091, "seconds": 14.858114112001203, "startup_crash_retries": null}
+{"ordinal": 995, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 324757, "seconds": 17.740158057997178, "startup_crash_retries": null}
+{"ordinal": 996, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 325309, "seconds": 19.907860211002117, "startup_crash_retries": null}
+{"ordinal": 997, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 326135, "seconds": 19.799095875001512, "startup_crash_retries": null}
+{"ordinal": 998, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 321607, "seconds": 18.393096640000294, "startup_crash_retries": null}
+{"ordinal": 999, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 323929, "seconds": 15.195697987997846, "startup_crash_retries": null}
+{"work": "/home/soclab/open-soc-ai-labs-cand/build/student-mini/gpu-activity-rtl/87b2840004dee950a238d9e0785ef2c1c66b803b44d9e84fd84472f71228c12d", "shard": 0, "shards": 1, "runs": 10, "incomplete": 0, "startup_crash_retries": 0, "elapsed_seconds": 179.63636730100552}

@@ -1,0 +1,77 @@
+--- /home/soclab/open-soc-ai-labs/integration/vortex/platform_full.cu	2026-10-14 22:23:54.000000000 +0800
++++ /home/soclab/open-soc-ai-labs-cand/integration/vortex/platform_full.cu	2026-12-15 21:02:21.411215315 +0800
+@@ -9,15 +9,18 @@
+ __device__ static const uint16_t *gpu_exp_lut_device;
+ __device__ static const int16_t *gpu_silu_lut_device;
+ 
+-#ifdef COURSE_PROMOTION_RUNTIME_INLINE
++/* GPU-P3-R1-pow2-fastpath: runtime-layer candidate, hardware unchanged.
++ * The numeric helpers become visible to the RV32 compiler, and the exact
++ * power-of-two scale path replaces the generic rounding loop/division while
++ * preserving every output bit. */
++#define COURSE_PROMOTION_GPU_P3_FAST_ROUND 1
++#ifdef COURSE_PROMOTION_GPU_P3_FAST_ROUND
+ #define COURSE_GPU_FIXED_ATTR __attribute__((always_inline)) inline
+-#ifdef COURSE_PROMOTION_CANDIDATE_ID
+ __device__ __attribute__((used)) static volatile const char course_promotion_candidate_identity[] =
+-    COURSE_PROMOTION_CANDIDATE_ID;
++    "GPU-P3-R1-pow2-fastpath";
+ #define COURSE_GPU_CANDIDATE_GUARD() do { \
+     if (course_promotion_candidate_identity[0] == '\0') return; \
+ } while (0)
+-#endif
+ #else
+ #define COURSE_GPU_FIXED_ATTR __attribute__((noinline, optnone))
+ #define COURSE_GPU_CANDIDATE_GUARD() do { } while (0)
+@@ -88,6 +91,17 @@
+     return quotient;
+ }
+ 
++__host__ __device__ COURSE_GPU_FIXED_ATTR static uint64_t gpu_round_even_pow2_u64(
++    uint64_t numerator, unsigned shift
++) {
++    if (shift == 0) return numerator;
++    uint64_t quotient = numerator >> shift;
++    uint64_t remainder = numerator & ((UINT64_C(1) << shift) - 1u);
++    uint64_t half = UINT64_C(1) << (shift - 1u);
++    if (remainder > half || (remainder == half && (quotient & 1u))) ++quotient;
++    return quotient;
++}
++
+ __host__ __device__ COURSE_GPU_FIXED_ATTR static int32_t gpu_round_q11_to_q6(int32_t value) {
+     uint32_t magnitude = gpu_signed_magnitude_i32(value);
+     uint32_t quotient = magnitude >> 5;
+@@ -138,10 +152,18 @@
+     int exponent = (int)((bits >> 23) & 0xffu);
+     uint64_t significand = UINT64_C(0x800000) | (bits & 0x7fffffu);
+     uint64_t magnitude = gpu_signed_magnitude_i64((int64_t)value);
+-    uint64_t product = magnitude * significand;
+-    int shift = exponent - 139;
+-    uint64_t scaled = shift >= 0 ? product << shift
+-        : gpu_round_even_u64(product, UINT64_C(1) << -shift);
++    uint64_t scaled;
++    if (significand == UINT64_C(0x800000)) {
++        /* Exact power-of-two scale: value * scale = magnitude * 2^(exponent-116). */
++        int shift = exponent - 116;
++        if (shift >= 0) scaled = magnitude << shift;
++        else scaled = gpu_round_even_pow2_u64(magnitude, (unsigned)(-shift));
++    } else {
++        uint64_t product = magnitude * significand;
++        int shift = exponent - 139;
++        scaled = shift >= 0 ? product << shift
++            : gpu_round_even_u64(product, UINT64_C(1) << -shift);
++    }
+     if (value < 0) *result = scaled >= 32768u ? INT16_MIN : (int16_t)-(int32_t)scaled;
+     else *result = scaled >= 32767u ? INT16_MAX : (int16_t)scaled;
+     return 0;
+@@ -168,7 +190,9 @@
+         }
+         numerator = magnitude << shift;
+     } else numerator = magnitude >> -shift;
+-    uint64_t rounded = gpu_round_even_u64(numerator, significand);
++    uint64_t rounded = (significand == UINT64_C(0x800000))
++        ? gpu_round_even_pow2_u64(numerator, 23u)
++        : gpu_round_even_u64(numerator, significand);
+     if (value_q22 < 0) *result = rounded >= 128u ? INT8_MIN : (int8_t)-(int32_t)rounded;
+     else *result = rounded >= 127u ? INT8_MAX : (int8_t)rounded;
+     return 0;

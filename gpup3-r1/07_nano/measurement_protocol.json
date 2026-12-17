@@ -1,0 +1,16 @@
+{
+  "scope": "GPU-only native NanoChat GPU session measurement on mapped Vortex RTL",
+  "preselected_primary_metric": "E2E full-session hardware cycles (candidate changes P3 operator; rubric: when P3 is changed, primary D.4 metric is whole-session time)",
+  "reported_times": {
+    "TTFT": "PERF total cycles of an observation-only prefill-only variant that stops after generating the first token",
+    "TPOT": "(full-session PERF total cycles - prefill-only PERF total cycles) / (token_count - 1), average decode cycles per subsequently generated token",
+    "E2E": "PERF total cycles of the unmodified full session"
+  },
+  "measurement_boundary": "Mapped Vortex RTL (mapped physical-core boundary from boundary_icache3 + OpenRAM behavioral models) at 10 ns clock. Hardware cycles from Vortex MPM PERF line; wall-clock seconds are not used as performance evidence. Launch overhead is included in both E2E and prefill-only PERF cycles and cancels in their difference; TTFT is reported as the prefill-only launch-inclusive cycle count.",
+  "workload": "12 frozen GPU Nano questions (greeting/identity/weather/arithmetic) plus one open question (根号5等于几？); tokens compared bit-exactly with each frozen host golden and with baseline RTL; candidate vs baseline hidden/logits states compared bit-exactly.",
+  "variants": {
+    "baseline": "integration/vortex/platform_full.cu SHA-256 a782df1ff5c418c2fbf7170f6841413a3228fe33498b943b62eeb6765684d62a",
+    "candidate": "integration/vortex/platform_full.cu SHA-256 b488ef7144fd986027108049bb3b0b9e0c2af285954c6215be3c41498d7a55a4"
+  },
+  "instrumentation_note": "The plain full-session variant is the unmodified device projection of software/student_mini_native_nano.c. The prefill-only variant changes only the step loop bound from 12 to 1 (observation-only timing split); its first token and first-step hidden/logits are checked equal to the full run and frozen golden. No arithmetic or model weights are changed."
+}

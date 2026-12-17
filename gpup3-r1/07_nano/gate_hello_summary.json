@@ -1,0 +1,50 @@
+{
+  "question": "你好呀",
+  "qid": "d2033138c3",
+  "platform": "candidate GPU mapped RTL port trace replayed on packaged routed hierarchical netlist",
+  "rtl": {
+    "transcript": "07_nano/gate_hello_results/run1/transcript.log",
+    "transcript_sha256": "0c64c22a99da2a97b618749677777133f54e23853bc045051038375e409ab1eb",
+    "port_trace": "07_nano/gate_hello_results/run1/port-trace.txt",
+    "port_trace_sha256": "9014ac58e17a4dfc9e973d14c1cb0990feb0669734458e5522fb71a1fd16529e",
+    "cycles": 7304822,
+    "instructions": 673802,
+    "count": 4,
+    "p1": 1,
+    "p2": 3,
+    "p3": 18,
+    "tokens": [
+      23,
+      52,
+      109,
+      4
+    ],
+    "token_match_golden": true
+  },
+  "gate_replay_fast_full": {
+    "engine_sha256": "a39c278c048d94d1864fbdbecca61e5cd9724ee2bf8a30f67a2656c4db0c5d2f",
+    "begin_cycle": 8,
+    "cycles": 7308652,
+    "checked_cycles": 7308644,
+    "mismatched_cycles": 7169744,
+    "first_mismatch_cycle": 91701,
+    "first_mismatch_bits": "924 926 927 928 930 932 934 936 937 939 940 941 942 943 952 953 955 956 958 959 960 962 964 966 968 969 971 972 973 974 975 984 985 987 988 990 991 992 994 996 998 1000 1001 1003 1004 1005 1006 1007 1016 1017 1019 1020 1022 1023 1024 1026 1028 1030 1032 1033 1035 1036 1037 1038 1039 1048 1049 1050 1052 1054 1055 1056 1058 1060 1062 1064 1065 1067 1068 1069 1070 1071 1080 1081 1083 1084 1086 1087 1",
+    "races": 0,
+    "macro_read_write_conflicts": 6383,
+    "gatesim_json_sha256": "3a096a6b0e155f8abab85f814290a8b463a26d92974feb913deb6dff795c1fe5",
+    "mismatch_log_sha256": "40e441fb6111dd52789495fbd0a31a4758a0785ed3bd3d6936cb2e3ca6966131"
+  },
+  "gate_replay_original_truncated_92000": {
+    "engine_sha256": "c4cb059566848c53fe2af46457086f2e93621fd93367eba58ff0653fee93ee9d",
+    "trace": "first 92000 cycles of the same Nano port trace",
+    "checked_cycles": 91992,
+    "mismatched_cycles": 1,
+    "first_mismatch_cycle": 91701,
+    "first_mismatch_bits": "924 926 927 928 930 932 934 936 937 939 940 941 942 943 952 953 955 956 958 959 960 962 964 966 968 969 971 972 973 974 975 984 985 987 988 990 991 992 994 996 998 1000 1001 1003 1004 1005 1006 1007 1016 1017 1019 1020 1022 1023 1024 1026 1028 1030 1032 1033 1035 1036 1037 1038 1039 1048 1049 1050 1052 1054 1055 1056 1058 1060 1062 1064 1065 1067 1068 1069 1070 1071 1080 1081 1083 1084 1086 1087 1",
+    "races": 0,
+    "gatesim_json_sha256": "e5f9330c0791a2bcadecb8921fedd8174a79d5b060e6fc345b6616f2ba44dc91",
+    "mismatch_log_sha256": "32b726bebb3489ee69d64277110981dbc55ba1b39556940f4a6f2d7439278ebd"
+  },
+  "verdict": "HOLD/FAIL: routed-netlist gate replay does not reproduce the candidate GPU RTL port outputs for this Nano session. First mismatch at cycle 91701 in mem_req_data_o (175 bits); original engine agrees on the truncated 92000-cycle trace (1 mismatch at 91701), so this is not a gatesim_fast artifact. A3.5 gate-level token reproduction is not satisfied for this session.",
+  "note": "Full fast replay checked 7,308,644 cycles; after first divergence at 91701, 7,169,744 cycles mismatched. Truncated original-engine run checked 91,992 cycles with exactly 1 mismatch at 91701 and 0 races."
+}

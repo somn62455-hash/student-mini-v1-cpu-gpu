@@ -1,0 +1,259 @@
+{
+  "note": "GitHub upload curates files > 10 MB (42 files, ~3.84 GB). Full local evidence package keeps these files; SHA-256 and byte sizes are recorded here and in MANIFEST.full.sha256.",
+  "omitted_count": 42,
+  "omitted_bytes": 4119615598,
+  "files": [
+    {
+      "path": "01_design/boundary/original.json",
+      "bytes": 33137238,
+      "sha256": "fb07c9cb4f008b1157499312de06412199eca95ed094a65c0c716a56f278d2fe",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/model/net/q0.v",
+      "bytes": 55928887,
+      "sha256": "e76c47db887ce9b588e0b4c41ff48c4e592396ca98f9a98b6eb2e14183a52ce7",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/model/net/q1.v",
+      "bytes": 39051857,
+      "sha256": "1f6333af107ad1f2b274459ce8a0d5e50c326cbfdd1fa17c3c4b003996e72ea7",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/model/net/q2.v",
+      "bytes": 42916573,
+      "sha256": "561f2c306203fc28e59fc55b55c9273f42dcfb4563dd7bb3fee6822716495a31",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/model/net/q3.v",
+      "bytes": 28917072,
+      "sha256": "30cee57b8cd74ddffbd6b3e1c35d69c83ab29afd3eda5a798b2c6372211a8fdf",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/model/program/program.txt",
+      "bytes": 21735318,
+      "sha256": "cd7fc0b9fcf1af9fe869a0fea64d35af65208fa2b9efe22126c0843ba30746f7",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/model/program/saifmap.txt",
+      "bytes": 49709654,
+      "sha256": "fb2338357d1ee97ebe1ff70a15566c3c0d512fff99a29a111e7c6b9b27de69a6",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_baseline/0660-c0/window.saif",
+      "bytes": 144423483,
+      "sha256": "3ef64e33e68464d857fd4ffc424f2f5e22c08f1a3edd0adf3352fcb9ef13ec87",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_baseline/0661-c0/window.saif",
+      "bytes": 144434198,
+      "sha256": "31facb258235d2591c909ab7711a8c859313b268042e79f2ba29424ac0ea0c86",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_baseline/0662-c0/window.saif",
+      "bytes": 144431535,
+      "sha256": "a63f86d69adf17850e9cfb8a883c29468b2cb54dbe7e2a4da74f4d6a7879ce4c",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_baseline/0663-c0/window.saif",
+      "bytes": 144416997,
+      "sha256": "dab1d2be9af9a2ebc662a8d93584f52dcdd47f0826bbc74edc98735b5e35c51b",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_baseline/0664-c0/window.saif",
+      "bytes": 144426139,
+      "sha256": "645cd56a961fdc4421e4d999d285201d40f87d037b3e686e799294429fd629f0",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_baseline/0665-c0/window.saif",
+      "bytes": 144419061,
+      "sha256": "5f5d9f2ef17c24236b607e1fe7e2bb0581972abe64dfab0efb2c8aa81bf854f7",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_baseline/0666-c0/window.saif",
+      "bytes": 144430805,
+      "sha256": "bed14e6cbdb5d1c41fc73d3a6f35d46c807980a33a95916e72153eafa6f1430b",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_baseline/0667-c0/window.saif",
+      "bytes": 144415774,
+      "sha256": "f1bda6aa298b16bd3bcf0f52117388ed4784ff4117d9e83aee6c66f9d1cba8b5",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_baseline/0668-c0/window.saif",
+      "bytes": 144429508,
+      "sha256": "a6e4bcffe3023a5673e20086062cf4f12b3f2e44ceefafbd7dfb39f54132a675",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_baseline/0669-c0/window.saif",
+      "bytes": 144422748,
+      "sha256": "5b922825d1902c7a8bc42af78a918e6f67cc58cbfb6c1b4f8dde8aa0fa09f4a6",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_candidate/0660-c0/window.saif",
+      "bytes": 143608996,
+      "sha256": "0617237de42f0f80964808b03b8e10e3dec38d003f322fae40ebeb6e21cc0829",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_candidate/0661-c0/window.saif",
+      "bytes": 143621040,
+      "sha256": "cb688380d2e6be686bf03d899b7d18cf262b42e290d7952763599dcf7a1c18c2",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_candidate/0662-c0/window.saif",
+      "bytes": 143615306,
+      "sha256": "898cab75435ea4436e79d2cb1c69bbd3d6eb22594414f9a15efe049d3d0fb82a",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_candidate/0663-c0/window.saif",
+      "bytes": 143608091,
+      "sha256": "b548b2dd8824460fa7d6d11774665f2effd75f2d6c22adfaf98142fe4ea3ac9f",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_candidate/0664-c0/window.saif",
+      "bytes": 143611206,
+      "sha256": "01a743937d958473353ede6c584bb2f5e08bcee1b6d70445a2eff727429673ad",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_candidate/0665-c0/window.saif",
+      "bytes": 143609556,
+      "sha256": "84f8f06ba298b84c49a8cbdd6388a7f5a670a5c989b14875d74b37a997c4abc0",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_candidate/0666-c0/window.saif",
+      "bytes": 143623781,
+      "sha256": "5a25f4283f5568e2048f93fef2dff92b8214b074069250aa27e1293678a5eb64",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_candidate/0667-c0/window.saif",
+      "bytes": 143604737,
+      "sha256": "66e95ee3c34605cd7ba428fb934eb32e4de383c6ebf9b58c4e47c54369f23467",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_candidate/0668-c0/window.saif",
+      "bytes": 143622927,
+      "sha256": "6d41def62a5e950c34d68f9429f9b5801f4177391a2c5f5fcb5623909c5cf7b7",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "04_gate/replay_candidate/0669-c0/window.saif",
+      "bytes": 143611726,
+      "sha256": "83f666fb2e0a06b6dd038f5583bd40321517fd4eb74ff451f6032e6a612002db",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/batch_baseline.log",
+      "bytes": 17390591,
+      "sha256": "bfe6a75fb2c456579fe87d46e3a049f081f84e5821a1c83214c6cf8d8aeb181d",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/batch_baseline_2.log",
+      "bytes": 17390479,
+      "sha256": "9b8ee56a81b17537195b5e0e3cd90239c98222b181a082a9e3643c7a9c67c9fa",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/batch_baseline_3.log",
+      "bytes": 17390479,
+      "sha256": "2d0cdbe3ccd05e2385a6713bdc26db8c0f03055a16e7d1566d4941dc2c81ebd5",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/batch_baseline_4.log",
+      "bytes": 17390423,
+      "sha256": "a3517ce03d94571d8f272226d3c404a092993bc3de79317ca0bc0e5e88d7c873",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/batch_candidate.log",
+      "bytes": 17390595,
+      "sha256": "2e3b8460a5ab1e6af1433a8d298ca53c7c00696976a2377a17eeea082fe6d1d5",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/batch_candidate_2.log",
+      "bytes": 17390481,
+      "sha256": "136e26a6f2b6dbf6d241d8324ed234e2f0969ac98edd982b5ce5f44ebc188f52",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/batch_candidate_3.log",
+      "bytes": 17390481,
+      "sha256": "bbcac94fe8baa9700412a8e8e08a490b3a18ba4a9e33b24a2d4c0d8c124b36df",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/batch_candidate_4.log",
+      "bytes": 17390424,
+      "sha256": "0bded836bb696df6af5da6d179603d5d6fa364a27552480a661a2cf3f739f5a4",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/net/q0.spef",
+      "bytes": 289344439,
+      "sha256": "82e2720d8c38a69ffe73372fb87df31b44d014d60aa475448e732324f71207c6",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/net/q1.spef",
+      "bytes": 166937393,
+      "sha256": "94b7c719f385d3a67e97b51a03d27f7e3d62e6224babcfb2614cfd7f53b6250d",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/net/q2.spef",
+      "bytes": 198061312,
+      "sha256": "9b70f236608fe6fbca6ac65f313cf3939e34a72724151fdeb3be087088e41f51",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/net/q3.spef",
+      "bytes": 124254625,
+      "sha256": "fb20bef871a4f079e7c84c5d3f0b4604599ea33be0a11bd84772eb7d1b92921c",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/net/top.spef",
+      "bytes": 15328833,
+      "sha256": "937d0d74eb8ec1d5de582cf03561ae79f91155f7f20593d5073df584e6cfe442",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/out_baseline_660/sta.log",
+      "bytes": 17390415,
+      "sha256": "24eecad12bd04e76bdbb554d346a3185bb4cc2299ef42780cdcb168fb95ff88f",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    },
+    {
+      "path": "06_power/out_candidate_660/sta.log",
+      "bytes": 17390415,
+      "sha256": "24eecad12bd04e76bdbb554d346a3185bb4cc2299ef42780cdcb168fb95ff88f",
+      "reason": "omitted from GitHub upload: file > 10 MB"
+    }
+  ]
+}

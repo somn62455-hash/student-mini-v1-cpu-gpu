@@ -1,0 +1,245 @@
+{
+  "workload": "P3-MINI-01 seeds 1-10",
+  "records": [
+    {
+      "label": "baseline",
+      "ordinal": 660,
+      "seed": 1,
+      "checked_cycles": 215091,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 895,
+      "window_cycles": 215091,
+      "gatesim_json_sha256": "77adb98343f18fe4ebfc8ff5076cb05ae0ede91f7a778bfbe7198998c1ff3b78"
+    },
+    {
+      "label": "baseline",
+      "ordinal": 661,
+      "seed": 2,
+      "checked_cycles": 215103,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 895,
+      "window_cycles": 215103,
+      "gatesim_json_sha256": "fde08837e0ec1e8f1946680224f93567599286c6c94506609b99e59b1913262e"
+    },
+    {
+      "label": "baseline",
+      "ordinal": 662,
+      "seed": 3,
+      "checked_cycles": 214811,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 919,
+      "window_cycles": 214811,
+      "gatesim_json_sha256": "c35e4c8550d032f6b5536fab92af66f7b44efeb5dadc7deb213b6a985dec0c26"
+    },
+    {
+      "label": "baseline",
+      "ordinal": 663,
+      "seed": 4,
+      "checked_cycles": 214859,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 903,
+      "window_cycles": 214859,
+      "gatesim_json_sha256": "53218c996168a5111e3667e156cf45613fac21db6e60b10ba0c87f3f9b23f793"
+    },
+    {
+      "label": "baseline",
+      "ordinal": 664,
+      "seed": 5,
+      "checked_cycles": 214643,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 903,
+      "window_cycles": 214643,
+      "gatesim_json_sha256": "e6fc5f1ddee364f767394a2a259e0afcce53c6c82f8f5d7203ca3299657f69fd"
+    },
+    {
+      "label": "baseline",
+      "ordinal": 665,
+      "seed": 6,
+      "checked_cycles": 215071,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 903,
+      "window_cycles": 215071,
+      "gatesim_json_sha256": "ae5048d03742db8afa7b359a891296d7902118e50274a1d8dde3a1cfe704626a"
+    },
+    {
+      "label": "baseline",
+      "ordinal": 666,
+      "seed": 7,
+      "checked_cycles": 214779,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 919,
+      "window_cycles": 214779,
+      "gatesim_json_sha256": "9cbe55f27bac78f7e9cb10473ab1c5c115d0c1a4fa67129952ff5f1ae84b8672"
+    },
+    {
+      "label": "baseline",
+      "ordinal": 667,
+      "seed": 8,
+      "checked_cycles": 214783,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 903,
+      "window_cycles": 214783,
+      "gatesim_json_sha256": "8e886f1e28236880b1b804f4dd06252e8a594cc90ed1591a69edc8aa4fd639b1"
+    },
+    {
+      "label": "baseline",
+      "ordinal": 668,
+      "seed": 9,
+      "checked_cycles": 214779,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 903,
+      "window_cycles": 214779,
+      "gatesim_json_sha256": "3cd4a9cfea1902661ef189d6710be0695b3dd12ed077341a3643da8da051781d"
+    },
+    {
+      "label": "baseline",
+      "ordinal": 669,
+      "seed": 10,
+      "checked_cycles": 214967,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 903,
+      "window_cycles": 214967,
+      "gatesim_json_sha256": "0ce5ebc00322f8c861076298911322d9594a4692aad42ad3986b97112b646054"
+    },
+    {
+      "label": "candidate",
+      "ordinal": 660,
+      "seed": 1,
+      "checked_cycles": 103250,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 909,
+      "window_cycles": 103250,
+      "gatesim_json_sha256": "59071369d5f896c90845c482ddb87eef2200db958c4fa2560260962cae9cf215"
+    },
+    {
+      "label": "candidate",
+      "ordinal": 661,
+      "seed": 2,
+      "checked_cycles": 103182,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 909,
+      "window_cycles": 103182,
+      "gatesim_json_sha256": "0b7171e5e940d23f3b3284f524771d78111a27321a84dc1130f0bef33a4d2f24"
+    },
+    {
+      "label": "candidate",
+      "ordinal": 662,
+      "seed": 3,
+      "checked_cycles": 102890,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 933,
+      "window_cycles": 102890,
+      "gatesim_json_sha256": "a8095ea979c037083574532e1ce4d5a011013ca71e8745ead61841ad96b8176f"
+    },
+    {
+      "label": "candidate",
+      "ordinal": 663,
+      "seed": 4,
+      "checked_cycles": 102938,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 917,
+      "window_cycles": 102938,
+      "gatesim_json_sha256": "cf39cc93283880d5990ddab64badb52b2e4a707729054cf4deb9042f95c6fde4"
+    },
+    {
+      "label": "candidate",
+      "ordinal": 664,
+      "seed": 5,
+      "checked_cycles": 102882,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 917,
+      "window_cycles": 102882,
+      "gatesim_json_sha256": "e8615da91d0f7bb94ebae58b835f0eb0628fb3f46c05318f7126553a8d35bb1e"
+    },
+    {
+      "label": "candidate",
+      "ordinal": 665,
+      "seed": 6,
+      "checked_cycles": 103070,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 917,
+      "window_cycles": 103070,
+      "gatesim_json_sha256": "fff15aa0489049a03ab67ab6320d67fa48574521b8afee3974301871c787bd69"
+    },
+    {
+      "label": "candidate",
+      "ordinal": 666,
+      "seed": 7,
+      "checked_cycles": 102938,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 933,
+      "window_cycles": 102938,
+      "gatesim_json_sha256": "26c8b5aefff4607c0e46233ef2c8130fd9658afbb56d2438564a06f8f31d7dfb"
+    },
+    {
+      "label": "candidate",
+      "ordinal": 667,
+      "seed": 8,
+      "checked_cycles": 102862,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 917,
+      "window_cycles": 102862,
+      "gatesim_json_sha256": "5361f27ea2455ae5101138de350c3108783463980559b10d53b9b6bf0c3806b5"
+    },
+    {
+      "label": "candidate",
+      "ordinal": 668,
+      "seed": 9,
+      "checked_cycles": 102938,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 917,
+      "window_cycles": 102938,
+      "gatesim_json_sha256": "42cac3ed1305d335bf7658e2871bf9b0694e92f7d0cdb5eecb37486c401da856"
+    },
+    {
+      "label": "candidate",
+      "ordinal": 669,
+      "seed": 10,
+      "checked_cycles": 103086,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 917,
+      "window_cycles": 103086,
+      "gatesim_json_sha256": "cf2b9fbf75891b1cdb7d716f09b3b90e0c411af3aa52cec682314ae11edf1cd9"
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "records": 10,
+      "total_checked_cycles": 2148886,
+      "total_mismatched_cycles": 0,
+      "max_races": 0,
+      "mean_checked_cycles": 214888.6,
+      "all_pass": true
+    },
+    "candidate": {
+      "records": 10,
+      "total_checked_cycles": 1030036,
+      "total_mismatched_cycles": 0,
+      "max_races": 0,
+      "mean_checked_cycles": 103003.6,
+      "all_pass": true
+    },
+    "cycle_ratio_candidate_over_baseline": 0.47933487397656277
+  },
+  "scope_note": "GPU P3-MINI-01 seeds 1-10 on the packaged routed hierarchical netlist; 20 records out of the 2000-record GPU four-cell campaign; full A2 gate coverage not completed."
+}

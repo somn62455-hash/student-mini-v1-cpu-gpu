@@ -1,0 +1,188 @@
+{
+  "label": "candidate-GPU-P3-R1-pow2-fastpath",
+  "work": "/home/soclab/open-soc-ai-labs-cand/build/student-mini/gpu-platform-rtl/69d14a9f4780d5a2364f7b3262cdfc8a3a870a0dfe878046b117e346b71ca84b",
+  "ordinal_count": 1000,
+  "passed": 1000,
+  "failed": [],
+  "by_operator": {
+    "p1": {
+      "records": 330,
+      "passed": 330,
+      "baseline_cycles": 36922392,
+      "candidate_cycles": 35735756,
+      "baseline_instructions": 3148963,
+      "candidate_instructions": 3050326,
+      "total_speedup": 1.0332058457081472,
+      "geomean_speedup": 1.0291627691161436,
+      "min_speedup": 0.9970441231794486,
+      "max_speedup": 1.067059215180392,
+      "geomean_gain": 0.029162769116143572,
+      "regressions_over_5pct": 0,
+      "regressions": [],
+      "slow_any": [
+        {
+          "ordinal": 170,
+          "case": "P1-MINI-18",
+          "seed": 1,
+          "speedup": 0.9972633412115934
+        },
+        {
+          "ordinal": 171,
+          "case": "P1-MINI-18",
+          "seed": 2,
+          "speedup": 0.997317711333081
+        },
+        {
+          "ordinal": 172,
+          "case": "P1-MINI-18",
+          "seed": 3,
+          "speedup": 0.9972410102918676
+        },
+        {
+          "ordinal": 173,
+          "case": "P1-MINI-18",
+          "seed": 4,
+          "speedup": 0.9973248867590101
+        },
+        {
+          "ordinal": 174,
+          "case": "P1-MINI-18",
+          "seed": 5,
+          "speedup": 0.9970441231794486
+        },
+        {
+          "ordinal": 175,
+          "case": "P1-MINI-18",
+          "seed": 6,
+          "speedup": 0.9972633866005457
+        },
+        {
+          "ordinal": 176,
+          "case": "P1-MINI-18",
+          "seed": 7,
+          "speedup": 0.9972182650403352
+        },
+        {
+          "ordinal": 177,
+          "case": "P1-MINI-18",
+          "seed": 8,
+          "speedup": 0.9973107191763871
+        },
+        {
+          "ordinal": 178,
+          "case": "P1-MINI-18",
+          "seed": 9,
+          "speedup": 0.9973178437438294
+        },
+        {
+          "ordinal": 179,
+          "case": "P1-MINI-18",
+          "seed": 10,
+          "speedup": 0.997146283603386
+        }
+      ]
+    },
+    "p2": {
+      "records": 340,
+      "passed": 340,
+      "baseline_cycles": 43984627,
+      "candidate_cycles": 41215514,
+      "baseline_instructions": 3811966,
+      "candidate_instructions": 3563349,
+      "total_speedup": 1.0671861813976165,
+      "geomean_speedup": 1.0552509371771421,
+      "min_speedup": 0.9943426114505545,
+      "max_speedup": 1.113507684011863,
+      "geomean_gain": 0.055250937177142134,
+      "regressions_over_5pct": 0,
+      "regressions": [],
+      "slow_any": [
+        {
+          "ordinal": 500,
+          "case": "P2-MINI-18",
+          "seed": 1,
+          "speedup": 0.995061623879165
+        },
+        {
+          "ordinal": 501,
+          "case": "P2-MINI-18",
+          "seed": 2,
+          "speedup": 0.9949502236329534
+        },
+        {
+          "ordinal": 502,
+          "case": "P2-MINI-18",
+          "seed": 3,
+          "speedup": 0.9951598962834918
+        },
+        {
+          "ordinal": 503,
+          "case": "P2-MINI-18",
+          "seed": 4,
+          "speedup": 0.9951269431314264
+        },
+        {
+          "ordinal": 504,
+          "case": "P2-MINI-18",
+          "seed": 5,
+          "speedup": 0.9950566657772411
+        },
+        {
+          "ordinal": 505,
+          "case": "P2-MINI-18",
+          "seed": 6,
+          "speedup": 0.9951177664478961
+        },
+        {
+          "ordinal": 506,
+          "case": "P2-MINI-18",
+          "seed": 7,
+          "speedup": 0.9949265068274722
+        },
+        {
+          "ordinal": 507,
+          "case": "P2-MINI-18",
+          "seed": 8,
+          "speedup": 0.9951537180069665
+        },
+        {
+          "ordinal": 508,
+          "case": "P2-MINI-18",
+          "seed": 9,
+          "speedup": 0.9949028631345935
+        },
+        {
+          "ordinal": 509,
+          "case": "P2-MINI-18",
+          "seed": 10,
+          "speedup": 0.9943426114505545
+        }
+      ]
+    },
+    "p3": {
+      "records": 330,
+      "passed": 330,
+      "baseline_cycles": 98464821,
+      "candidate_cycles": 43653220,
+      "baseline_instructions": 8910929,
+      "candidate_instructions": 3786808,
+      "total_speedup": 2.255614156298207,
+      "geomean_speedup": 1.8971271420931308,
+      "min_speedup": 1.0141950629057697,
+      "max_speedup": 2.5348086897899096,
+      "geomean_gain": 0.8971271420931308,
+      "regressions_over_5pct": 0,
+      "regressions": [],
+      "slow_any": []
+    }
+  },
+  "all": {
+    "records": 1000,
+    "geomean_speedup": 1.2700842200848101,
+    "min_speedup": 0.9943426114505545,
+    "max_speedup": 2.5348086897899096,
+    "total_speedup": 1.4872733179336854,
+    "regressions_over_5pct": 0
+  },
+  "by_category": {}
+}

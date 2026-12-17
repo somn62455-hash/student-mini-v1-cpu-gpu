@@ -1,0 +1,784 @@
+{
+  "frozen_at": "2026-12-15T21:05:49+0800",
+  "baseline_package": "/mnt/d/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu",
+  "baseline_manifest_sha256": "d2933d075e7a0c32c166605b6958130eb9398a72896fcd53c45ddf02b3bffd8b",
+  "baseline_release_sha256": "fea07c798150d0b781b132d7151c1581ace5142c5d2a271a68d5de232d6ccab8",
+  "baseline_spec_sha256": "d7b8ee7fb1d1f985ab144c9b0207a226d3e4d5b3cef52f9d7924707dfe579e20",
+  "baseline_report_sha256": "50c9bfbc2610d0035c6d0bbf1f1967e3589320e9831ac1b4ddb7daec8d8c11e6",
+  "golden_vectors_sha256": "b96fc48dc57b6792203c39682dc08c51c65187f03c2e8f54444f32892858b974",
+  "baseline_verify_release_output": {
+    "release_status": "PARTIAL_NOT_RELEASED",
+    "record_status": {
+      "cpu": {
+        "PASS": 1000
+      },
+      "gpu": {
+        "PASS": 1000
+      }
+    },
+    "evidence": {
+      "files": 2572,
+      "aliases": 1145,
+      "power_bindings_checked": 480,
+      "power_bindings_without_packaged_view": 0,
+      "missing_at_packaging": [],
+      "omitted_files": 0,
+      "omitted_bytes": 0
+    },
+    "problems": [],
+    "problem_count": 0,
+    "course": "cpu-gpu",
+    "platforms": [
+      "cpu",
+      "gpu"
+    ],
+    "candidates": 24
+  },
+  "release_status": "PARTIAL_NOT_RELEASED",
+  "release_gates": {
+    "cpu-records": true,
+    "gpu-records": true,
+    "cpu-physical": true,
+    "cpu-power": true,
+    "gpu-physical": true,
+    "gpu-power": true,
+    "cpu-nano": true,
+    "gpu-nano": true,
+    "resource-limits": false,
+    "cpu-gpu-6-baselines": true,
+    "physical-power-files": true,
+    "one-hour": false
+  },
+  "baselines": [
+    {
+      "platform": "cpu",
+      "operator": "p1",
+      "status": "PASS",
+      "records": 330,
+      "passed": 330,
+      "held": 0,
+      "failed": 0,
+      "cases": 33,
+      "cases_passed": 33,
+      "mean_cycles": 24506.2,
+      "physical": "cpu",
+      "power": "180.297 mW",
+      "power_seeds": 10
+    },
+    {
+      "platform": "cpu",
+      "operator": "p2",
+      "status": "PASS",
+      "records": 340,
+      "passed": 340,
+      "held": 0,
+      "failed": 0,
+      "cases": 34,
+      "cases_passed": 34,
+      "mean_cycles": 40836.5,
+      "physical": "cpu",
+      "power": "180.788 mW",
+      "power_seeds": 10
+    },
+    {
+      "platform": "cpu",
+      "operator": "p3",
+      "status": "PASS",
+      "records": 330,
+      "passed": 330,
+      "held": 0,
+      "failed": 0,
+      "cases": 33,
+      "cases_passed": 33,
+      "mean_cycles": 77619.5,
+      "physical": "cpu",
+      "power": "184.026 mW",
+      "power_seeds": 10
+    },
+    {
+      "platform": "gpu",
+      "operator": "p1",
+      "status": "PASS",
+      "records": 330,
+      "passed": 330,
+      "held": 0,
+      "failed": 0,
+      "cases": 33,
+      "cases_passed": 33,
+      "mean_cycles": 111886.0,
+      "physical": "gpu",
+      "power": "1263.701 mW",
+      "power_seeds": 10
+    },
+    {
+      "platform": "gpu",
+      "operator": "p2",
+      "status": "PASS",
+      "records": 340,
+      "passed": 340,
+      "held": 0,
+      "failed": 0,
+      "cases": 34,
+      "cases_passed": 34,
+      "mean_cycles": 129366.6,
+      "physical": "gpu",
+      "power": "1263.755 mW",
+      "power_seeds": 10
+    },
+    {
+      "platform": "gpu",
+      "operator": "p3",
+      "status": "PASS",
+      "records": 330,
+      "passed": 330,
+      "held": 0,
+      "failed": 0,
+      "cases": 33,
+      "cases_passed": 33,
+      "mean_cycles": 298378.2,
+      "physical": "gpu",
+      "power": "1263.910 mW",
+      "power_seeds": 10
+    }
+  ],
+  "gpu_p3": {
+    "records": 330,
+    "all_pass": true,
+    "total_cycles": 98464821,
+    "mean_cycles": 298378.2454545455,
+    "by_case_mean_cycles": {
+      "P3-MINI-01": 211517.6,
+      "P3-MINI-02": 392768.6,
+      "P3-MINI-03": 392821.6,
+      "P3-MINI-04": 392821.6,
+      "P3-MINI-05": 392821.6,
+      "P3-MINI-06": 368560.6,
+      "P3-MINI-07": 392768.6,
+      "P3-MINI-08": 392768.6,
+      "P3-MINI-09": 392768.6,
+      "P3-MINI-10": 394403.0,
+      "P3-MINI-11": 27096.0,
+      "P3-MINI-12": 26702.0,
+      "P3-MINI-13": 394403.0,
+      "P3-MINI-14": 394403.0,
+      "P3-MINI-15": 394403.0,
+      "P3-MINI-16": 394403.0,
+      "P3-MINI-17": 392768.6,
+      "P3-MINI-18": 392768.6,
+      "P3-MINI-19": 393402.6,
+      "P3-MINI-20": 393412.6,
+      "P3-MINI-21": 393402.6,
+      "P3-MINI-22": 393412.6,
+      "P3-MINI-23": 393026.6,
+      "P3-MINI-24": 393026.6,
+      "P3-MINI-25": 27600.0,
+      "P3-MINI-26": 27600.0,
+      "P3-MINI-27": 27600.0,
+      "P3-MINI-28": 27650.0,
+      "P3-MINI-29": 27600.0,
+      "P3-MINI-30": 28915.0,
+      "P3-MINI-31": 393351.7,
+      "P3-MINI-32": 392760.6,
+      "P3-MINI-33": 392753.6
+    }
+  },
+  "gpu_physical": {
+    "fullchip": {
+      "status": "GPU_FULLCHIP_SIGNOFF_PASS",
+      "clock_period_ns": 10,
+      "setup_wns_ns": 0.09,
+      "setup_tns_ns": 0.0,
+      "hold_wns_ns": 0.178,
+      "hold_tns_ns": 0.0,
+      "elapsed_seconds": 130.07630533700285
+    },
+    "parts": {
+      "top": {
+        "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+        "variant": "student-mini-gpu-final-b7ec62286c946774",
+        "route_drc_errors": 0,
+        "antenna_rounds": [
+          {
+            "round": 1,
+            "mode": "default",
+            "log": "antenna1.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 4009803776,
+            "antenna_nets_after": 0,
+            "drc_after": 0,
+            "diodes_inserted": 1,
+            "accepted": true
+          },
+          {
+            "round": 2,
+            "mode": "default",
+            "log": "antenna2.log",
+            "antenna_nets_before": 0,
+            "drc_before": 0,
+            "peak_rss_bytes": 206020608
+          }
+        ],
+        "macro_audit": {
+          "macros": 4,
+          "supply_pins_connected": 8,
+          "supply_pins_bad": 0,
+          "connected_signal_pins": 15860,
+          "pins_reached_by_route": 15823,
+          "pins_without_access": 0,
+          "unrouted_pins": 0,
+          "floating_output_pins": 37,
+          "power_grid": {
+            "VDD": "PASS",
+            "VSS": "PASS"
+          }
+        },
+        "detailed_route": null
+      },
+      "vortex_physical_top_q0": {
+        "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+        "variant": "student-mini-gpu-block-final-1161c4163d2556ad",
+        "route_drc_errors": 0,
+        "antenna_rounds": [
+          {
+            "round": 1,
+            "mode": "default",
+            "log": "antenna1.log",
+            "antenna_nets_before": 1236,
+            "drc_before": 0,
+            "peak_rss_bytes": 7281680384,
+            "antenna_nets_after": 119,
+            "drc_after": 0,
+            "diodes_inserted": 2002,
+            "accepted": true
+          },
+          {
+            "round": 2,
+            "mode": "default",
+            "log": "antenna2.log",
+            "antenna_nets_before": 119,
+            "drc_before": 0,
+            "peak_rss_bytes": 7290494976,
+            "antenna_nets_after": 14,
+            "drc_after": 0,
+            "diodes_inserted": 252,
+            "accepted": true
+          },
+          {
+            "round": 3,
+            "mode": "default",
+            "log": "antenna3.log",
+            "antenna_nets_before": 14,
+            "drc_before": 0,
+            "peak_rss_bytes": 7295447040,
+            "antenna_nets_after": 9,
+            "drc_after": 0,
+            "diodes_inserted": 48,
+            "accepted": true
+          },
+          {
+            "round": 4,
+            "mode": "default",
+            "log": "antenna4.log",
+            "antenna_nets_before": 9,
+            "drc_before": 0,
+            "peak_rss_bytes": 7283548160,
+            "antenna_nets_after": 1,
+            "drc_after": 0,
+            "diodes_inserted": 19,
+            "accepted": true
+          },
+          {
+            "round": 5,
+            "mode": "default",
+            "log": "antenna5.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 7288700928,
+            "antenna_nets_after": 1,
+            "drc_after": 0,
+            "diodes_inserted": 1,
+            "accepted": false
+          },
+          {
+            "round": 5,
+            "mode": "jumper",
+            "log": "antenna5-jumper.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 6606041088,
+            "antenna_nets_after": 1,
+            "drc_after": 0,
+            "diodes_inserted": 0,
+            "accepted": false
+          },
+          {
+            "round": 5,
+            "mode": "diode",
+            "log": "antenna5-diode.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 7285485568,
+            "antenna_nets_after": 1,
+            "drc_after": 0,
+            "diodes_inserted": 1,
+            "accepted": false
+          },
+          {
+            "round": 5,
+            "mode": "upsize",
+            "log": "antenna5-upsize.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 7165259776,
+            "antenna_nets_after": 1,
+            "drc_after": 0,
+            "diodes_inserted": 0,
+            "accepted": false
+          },
+          {
+            "round": 5,
+            "mode": "split",
+            "log": "antenna5-split.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 7135911936,
+            "antenna_nets_after": 0,
+            "drc_after": 0,
+            "diodes_inserted": 0,
+            "accepted": true
+          },
+          {
+            "round": 6,
+            "mode": "default",
+            "log": "antenna6.log",
+            "antenna_nets_before": 0,
+            "drc_before": 0,
+            "peak_rss_bytes": 1271930880
+          }
+        ],
+        "macro_audit": {
+          "macros": 8,
+          "supply_pins_connected": 16,
+          "supply_pins_bad": 0,
+          "connected_signal_pins": 1232,
+          "pins_reached_by_route": 1232,
+          "pins_without_access": 0,
+          "unrouted_pins": 0,
+          "floating_output_pins": 0,
+          "power_grid": {
+            "VDD": "PASS",
+            "VSS": "PASS"
+          }
+        },
+        "detailed_route": {
+          "process": "fresh",
+          "drc": 0,
+          "peak_rss_bytes": 5207117824
+        }
+      },
+      "vortex_physical_top_q1": {
+        "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+        "variant": "student-mini-gpu-block-final-e9f0cde51ef9dd12",
+        "route_drc_errors": 0,
+        "antenna_rounds": [
+          {
+            "round": 1,
+            "mode": "default",
+            "log": "antenna1.log",
+            "antenna_nets_before": 295,
+            "drc_before": 0,
+            "peak_rss_bytes": 5546991616,
+            "antenna_nets_after": 38,
+            "drc_after": 0,
+            "diodes_inserted": 442,
+            "accepted": true,
+            "resumed": true
+          },
+          {
+            "round": 2,
+            "mode": "default",
+            "log": "antenna2.log",
+            "antenna_nets_before": 38,
+            "drc_before": 0,
+            "peak_rss_bytes": 5564092416,
+            "antenna_nets_after": 4,
+            "drc_after": 0,
+            "diodes_inserted": 68,
+            "accepted": true,
+            "resumed": true
+          },
+          {
+            "round": 3,
+            "mode": "default",
+            "log": "antenna3.log",
+            "antenna_nets_before": 4,
+            "drc_before": 0,
+            "peak_rss_bytes": 5564002304,
+            "antenna_nets_after": 1,
+            "drc_after": 0,
+            "diodes_inserted": 4,
+            "accepted": true,
+            "resumed": true
+          },
+          {
+            "round": 4,
+            "mode": "default",
+            "log": "antenna4.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 5560270848,
+            "antenna_nets_after": 1,
+            "drc_after": 0,
+            "diodes_inserted": 1,
+            "accepted": false,
+            "resumed": true
+          },
+          {
+            "round": 4,
+            "mode": "jumper",
+            "log": "antenna4-jumper.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 4953870336,
+            "antenna_nets_after": 1,
+            "drc_after": 0,
+            "diodes_inserted": 0,
+            "accepted": false,
+            "resumed": true
+          },
+          {
+            "round": 4,
+            "mode": "diode",
+            "log": "antenna4-diode.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 5594943488,
+            "antenna_nets_after": 1,
+            "drc_after": 0,
+            "diodes_inserted": 1,
+            "accepted": false,
+            "resumed": true
+          },
+          {
+            "round": 4,
+            "mode": "upsize",
+            "log": "antenna4-upsize.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 5525577728,
+            "antenna_nets_after": 0,
+            "drc_after": 0,
+            "diodes_inserted": 0,
+            "accepted": true,
+            "resumed": true
+          },
+          {
+            "round": 5,
+            "mode": "default",
+            "log": "antenna5.log",
+            "antenna_nets_before": 0,
+            "drc_before": 0,
+            "peak_rss_bytes": 885850112,
+            "resumed": true
+          },
+          {
+            "round": 6,
+            "mode": "default",
+            "log": "antenna6.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 5602971648,
+            "antenna_nets_after": 0,
+            "drc_after": 0,
+            "diodes_inserted": 1,
+            "accepted": true
+          },
+          {
+            "round": 7,
+            "mode": "default",
+            "log": "antenna7.log",
+            "antenna_nets_before": 0,
+            "drc_before": 0,
+            "peak_rss_bytes": 890273792
+          }
+        ],
+        "macro_audit": {
+          "macros": 8,
+          "supply_pins_connected": 16,
+          "supply_pins_bad": 0,
+          "connected_signal_pins": 1232,
+          "pins_reached_by_route": 1232,
+          "pins_without_access": 0,
+          "unrouted_pins": 0,
+          "floating_output_pins": 0,
+          "power_grid": {
+            "VDD": "PASS",
+            "VSS": "PASS"
+          }
+        },
+        "detailed_route": {
+          "process": "fresh",
+          "drc": 0,
+          "peak_rss_bytes": 4132769792
+        }
+      },
+      "vortex_physical_top_q2": {
+        "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+        "variant": "student-mini-gpu-block-final-940bd5533128d2b1",
+        "route_drc_errors": 0,
+        "antenna_rounds": [
+          {
+            "round": 1,
+            "mode": "default",
+            "log": "antenna1.log",
+            "antenna_nets_before": 685,
+            "drc_before": 0,
+            "peak_rss_bytes": 5448421376,
+            "antenna_nets_after": 51,
+            "drc_after": 0,
+            "diodes_inserted": 1106,
+            "accepted": true,
+            "resumed": true
+          },
+          {
+            "round": 2,
+            "mode": "default",
+            "log": "antenna2.log",
+            "antenna_nets_before": 51,
+            "drc_before": 0,
+            "peak_rss_bytes": 5424406528,
+            "antenna_nets_after": 4,
+            "drc_after": 0,
+            "diodes_inserted": 100,
+            "accepted": true,
+            "resumed": true
+          },
+          {
+            "round": 3,
+            "mode": "default",
+            "log": "antenna3.log",
+            "antenna_nets_before": 4,
+            "drc_before": 0,
+            "peak_rss_bytes": 5481689088,
+            "antenna_nets_after": 0,
+            "drc_after": 0,
+            "diodes_inserted": 4,
+            "accepted": true,
+            "resumed": true
+          },
+          {
+            "round": 4,
+            "mode": "default",
+            "log": "antenna4.log",
+            "antenna_nets_before": 0,
+            "drc_before": 0,
+            "peak_rss_bytes": 936464384,
+            "resumed": true
+          },
+          {
+            "round": 5,
+            "mode": "default",
+            "log": "antenna5.log",
+            "antenna_nets_before": 2,
+            "drc_before": 0,
+            "peak_rss_bytes": 5498122240,
+            "antenna_nets_after": 0,
+            "drc_after": 0,
+            "diodes_inserted": 3,
+            "accepted": true
+          },
+          {
+            "round": 6,
+            "mode": "default",
+            "log": "antenna6.log",
+            "antenna_nets_before": 0,
+            "drc_before": 0,
+            "peak_rss_bytes": 940187648
+          }
+        ],
+        "macro_audit": {
+          "macros": 17,
+          "supply_pins_connected": 34,
+          "supply_pins_bad": 0,
+          "connected_signal_pins": 1524,
+          "pins_reached_by_route": 1524,
+          "pins_without_access": 0,
+          "unrouted_pins": 0,
+          "floating_output_pins": 0,
+          "power_grid": {
+            "VDD": "PASS",
+            "VSS": "PASS"
+          }
+        },
+        "detailed_route": {
+          "process": "fresh",
+          "drc": 0,
+          "peak_rss_bytes": 4115779584
+        }
+      },
+      "vortex_physical_top_q3": {
+        "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+        "variant": "student-mini-gpu-block-final-189841ed9ce2e063",
+        "route_drc_errors": 0,
+        "antenna_rounds": [
+          {
+            "round": 1,
+            "mode": "default",
+            "log": "antenna1.log",
+            "antenna_nets_before": 130,
+            "drc_before": 0,
+            "peak_rss_bytes": 4669149184,
+            "antenna_nets_after": 8,
+            "drc_after": 0,
+            "diodes_inserted": 175,
+            "accepted": true
+          },
+          {
+            "round": 2,
+            "mode": "default",
+            "log": "antenna2.log",
+            "antenna_nets_before": 8,
+            "drc_before": 0,
+            "peak_rss_bytes": 4666650624,
+            "antenna_nets_after": 4,
+            "drc_after": 0,
+            "diodes_inserted": 9,
+            "accepted": true
+          },
+          {
+            "round": 3,
+            "mode": "default",
+            "log": "antenna3.log",
+            "antenna_nets_before": 4,
+            "drc_before": 0,
+            "peak_rss_bytes": 4664844288,
+            "antenna_nets_after": 3,
+            "drc_after": 0,
+            "diodes_inserted": 4,
+            "accepted": true
+          },
+          {
+            "round": 4,
+            "mode": "default",
+            "log": "antenna4.log",
+            "antenna_nets_before": 3,
+            "drc_before": 0,
+            "peak_rss_bytes": 4635185152,
+            "antenna_nets_after": 2,
+            "drc_after": 0,
+            "diodes_inserted": 3,
+            "accepted": true
+          },
+          {
+            "round": 5,
+            "mode": "default",
+            "log": "antenna5.log",
+            "antenna_nets_before": 2,
+            "drc_before": 0,
+            "peak_rss_bytes": 4631572480,
+            "antenna_nets_after": 2,
+            "drc_after": 0,
+            "diodes_inserted": 2,
+            "accepted": false
+          },
+          {
+            "round": 5,
+            "mode": "jumper",
+            "log": "antenna5-jumper.log",
+            "antenna_nets_before": 2,
+            "drc_before": 0,
+            "peak_rss_bytes": 4034080768,
+            "antenna_nets_after": 2,
+            "drc_after": 0,
+            "diodes_inserted": 0,
+            "accepted": false
+          },
+          {
+            "round": 5,
+            "mode": "diode",
+            "log": "antenna5-diode.log",
+            "antenna_nets_before": 2,
+            "drc_before": 0,
+            "peak_rss_bytes": 4669267968,
+            "antenna_nets_after": 2,
+            "drc_after": 0,
+            "diodes_inserted": 2,
+            "accepted": false
+          },
+          {
+            "round": 5,
+            "mode": "split",
+            "log": "antenna5-split.log",
+            "antenna_nets_before": 2,
+            "drc_before": 0,
+            "peak_rss_bytes": 4587995136,
+            "antenna_nets_after": 1,
+            "drc_after": 0,
+            "diodes_inserted": 0,
+            "accepted": true
+          },
+          {
+            "round": 6,
+            "mode": "default",
+            "log": "antenna6.log",
+            "antenna_nets_before": 1,
+            "drc_before": 0,
+            "peak_rss_bytes": 4666810368,
+            "antenna_nets_after": 0,
+            "drc_after": 0,
+            "diodes_inserted": 1,
+            "accepted": true
+          },
+          {
+            "round": 7,
+            "mode": "default",
+            "log": "antenna7.log",
+            "antenna_nets_before": 0,
+            "drc_before": 0,
+            "peak_rss_bytes": 713555968
+          }
+        ],
+        "macro_audit": {
+          "macros": 4,
+          "supply_pins_connected": 8,
+          "supply_pins_bad": 0,
+          "connected_signal_pins": 368,
+          "pins_reached_by_route": 368,
+          "pins_without_access": 0,
+          "unrouted_pins": 0,
+          "floating_output_pins": 0,
+          "power_grid": {
+            "VDD": "PASS",
+            "VSS": "PASS"
+          }
+        },
+        "detailed_route": {
+          "process": "fresh",
+          "drc": 0,
+          "peak_rss_bytes": 3503058944
+        }
+      }
+    }
+  },
+  "gpu_power_completion_keys": [
+    "status",
+    "platform",
+    "bindings",
+    "corner",
+    "frequency_hz",
+    "records",
+    "hierarchy",
+    "lineage",
+    "window",
+    "boundary",
+    "double_counting",
+    "replay_port_order",
+    "program",
+    "macro_power",
+    "summary",
+    "reason",
+    "elapsed_seconds",
+    "artifacts"
+  ]
+}

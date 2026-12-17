@@ -1,0 +1,57 @@
+{
+  "workload": "GPU P3 330 records (all P3 cases x seeds 1-10)",
+  "all_baseline_cycle_total": 98464821,
+  "variants": {
+    "baseline": {
+      "records": 330,
+      "passed": 330,
+      "geomean_speedup": 1.0,
+      "total_speedup": 1.0,
+      "candidate_cycles": 98464821,
+      "candidate_instructions": 8910929
+    },
+    "variant_A_inline_only": {
+      "records": 330,
+      "passed": 330,
+      "geomean_speedup": 1.0026831450345122,
+      "total_speedup": 1.0014574733995163,
+      "candidate_cycles": 98321520,
+      "baseline_cycles": 98464821,
+      "candidate_instructions": 8872449,
+      "baseline_instructions": 8910929,
+      "min_speedup": 1.0001925559497076,
+      "max_speedup": 1.0073508918617615
+    },
+    "variant_B_fastpath_noinline": {
+      "records": 330,
+      "passed": 330,
+      "geomean_speedup": 1.9018856046251924,
+      "total_speedup": 2.2663344514075052,
+      "candidate_cycles": 43446730,
+      "baseline_cycles": 98464821,
+      "candidate_instructions": 3770118,
+      "baseline_instructions": 8910929,
+      "min_speedup": 1.0076668409130511,
+      "max_speedup": 2.5491532224589757
+    },
+    "candidate_full_inline_plus_fastpath": {
+      "records": 1000,
+      "passed": 1000,
+      "geomean_speedup": 1.8971271420931308,
+      "total_speedup": 2.255614156298207,
+      "candidate_cycles": 43653220,
+      "baseline_cycles": 98464821,
+      "candidate_instructions": 3786808,
+      "baseline_instructions": 8910929,
+      "min_speedup": 1.0141950629057697,
+      "max_speedup": 2.5348086897899096
+    }
+  },
+  "source_sha256": {
+    "baseline_platform_full.cu": "a782df1ff5c418c2fbf7170f6841413a3228fe33498b943b62eeb6765684d62a",
+    "variant_A_platform_full.cu": "39ee2497d9ab3a10434de1df24d217f999065500a0f295041783e5b412cad2c0",
+    "variant_B_platform_full.cu": "943fe7f46688ab4602f88c5d3dfc0f39f31c04d321ad1fbea4fcbd6e7c39d1b4",
+    "candidate_platform_full.cu": "b488ef7144fd986027108049bb3b0b9e0c2af285954c6215be3c41498d7a55a4"
+  },
+  "interpretation": "Closing the power-of-two fast path (variant A, inline only) leaves only +0.27% geomean. Closing inlining (variant B, fast path only) retains 1.902x geomean and 3,770,118 instructions, slightly better than the full candidate 1.897x / 3,786,808 instructions. Therefore the fast path causes the gain; forced inlining contributes no measurable benefit on P3 and can be removed in a future cleanup."
+}

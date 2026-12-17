@@ -1,0 +1,43 @@
+{
+ "all_parts_pass": true,
+ "drc_total": 0,
+ "antenna_nets_total": 0,
+ "antenna_pins_total": 0,
+ "block_instance_area_um2": 15988770.0,
+ "block_instance_area_mm2": 15.98877,
+ "top_die_area_um2": 54760000.0,
+ "setup_wns_ns": 0.09,
+ "hold_wns_ns": 0.178,
+ "fullchip_signoff_pass": true
+}
+{
+ "boundary_dir": "/home/soclab/gpup3/01_design/boundary_icache3",
+ "project_banked_sha256": "f3f4b81739053f04ddb72aae82251473926a6dd7bc90a29df438e96a7a07356a",
+ "macros_blackboxes_sha256": "f35b76cc55f25c8e9727829b64aed6d05059debec3bb912d16b60cb1244898ba",
+ "top_netlist_sha256": "33fe9108bc0d2c6a9df0aaa108d2a4f1db7aa676d2af5a49a54c9392d57166fe",
+ "q0_netlist_sha256": "e31b557efde33b40dbdc0058175679d3a227104508158e04d176951303258c1e",
+ "q1_netlist_sha256": "1da04f09671c924112518a0eab2da6a5f5ac040d822c89cf7e42fdbdac9cbcec",
+ "q2_netlist_sha256": "4e7584be5cca6d398c6f225d1b72bc6902d522c377bf26b967df4a8cfaca17e2",
+ "q3_netlist_sha256": "39786eb451c865de1b5507b49075500048dfdc67238230e532cc5c8679f2ccf0",
+ "source_tree_diff": [
+  "Files /home/soclab/open-soc-ai-labs/integration/vortex/platform_full.cu and /home/soclab/open-soc-ai-labs-cand/integration/vortex/platform_full.cu differ"
+ ]
+}
+{
+ "baseline": {
+  "ordinal": 660,
+  "checked_cycles": 215091,
+  "mismatched_cycles": 0,
+  "races": 0,
+  "macro_read_write_conflicts": 895,
+  "gatesim_json_sha256": "77adb98343f18fe4ebfc8ff5076cb05ae0ede91f7a778bfbe7198998c1ff3b78"
+ },
+ "candidate": {
+  "ordinal": 660,
+  "checked_cycles": 103250,
+  "mismatched_cycles": 0,
+  "races": 0,
+  "macro_read_write_conflicts": 909,
+  "gatesim_json_sha256": "59071369d5f896c90845c482ddb87eef2200db958c4fa2560260962cae9cf215"
+ }
+}

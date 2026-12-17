@@ -1,0 +1,2 @@
+{"work": "/home/soclab/open-soc-ai-labs/build/student-mini/gpu-platform-rtl/24005ec19679bbc1990c855c85e19e40101d521bcc5bc1cacb8d4c23a67ca8e0", "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS", "reason": "Mapped core + bus-fault adapters built; run shards next"}
+EXIT=0

@@ -1,0 +1,5 @@
+read_verilog -sv /home/soclab/open-soc-ai-labs/build/student-mini/gpu-boundary/058e82ae3fd8efb0e0ad1e4c244940d4f7fe9234be40405a9335d26dd92290e6/mini_Vortex/project.v
+hierarchy -check -top Vortex
+proc
+opt_clean
+write_json /home/soclab/gpup3/01_design/boundary/original.json

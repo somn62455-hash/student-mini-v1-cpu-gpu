@@ -1,0 +1,84 @@
+library (vortex_sp_32x256_w1_lib) {
+  delay_model : table_lookup;
+  time_unit : "1ns";
+  voltage_unit : "1V";
+  current_unit : "1mA";
+  pulling_resistance_unit : "1kohm";
+  leakage_power_unit : "1nW";
+  capacitive_load_unit (1, pf);
+  nom_process : 1;
+  nom_voltage : 1.8;
+  nom_temperature : 25;
+  cell (vortex_sp_32x256_w1) {
+    area : 10000;
+    cell_leakage_power : 100;
+    pin (clk0) {
+      direction : input;
+      capacitance : 0.002;
+    }
+    pin (csb0) {
+      direction : input;
+      capacitance : 0.002;
+    }
+    type (bus8_addr0) {
+      base_type : array;
+      data_type : bit;
+      bit_width : 8;
+      bit_from : 7;
+      bit_to : 0;
+      downto : true;
+    }
+    bus (addr0) {
+      bus_type : bus8_addr0;
+      direction : input;
+      capacitance : 0.002;
+    }
+    type (bus32_din0) {
+      base_type : array;
+      data_type : bit;
+      bit_width : 32;
+      bit_from : 31;
+      bit_to : 0;
+      downto : true;
+    }
+    bus (din0) {
+      bus_type : bus32_din0;
+      direction : input;
+      capacitance : 0.002;
+    }
+    pin (clk1) {
+      direction : input;
+      capacitance : 0.002;
+    }
+    pin (csb1) {
+      direction : input;
+      capacitance : 0.002;
+    }
+    type (bus8_addr1) {
+      base_type : array;
+      data_type : bit;
+      bit_width : 8;
+      bit_from : 7;
+      bit_to : 0;
+      downto : true;
+    }
+    bus (addr1) {
+      bus_type : bus8_addr1;
+      direction : input;
+      capacitance : 0.002;
+    }
+    type (bus32_dout1) {
+      base_type : array;
+      data_type : bit;
+      bit_width : 32;
+      bit_from : 31;
+      bit_to : 0;
+      downto : true;
+    }
+    bus (dout1) {
+      bus_type : bus32_dout1;
+      direction : output;
+      capacitance : 0.002;
+    }
+  }
+}

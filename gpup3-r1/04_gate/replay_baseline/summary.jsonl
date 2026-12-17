@@ -1,0 +1,1 @@
+{"label": "baseline", "ordinal": 305, "begin_cycle": 8, "exit_code": 0, "seconds": 40.391378360999994, "checked_cycles": 128685, "mismatched_cycles": 0, "races": 0, "macro_read_write_conflicts": 863, "rtl_cycles": 125216, "rtl_instructions": 10747, "trace_sha256": "d32b7ef86b0fd728ee4939f3b73d31a31138c4c069e8b18ca06b271a08506f76", "status": "PASS"}

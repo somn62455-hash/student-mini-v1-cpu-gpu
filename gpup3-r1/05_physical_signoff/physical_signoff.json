@@ -1,0 +1,254 @@
+{
+  "schema": "gpup3-r1-physical-signoff-reuse-v1",
+  "hardware_changed": false,
+  "basis": "Hardware unchanged: candidate differs from baseline only in integration/vortex/platform_full.cu (software numeric helpers compiled into the GPU kernel). The mapped RTL boundary, routed netlists, DEF, SPEF, SDC and partition are the frozen baseline package files; physical sign-off is reused and revalidated.",
+  "baseline_package": "/mnt/d/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu",
+  "fullchip_sta": {
+    "status": "GPU_FULLCHIP_SIGNOFF_PASS",
+    "reason": "setup and hold closed at 10 ns over the assembled GPU",
+    "clock_period_ns": 10,
+    "setup_wns_ns": 0.09,
+    "setup_tns_ns": 0.0,
+    "hold_wns_ns": 0.178,
+    "hold_tns_ns": 0.0,
+    "elapsed_seconds": 130.07630533700285,
+    "peak_rss_bytes": 3176087552,
+    "completion_sha256": "2b52e31f9f1302f3023a38f675d86284c16387b03963b5db093d6450a0697e31"
+  },
+  "parts": {
+    "top": {
+      "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+      "variant": "student-mini-gpu-final-b7ec62286c946774",
+      "route_metrics": {
+        "clock_period_ns": 10,
+        "drc": 0,
+        "antenna_nets": 0,
+        "antenna_pins": 0,
+        "budget_setup_ws_ns": -0.0414961,
+        "budget_hold_ws_ns": 0.48474,
+        "timing_signoff": "full-chip STA"
+      },
+      "route_drc_errors": 0,
+      "antenna_rounds_count": 2,
+      "macro_audit": {
+        "macros": 4,
+        "supply_pins_connected": 8,
+        "supply_pins_bad": 0,
+        "connected_signal_pins": 15860,
+        "pins_reached_by_route": 15823,
+        "pins_without_access": 0,
+        "unrouted_pins": 0,
+        "floating_output_pins": 37,
+        "power_grid": {
+          "VDD": "PASS",
+          "VSS": "PASS"
+        }
+      },
+      "die_area_um2": 54760000.0,
+      "instance_area_um2": 52690000.0,
+      "stdcell_count": 20215.0,
+      "macro_count": 4.0,
+      "detailed_route": null,
+      "completion_sha256": "7dc054692555a0fcdd652d8adeb432f9c2241e217617dabffcd7301f19151872"
+    },
+    "vortex_physical_top_q0": {
+      "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+      "variant": "student-mini-gpu-block-final-1161c4163d2556ad",
+      "route_metrics": {
+        "clock_period_ns": 10,
+        "drc": 0,
+        "antenna_nets": 0,
+        "antenna_pins": 0,
+        "budget_setup_ws_ns": -0.118569,
+        "budget_hold_ws_ns": 0.204266,
+        "timing_signoff": "full-chip STA"
+      },
+      "route_drc_errors": 0,
+      "antenna_rounds_count": 10,
+      "macro_audit": {
+        "macros": 8,
+        "supply_pins_connected": 16,
+        "supply_pins_bad": 0,
+        "connected_signal_pins": 1232,
+        "pins_reached_by_route": 1232,
+        "pins_without_access": 0,
+        "unrouted_pins": 0,
+        "floating_output_pins": 0,
+        "power_grid": {
+          "VDD": "PASS",
+          "VSS": "PASS"
+        }
+      },
+      "die_area_um2": 13165900.0,
+      "instance_area_um2": 4264880.0,
+      "stdcell_count": 313015.0,
+      "macro_count": 8.0,
+      "detailed_route": {
+        "process": "fresh",
+        "drc": 0,
+        "peak_rss_bytes": 5207117824
+      },
+      "completion_sha256": "ffd2ad118e9bdf19473f1096a7ec770678ca52f30ed0c7e2e410ca6d7fa65472"
+    },
+    "vortex_physical_top_q1": {
+      "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+      "variant": "student-mini-gpu-block-final-e9f0cde51ef9dd12",
+      "route_metrics": {
+        "clock_period_ns": 10,
+        "drc": 0,
+        "antenna_nets": 0,
+        "antenna_pins": 0,
+        "budget_setup_ws_ns": -0.237005,
+        "budget_hold_ws_ns": 0.178123,
+        "timing_signoff": "full-chip STA"
+      },
+      "route_drc_errors": 0,
+      "antenna_rounds_count": 10,
+      "macro_audit": {
+        "macros": 8,
+        "supply_pins_connected": 16,
+        "supply_pins_bad": 0,
+        "connected_signal_pins": 1232,
+        "pins_reached_by_route": 1232,
+        "pins_without_access": 0,
+        "unrouted_pins": 0,
+        "floating_output_pins": 0,
+        "power_grid": {
+          "VDD": "PASS",
+          "VSS": "PASS"
+        }
+      },
+      "die_area_um2": 13165900.0,
+      "instance_area_um2": 3435560.0,
+      "stdcell_count": 243786.0,
+      "macro_count": 8.0,
+      "detailed_route": {
+        "process": "fresh",
+        "drc": 0,
+        "peak_rss_bytes": 4132769792
+      },
+      "completion_sha256": "135f87de8f2a5bb5e7953f491e3416ff99cbd8bbf2d1c09312bdf2735ad4726f"
+    },
+    "vortex_physical_top_q2": {
+      "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+      "variant": "student-mini-gpu-block-final-940bd5533128d2b1",
+      "route_metrics": {
+        "clock_period_ns": 10,
+        "drc": 0,
+        "antenna_nets": 0,
+        "antenna_pins": 0,
+        "budget_setup_ws_ns": -0.577233,
+        "budget_hold_ws_ns": 0.327178,
+        "timing_signoff": "full-chip STA"
+      },
+      "route_drc_errors": 0,
+      "antenna_rounds_count": 6,
+      "macro_audit": {
+        "macros": 17,
+        "supply_pins_connected": 34,
+        "supply_pins_bad": 0,
+        "connected_signal_pins": 1524,
+        "pins_reached_by_route": 1524,
+        "pins_without_access": 0,
+        "unrouted_pins": 0,
+        "floating_output_pins": 0,
+        "power_grid": {
+          "VDD": "PASS",
+          "VSS": "PASS"
+        }
+      },
+      "die_area_um2": 13165900.0,
+      "instance_area_um2": 5132670.0,
+      "stdcell_count": 216479.0,
+      "macro_count": 17.0,
+      "detailed_route": {
+        "process": "fresh",
+        "drc": 0,
+        "peak_rss_bytes": 4115779584
+      },
+      "completion_sha256": "b3e0eeebf6e384eda614764dfd81213c19b6e0ca268bdc9c146638b579710948"
+    },
+    "vortex_physical_top_q3": {
+      "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+      "variant": "student-mini-gpu-block-final-189841ed9ce2e063",
+      "route_metrics": {
+        "clock_period_ns": 10,
+        "drc": 0,
+        "antenna_nets": 0,
+        "antenna_pins": 0,
+        "budget_setup_ws_ns": -0.133013,
+        "budget_hold_ws_ns": 0.307724,
+        "timing_signoff": "full-chip STA"
+      },
+      "route_drc_errors": 0,
+      "antenna_rounds_count": 10,
+      "macro_audit": {
+        "macros": 4,
+        "supply_pins_connected": 8,
+        "supply_pins_bad": 0,
+        "connected_signal_pins": 368,
+        "pins_reached_by_route": 368,
+        "pins_without_access": 0,
+        "unrouted_pins": 0,
+        "floating_output_pins": 0,
+        "power_grid": {
+          "VDD": "PASS",
+          "VSS": "PASS"
+        }
+      },
+      "die_area_um2": 13165900.0,
+      "instance_area_um2": 3155660.0,
+      "stdcell_count": 220401.0,
+      "macro_count": 4.0,
+      "detailed_route": {
+        "process": "fresh",
+        "drc": 0,
+        "peak_rss_bytes": 3503058944
+      },
+      "completion_sha256": "eea7a1ce88f3131689d3373a121827d51ad93827119925b81c5f2fbe3f39a114"
+    }
+  },
+  "summary": {
+    "all_parts_pass": true,
+    "drc_total": 0,
+    "antenna_nets_total": 0,
+    "antenna_pins_total": 0,
+    "block_instance_area_um2": 15988770.0,
+    "block_instance_area_mm2": 15.98877,
+    "top_die_area_um2": 54760000.0,
+    "setup_wns_ns": 0.09,
+    "hold_wns_ns": 0.178,
+    "fullchip_signoff_pass": true
+  },
+  "hardware_identity": {
+    "boundary_dir": "/home/soclab/gpup3/01_design/boundary_icache3",
+    "project_banked_sha256": "f3f4b81739053f04ddb72aae82251473926a6dd7bc90a29df438e96a7a07356a",
+    "macros_blackboxes_sha256": "f35b76cc55f25c8e9727829b64aed6d05059debec3bb912d16b60cb1244898ba",
+    "top_netlist_sha256": "33fe9108bc0d2c6a9df0aaa108d2a4f1db7aa676d2af5a49a54c9392d57166fe",
+    "q0_netlist_sha256": "e31b557efde33b40dbdc0058175679d3a227104508158e04d176951303258c1e",
+    "q1_netlist_sha256": "1da04f09671c924112518a0eab2da6a5f5ac040d822c89cf7e42fdbdac9cbcec",
+    "q2_netlist_sha256": "4e7584be5cca6d398c6f225d1b72bc6902d522c377bf26b967df4a8cfaca17e2",
+    "q3_netlist_sha256": "39786eb451c865de1b5507b49075500048dfdc67238230e532cc5c8679f2ccf0",
+    "source_tree_diff": [
+      "Files /home/soclab/open-soc-ai-labs/integration/vortex/platform_full.cu and /home/soclab/open-soc-ai-labs-cand/integration/vortex/platform_full.cu differ"
+    ]
+  },
+  "gate_evidence_seed1": {
+    "baseline": {
+      "ordinal": 660,
+      "checked_cycles": 215091,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 895,
+      "gatesim_json_sha256": "77adb98343f18fe4ebfc8ff5076cb05ae0ede91f7a778bfbe7198998c1ff3b78"
+    },
+    "candidate": {
+      "ordinal": 660,
+      "checked_cycles": 103250,
+      "mismatched_cycles": 0,
+      "races": 0,
+      "macro_read_write_conflicts": 909,
+      "gatesim_json_sha256": "59071369d5f896c90845c482ddb87eef2200db958c4fa2560260962cae9cf215"
+    }
+  }
+}
