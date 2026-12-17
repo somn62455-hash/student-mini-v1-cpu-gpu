@@ -26,5 +26,14 @@
       "window_saif_identical": true
     }
   ],
-  "note": "Original engine preserved at 04_gate/engine/gatesim for the frozen 660-669 records; remaining background records use gatesim_fast after byte-identical equivalence checks (JSON + SAIF)."
+  "note": "Original engine preserved at 04_gate/engine/gatesim for the frozen 660-669 records; remaining background records use gatesim_fast after byte-identical equivalence checks (JSON + SAIF).",
+  "macrofix_engine": {
+    "path": "04_gate/engine/gatesim_fast_macrofix",
+    "sha256": "1deba9a5f6252b056f8a559bf9fe22418b828b0b6245e3ae9d3762abd7acc9fc",
+    "source": "10_scripts/gatesim_fast_macrofix.cpp",
+    "source_sha256": "c2fcaabc49e938d29ee0658989f87f0d0009343e3f6f329cae9697d2ffcd168b",
+    "change": "On a clock edge where a macro write port (clk0) and read port (clk1) fire together, read the old memory word before applying the write, matching Verilog nonblocking assignment order used by the OpenRAM behavioural models. No other engine logic changed.",
+    "rationale": "Old gatesim/gatesim_fast processed macro writes before reads, producing 0xbaadf00d poison at Nano cycle 91701 on same-edge read/write conflicts. Existing GPU 2000 gate records are left on the original engines unchanged; Nano matched-boundary replays use gatesim_fast_macrofix and pass with 0 mismatched cycles/0 races.",
+    "nano_evidence": "07_nano/nano_gate_summary.json"
+  }
 }

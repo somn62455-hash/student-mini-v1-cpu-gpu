@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "engine": "/home/soclab/gpup3/04_gate/engine/gatesim_fast_macrofix",
+  "engine_sha256": "1deba9a5f6252b056f8a559bf9fe22418b828b0b6245e3ae9d3762abd7acc9fc",
+  "program": "/home/soclab/gpup3/04_gate/model/program",
+  "trace": "/home/soclab/gpup3/07_nano/gate_sessions_matched/3cc2e31eb2/port-trace.txt",
+  "trace_sha256": "176fb3eb1cc650cfb544fe26342d5763e48eca7aedfe28f0266bdc8c6a3a2153",
+  "begin_cycle": 8,
+  "qualify_entries": 1259,
+  "exit_code": 0,
+  "seconds": 2195.703825852999,
+  "checked_cycles": 7405487,
+  "mismatched_cycles": 0,
+  "first_mismatch_cycle": -1,
+  "first_mismatch_bits": "",
+  "races": 0,
+  "macro_read_write_conflicts": 9238,
+  "gatesim_json_sha256": "c5adc6fc7027284814e7c9ca690ee3d77b29bdfc34ec303e92142a8a262f12c3",
+  "gatesim_log_sha256": "957eaee3214d1cf1b5f90e482fbe0129b8e7babcbadd0aa9d440da29b3b75439",
+  "mismatch_log_sha256": null,
+  "saif_bytes_discarded": 149119898
+}

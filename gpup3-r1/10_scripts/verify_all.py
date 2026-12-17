@@ -6,6 +6,9 @@ from collections import defaultdict
 
 ROOT = Path(__file__).resolve().parents[1]
 problems = []
+omitted_large = set()
+if (ROOT / 'OMITTED_LARGE_FILES.json').exists():
+    omitted_large = {row['path'] for row in json.loads((ROOT / 'OMITTED_LARGE_FILES.json').read_text(encoding='utf-8')).get('files', [])}
 
 def sha(p):
     h = hashlib.sha256()
@@ -164,6 +167,58 @@ check(sign['summary']['drc_total'] == 0 and sign['summary']['antenna_nets_total'
 check(sign['summary']['fullchip_signoff_pass'] is True, 'physical summary not pass')
 br = load('00_baseline_freeze/verify_release_baseline.json')
 check(br.get('problem_count') == 0, 'baseline verify_release had problems')
+
+# 7. matched final-cut boundary, GPU control, and Nano gate reproduction
+bfin = load('01_design/boundary_final_cut/completion.json')
+check(bfin.get('boundary_complete') is True, 'final cut boundary incomplete')
+for name, digest in bfin.get('artifacts', {}).items():
+    fp = ROOT / '01_design/boundary_final_cut' / name
+    check(fp.exists(), 'final cut boundary artifact missing ' + name)
+    if fp.exists():
+        check(sha(fp) == digest, 'final cut boundary artifact mismatch ' + name)
+ctrl = load('04_gate/matched_boundary_control.json')
+for key in ('cycles_identical', 'instructions_identical', 'output_identical', 'port_trace_identical'):
+    check(ctrl.get(key) is True, 'matched boundary control failed ' + key)
+check(ctrl.get('matched_boundary_project_banked_sha256') == bfin['artifacts'].get('project-banked.v'),
+      'matched boundary control sha mismatch')
+ng = load('07_nano/nano_gate_summary.json')
+check(ng['summary'].get('all_rtl_tokens_match_golden') is True, 'nano matched RTL tokens not all golden')
+check(ng['summary'].get('rtl_sessions') == 13 and ng['summary'].get('rtl_sessions_complete') == 13,
+      'nano matched RTL sessions incomplete')
+check(ng['summary'].get('gate_replay_passed', 0) >= 1, 'nano gate replay not passed')
+check(ng['summary'].get('gate_replay_failed') == 0, 'nano gate replay failed')
+check(ng['boundary'].get('project_banked_sha256') == bfin['artifacts'].get('project-banked.v'),
+      'nano gate boundary sha mismatch')
+check(sha(ROOT / '04_gate/engine/gatesim_fast_macrofix') == ng['engine']['sha256'], 'macrofix engine sha mismatch')
+check(sha(ROOT / '10_scripts/gatesim_fast_macrofix.cpp') == ng['engine']['source_sha256'], 'macrofix source sha mismatch')
+for s in ng['sessions']:
+    check(s.get('rtl_complete') is True and s.get('token_match_golden') is True,
+          'nano session RTL token check failed ' + str(s.get('qid')))
+    for relkey, shakey in (('transcript', 'transcript_sha256'), ('port_trace', 'port_trace_sha256')):
+        rel = s.get(relkey)
+        if rel:
+            fp = ROOT / rel
+            if not fp.exists() and rel in omitted_large:
+                continue
+            check(fp.exists(), 'nano matched file missing ' + rel)
+            if fp.exists():
+                check(sha(fp) == s.get(shakey), 'nano matched file sha mismatch ' + rel)
+    gr = s.get('gate_replay')
+    if gr:
+        check(gr.get('status') == 'PASS', 'nano gate status not pass ' + str(s.get('qid')))
+        check(gr.get('checked_cycles', 0) > 0 and gr.get('mismatched_cycles') == 0 and gr.get('races') == 0,
+              'nano gate counters fail ' + str(s.get('qid')))
+        gp = ROOT / gr['gatesim_json']
+        check(gp.exists(), 'missing nano gatesim.json ' + str(s.get('qid')))
+        if gp.exists():
+            gd = json.loads(gp.read_text())
+            check(gd.get('mismatched_cycles') == 0 and gd.get('races') == 0, 'nano gatesim counters fail ' + str(s.get('qid')))
+            check(sha(gp) == gr.get('gatesim_json_sha256'), 'nano gatesim sha mismatch ' + str(s.get('qid')))
+if nano_path.exists():
+    ns2 = load('07_nano/nano_summary.json')
+    check((ns2.get('mapped_boundary') or {}).get('project_banked_sha256') == bfin['artifacts'].get('project-banked.v'),
+          'nano summary boundary sha mismatch')
+check((ROOT / '07_nano/legacy_17cycle_boundary/nano_summary.json').exists(), 'legacy 17cycle nano summary missing')
 
 print(json.dumps(dict(status='PASS' if not problems else 'FAIL', problem_count=len(problems), problems=problems[:30],
                       rtl_records=len(recs), p3_geomean=p3_gm, all_geomean=all_gm,

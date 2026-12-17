@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "qid": "39f9466452",
+  "question": "现在冷不冷？",
+  "frozen": true,
+  "image_dir": "/home/soclab/open-soc-ai-labs/build/student-mini/selected-native-image/eb4be20e77e4236c4d5ba5614a674bfde80d637496d6c7f2601f4a8bf1fc433f",
+  "image_sha256": "69ec337087c32a541cb484ea5469529803adc0754d7403774da493d72767aba2",
+  "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "token_match_golden": true,
+  "expected_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "text": "我无法获知实时天气。",
+  "exit_code": 0,
+  "status": [
+    [
+      "0",
+      "11"
+    ]
+  ],
+  "complete_line": [
+    [
+      "11",
+      "1",
+      "10",
+      "38"
+    ]
+  ],
+  "perf": [
+    [
+      "1686321",
+      "18648200",
+      "0.090"
+    ]
+  ],
+  "faults": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "trace_last_line": "E 18652052",
+  "trace_bytes": 19867420,
+  "transcript_sha256": "80dee9ed3994516c6efa7c50e549907eb1f2d68fc10f1311e5de3413d13fb936",
+  "port_trace_sha256": "1d8590f27487fb6aafacd14cbee5725cefd8784bdefe6de4efc48e28b6b484c5",
+  "repo": "/home/soclab/open-soc-ai-labs-cand",
+  "platform_full_sha256": "b488ef7144fd986027108049bb3b0b9e0c2af285954c6215be3c41498d7a55a4",
+  "activity_work": "/home/soclab/gpup3_rebuild/build/student-mini/gpu-activity-rtl/7388daa4796694f98664ffdf11a53a4f8f2b3a6f45a0bdc4ff289564b7c1ecb0",
+  "activity_build_sha256": "c58846efbcfe4772c4f51b243e45564ef11e0c67b3041df1ceabbc4fcfd9dd37",
+  "rtl_library_sha256": "0f84ac6e3f3a15281fd4769662ea76d72d5277feb32c2e002fcbc7e5ab9805da",
+  "work_seconds": 211.72664889999942
+}

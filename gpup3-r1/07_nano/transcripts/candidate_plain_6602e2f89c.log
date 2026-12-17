@@ -1,31 +1,31 @@
-CHIP info [TID 41862] [1797388273.083806295] : CHIP_PLATFORM=0
-CHIP info [TID 41862] [1797388273.083972670] : CHIP_DEVICE_TYPE=gpu
-CHIP info [TID 41862] [1797388273.083975542] : CHIP_DEVICE=0
-CHIP info [TID 41862] [1797388273.083980126] : CHIP_BE=opencl
-CHIP info [TID 41862] [1797388273.083981123] : CHIP_DUMP_SPIRV=off
-CHIP info [TID 41862] [1797388273.083981892] : CHIP_RTC_SAVE_TEMPS=off
-CHIP info [TID 41862] [1797388273.083984280] : CHIP_JIT_FLAGS_OVERRIDE=
-CHIP info [TID 41862] [1797388273.083985184] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0
-CHIP info [TID 41862] [1797388273.083987703] : CHIP_L0_EVENT_TIMEOUT=0
-CHIP info [TID 41862] [1797388273.083988493] : CHIP_SKIP_UNINIT=off
-CHIP info [TID 41862] [1797388273.083989361] : CHIP_LAZY_JIT=on
-CHIP info [TID 41862] [1797388273.083990209] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off
-CHIP info [TID 41862] [1797388273.083991046] : CHIP_OCL_USE_ALLOC_STRATEGY=off
-CHIP info [TID 41862] [1797388273.083991914] : CHIP_MODULE_CACHE_DIR=/home/soclab/.cache/chipStar
-CHIP info [TID 41862] [1797388273.083992860] : CHIP_DUMP_PROCESSED_SPIRV=off
-CHIP debug [TID 41862] [1797388273.084143404] : CHIPDriver Initialize
-CHIP debug [TID 41862] [1797388273.084144977] : CHIPBE=OPENCL... Initializing OpenCL Backend
-CHIP info [TID 41862] [1797388273.392739005] : OpenCL Devices of type gpu with SPIR-V_1 support across all platforms:
+CHIP info [TID 9444] [1797489008.038173664] : CHIP_PLATFORM=0
+CHIP info [TID 9444] [1797489008.038310418] : CHIP_DEVICE_TYPE=gpu
+CHIP info [TID 9444] [1797489008.038317149] : CHIP_DEVICE=0
+CHIP info [TID 9444] [1797489008.038322194] : CHIP_BE=opencl
+CHIP info [TID 9444] [1797489008.038324363] : CHIP_DUMP_SPIRV=off
+CHIP info [TID 9444] [1797489008.038326230] : CHIP_RTC_SAVE_TEMPS=off
+CHIP info [TID 9444] [1797489008.038329821] : CHIP_JIT_FLAGS_OVERRIDE=
+CHIP info [TID 9444] [1797489008.038331653] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0
+CHIP info [TID 9444] [1797489008.038335835] : CHIP_L0_EVENT_TIMEOUT=0
+CHIP info [TID 9444] [1797489008.038337711] : CHIP_SKIP_UNINIT=off
+CHIP info [TID 9444] [1797489008.038339468] : CHIP_LAZY_JIT=on
+CHIP info [TID 9444] [1797489008.038341113] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off
+CHIP info [TID 9444] [1797489008.038342812] : CHIP_OCL_USE_ALLOC_STRATEGY=off
+CHIP info [TID 9444] [1797489008.038344811] : CHIP_MODULE_CACHE_DIR=/home/soclab/.cache/chipStar
+CHIP info [TID 9444] [1797489008.038346774] : CHIP_DUMP_PROCESSED_SPIRV=off
+CHIP debug [TID 9444] [1797489008.038581803] : CHIPDriver Initialize
+CHIP debug [TID 9444] [1797489008.038587378] : CHIPBE=OPENCL... Initializing OpenCL Backend
+CHIP info [TID 9444] [1797489008.303900750] : OpenCL Devices of type gpu with SPIR-V_1 support across all platforms:
 Platform 0: Vortex OpenGPU  is supported.
 
-CHIP warning [TID 41862] [1797388273.396190110] : The device might not support subgroup size 32, warp-size sensitive kernels might not work correctly.
+CHIP warning [TID 9444] [1797489008.306036471] : The device might not support subgroup size 32, warp-size sensitive kernels might not work correctly.
 warning: overriding the module target triple with riscv32-unknown-unknown-elf [-Woverride-module]
 1 warning generated.
-CHIP info [TID 41862] [1797388276.606391957] : clProgramBuild took 3.17831 seconds
-CHIP info [TID 41862] [1797388276.606507979] : Loaded from cache, kernel compilation took 3.18461 seconds
-CHIP info [TID 41862] [1797388276.606519292] : Module compilation took 3184624 microseconds
-CHIP info [TID 41862] [1797388276.606545351] : initDeviceHeap() device_heap: 0x0
-CHIP info [TID 41862] [1797388276.606554778] : initDeviceHeap() allocated init_device_heap_ptr: 0x10880
+CHIP info [TID 9444] [1797489010.995831555] : clProgramBuild took 2.67954 seconds
+CHIP info [TID 9444] [1797489010.995953927] : Loaded from cache, kernel compilation took 2.68004 seconds
+CHIP info [TID 9444] [1797489010.995965407] : Module compilation took 2680050 microseconds
+CHIP info [TID 9444] [1797489010.995986474] : initDeviceHeap() device_heap: 0x0
+CHIP info [TID 9444] [1797489010.995995542] : initDeviceHeap() allocated init_device_heap_ptr: 0x10880
 STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
 STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
 STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
@@ -37,7 +37,7 @@ STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
 STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
 [VXDRV] Warning: CP has not retired a command in 10s.
 [VXDRV]   Q_SEQNUM=255 target=256 CP_CTRL=0x00000001 CP_STATUS=0x00000001 Q_ERROR=0x00000000
-[VXDRV]   RING_BASE=0x00005c925caa1700 HEAD_ADDR=0x00005c925cab1780 CMPL_ADDR=0x00005c925cab1880
+[VXDRV]   RING_BASE=0x000064dbafb6f140 HEAD_ADDR=0x000064dbafb7f1c0 CMPL_ADDR=0x000064dbafb7f2c0
 [VXDRV]   RING_SIZE_LOG2=16 Q_CONTROL=0x00000001 Q_TAIL=0x0000000000004000
 [VXDRV]   The ring was accepted but nothing is executing. Set VORTEX_CP_POLL_TIMEOUT_S=<sec> to abort instead of spinning.
 STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
@@ -50,5 +50,5 @@ STUDENT_NATIVE_TOKEN step=4 token=68 hidden=3f13,bf42,bf94,bfe9,3eac,3fb1,bd81,c
 STUDENT_NATIVE_TOKEN step=5 token=8 hidden=3f71,bffa,bdae,bff9,3e86,c050,3fea,c01e,3f1f,bfd7,be93,3fb6,3f7f,c007,3e8b,bf88 logits=c097,c080,c08c,c094,401b,c09f,c099,c08e,4132,c084,c0ae,c0a1,c0ad,c0aa,c083,3f9f,c06a,c0ae,c0b0,c093,c079,c09e,c0a1,bebd,c0a6,c08b,c081,c0a2,c0a5,c0a0,bec1,c081,c09a,c057,c09f,c095,c085,c09a,c09b,c078,c0c0,c0b4,c0c4,c09f,c092,c09f,c0ad,c0a1,c0a6,c095,c084,3f86,be53,c0ab,c079,c0a8,4018,c0b1,c006,c0a6,c07a,c0ba,c097,c098,c094,c0b4,c0b9,3f32,4022,3f15,c07f,c07e,c0a3,4044,c096,c0b3,c079,c083,c0a0,c0ad,c08e,c0c2,3f8f,c096,bea2,c085,c0bc,c0a8,c085,c0a7,c021,c0bb,c059,c091,c060,c0b6,c0b5,c06c,c0b2,c09b,c0ad,c06b,c08c,c069,c07d,c099,c08a,c0be,c09f,4003,c0a3,c0aa,c089,c09d,c082,c0c9,c09e,c092,c08b,c09d,c093,c053,c08f,c083,c07d,c08a,c0ac,c074,c0c7,c0aa,c082,c098,c0a9,c0b7,c0b0,c09f,c097,c08d,c058,c09f,c0ac,c09a,c092,c095,c09d,c0ba,c09d,c0b4,c093,c093,c0a2,c088,c0ad,c084,c08a,c0a4,c0a3,c069,c098,c069,c08c,c093,c0b0,c062,c0a1,c0aa,c0b0,c07f,c09c,c0aa,c093,c09c,c06c,c093,c09c,c0a5,c092,c0b3,c0bb,c085,c08b,c0b8,c09e,c08f,c095,c0a1,c083,c0b2,c093,c0a9,c09b,c08f,c076,c07b,c077,c091,c099,c0bd,c094,c083,c0ae,c08c,c0af,c0a5,c0a6,c08c,c0a6,c090,c0a2,c090,c08f,c098,c09a,c0a9,c07c,c09d,c067,c069,c09a,c0ab,c091,c09f,c069,c094,c086,c0b2,c0b6,c0a6,c09a,c084,c0a9,c0aa,c086,c08d,c0a6,c08b,c085,c085,c08e,c087,c0a7,c0a4,c07d,c08a,c08e,c0a3,c04b,c0b0,c0ae,c060,c08d,c0a1,c09d,c075,c097,c08b
 STUDENT_NATIVE_TOKEN step=6 token=4 hidden=3eea,3df9,3fab,401e,bfd0,3f35,3ffb,c009,c007,3f3d,bf84,3fcc,3f01,bff7,3fd8,c018 logits=bfe0,bfff,c004,c007,414a,c009,c019,bfeb,402d,c00c,c005,c00c,c00d,c018,c001,c001,3f87,bff5,c00b,c002,bfeb,bfe6,c003,3fa4,bff4,bfe8,c011,c013,bff4,c00e,bfc5,bfca,c00f,bfed,bfe4,c029,bfe3,c014,bfe0,c003,bff8,c018,c029,c02a,bff7,c006,c01a,c016,c007,c027,bff9,400f,bf4b,c00f,bffd,c001,c0c1,c025,bfdb,c00f,bfcf,c00f,c005,c000,c01e,c01b,c036,c040,3fef,c0c5,bff5,c01b,c01f,3fc0,c013,bff1,c004,bfd0,bfc1,c002,c002,c02e,c082,bfef,4013,c005,bffb,c000,c011,bfff,c096,bffc,c074,c006,bfe6,bfe6,c019,3f8e,c006,bffb,bff7,bfe2,c007,bf9c,c002,c001,bffb,c001,c015,beaa,bfd3,c00a,c01c,c013,c000,c024,bfe0,c00a,bfdc,c003,c00a,bfe4,c003,bff7,bfdf,c008,c021,bfa9,c01a,c008,bfd4,bfb3,c005,c00d,c009,c017,bfff,c007,bfdc,c019,c02c,c01d,c008,c012,c037,c017,c01b,c023,bfe5,bfff,c021,c015,bfd9,bfeb,bfe8,bfd4,c015,bfe1,bff6,bfcf,bfdf,bfd8,c00d,bfb2,c017,bfdc,c030,c00e,bfb9,c021,c014,bfc6,bffd,c01b,c009,bfe0,c029,c015,c015,bff7,c01d,c00d,c01c,bffd,bfec,c01e,bfec,c013,c005,bfd4,bffa,bff2,bfea,c012,c00a,c00f,bfef,c009,bfd4,bfd4,c056,c029,c003,c002,c003,bff6,bfe0,c006,c007,c013,bfe9,bfff,c018,c00f,c006,c01c,c010,bfd9,c00c,bff9,bff8,c02a,bfeb,c016,bfd7,c018,c03b,c010,c015,c013,c028,c029,bffc,bfe2,bfe0,c005,c006,c004,bfef,bff7,bffa,bfed,bffa,c014,c00d,c01e,bfe6,c015,c014,bfd1,bfea,c00b,bfe0,bfea,c00b,c007
 STUDENT_NATIVE_GPU_COMPLETE count=7 p1=1 p2=6 p3=26
-CHIP debug [TID 41862] [1797388500.067232620] : Uninitializing CHIP...
-PERF: instrs=1061541, cycles=11525639, IPC=0.092
+CHIP debug [TID 9444] [1797489234.244530450] : Uninitializing CHIP...
+PERF: instrs=1061541, cycles=11709556, IPC=0.091

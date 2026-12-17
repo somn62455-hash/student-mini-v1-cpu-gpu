@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "qid": "b275115781",
+  "question": "今天天气怎么样？",
+  "frozen": true,
+  "image_dir": "/home/soclab/open-soc-ai-labs/build/student-mini/selected-native-image/7de13d49c71d6a6a0b2e816757d1eb8e6a2480d4438c6bd40f5fc84cf50a1a64",
+  "image_sha256": "94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96",
+  "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "token_match_golden": true,
+  "expected_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "text": "我无法获知实时天气。",
+  "exit_code": 0,
+  "status": [
+    [
+      "0",
+      "11"
+    ]
+  ],
+  "complete_line": [
+    [
+      "11",
+      "1",
+      "10",
+      "42"
+    ]
+  ],
+  "perf": [
+    [
+      "1854867",
+      "20526602",
+      "0.090"
+    ]
+  ],
+  "faults": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "trace_last_line": "E 20530441",
+  "trace_bytes": 19973278,
+  "transcript_sha256": "aca31a8874b970a0df11e9e521d7f0b99c5351ca056139d60e89e328601ade30",
+  "port_trace_sha256": "cb3356a749a41cd4bedf9a49dfc293c1108384445d440e4311bfd14685dcba0f",
+  "repo": "/home/soclab/open-soc-ai-labs-cand",
+  "platform_full_sha256": "b488ef7144fd986027108049bb3b0b9e0c2af285954c6215be3c41498d7a55a4",
+  "activity_work": "/home/soclab/gpup3_rebuild/build/student-mini/gpu-activity-rtl/7388daa4796694f98664ffdf11a53a4f8f2b3a6f45a0bdc4ff289564b7c1ecb0",
+  "activity_build_sha256": "c58846efbcfe4772c4f51b243e45564ef11e0c67b3041df1ceabbc4fcfd9dd37",
+  "rtl_library_sha256": "0f84ac6e3f3a15281fd4769662ea76d72d5277feb32c2e002fcbc7e5ab9805da",
+  "work_seconds": 308.2495540889995
+}

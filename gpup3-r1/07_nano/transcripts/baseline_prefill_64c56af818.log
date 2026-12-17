@@ -1,31 +1,31 @@
-CHIP info [TID 44434] [1797391247.520390346] : CHIP_PLATFORM=0
-CHIP info [TID 44434] [1797391247.520475213] : CHIP_DEVICE_TYPE=gpu
-CHIP info [TID 44434] [1797391247.520477650] : CHIP_DEVICE=0
-CHIP info [TID 44434] [1797391247.520480240] : CHIP_BE=opencl
-CHIP info [TID 44434] [1797391247.520481768] : CHIP_DUMP_SPIRV=off
-CHIP info [TID 44434] [1797391247.520482600] : CHIP_RTC_SAVE_TEMPS=off
-CHIP info [TID 44434] [1797391247.520484427] : CHIP_JIT_FLAGS_OVERRIDE=
-CHIP info [TID 44434] [1797391247.520485359] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0
-CHIP info [TID 44434] [1797391247.520488092] : CHIP_L0_EVENT_TIMEOUT=0
-CHIP info [TID 44434] [1797391247.520488933] : CHIP_SKIP_UNINIT=off
-CHIP info [TID 44434] [1797391247.520489767] : CHIP_LAZY_JIT=on
-CHIP info [TID 44434] [1797391247.520490671] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off
-CHIP info [TID 44434] [1797391247.520491559] : CHIP_OCL_USE_ALLOC_STRATEGY=off
-CHIP info [TID 44434] [1797391247.520492459] : CHIP_MODULE_CACHE_DIR=/home/soclab/.cache/chipStar
-CHIP info [TID 44434] [1797391247.520493349] : CHIP_DUMP_PROCESSED_SPIRV=off
-CHIP debug [TID 44434] [1797391247.520665177] : CHIPDriver Initialize
-CHIP debug [TID 44434] [1797391247.520667769] : CHIPBE=OPENCL... Initializing OpenCL Backend
-CHIP info [TID 44434] [1797391247.843335835] : OpenCL Devices of type gpu with SPIR-V_1 support across all platforms:
+CHIP info [TID 11619] [1797490350.178271029] : CHIP_PLATFORM=0
+CHIP info [TID 11619] [1797490350.178398029] : CHIP_DEVICE_TYPE=gpu
+CHIP info [TID 11619] [1797490350.178402977] : CHIP_DEVICE=0
+CHIP info [TID 11619] [1797490350.178407508] : CHIP_BE=opencl
+CHIP info [TID 11619] [1797490350.178409436] : CHIP_DUMP_SPIRV=off
+CHIP info [TID 11619] [1797490350.178410855] : CHIP_RTC_SAVE_TEMPS=off
+CHIP info [TID 11619] [1797490350.178413844] : CHIP_JIT_FLAGS_OVERRIDE=
+CHIP info [TID 11619] [1797490350.178415282] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0
+CHIP info [TID 11619] [1797490350.178418892] : CHIP_L0_EVENT_TIMEOUT=0
+CHIP info [TID 11619] [1797490350.178420394] : CHIP_SKIP_UNINIT=off
+CHIP info [TID 11619] [1797490350.178421659] : CHIP_LAZY_JIT=on
+CHIP info [TID 11619] [1797490350.178423047] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off
+CHIP info [TID 11619] [1797490350.178424469] : CHIP_OCL_USE_ALLOC_STRATEGY=off
+CHIP info [TID 11619] [1797490350.178426144] : CHIP_MODULE_CACHE_DIR=/home/soclab/.cache/chipStar
+CHIP info [TID 11619] [1797490350.178427647] : CHIP_DUMP_PROCESSED_SPIRV=off
+CHIP debug [TID 11619] [1797490350.178653848] : CHIPDriver Initialize
+CHIP debug [TID 11619] [1797490350.178660310] : CHIPBE=OPENCL... Initializing OpenCL Backend
+CHIP info [TID 11619] [1797490350.454391229] : OpenCL Devices of type gpu with SPIR-V_1 support across all platforms:
 Platform 0: Vortex OpenGPU  is supported.
 
-CHIP warning [TID 44434] [1797391247.844536502] : The device might not support subgroup size 32, warp-size sensitive kernels might not work correctly.
+CHIP warning [TID 11619] [1797490350.455329867] : The device might not support subgroup size 32, warp-size sensitive kernels might not work correctly.
 warning: overriding the module target triple with riscv32-unknown-unknown-elf [-Woverride-module]
 1 warning generated.
-CHIP info [TID 44434] [1797391251.157669623] : clProgramBuild took 3.28417 seconds
-CHIP info [TID 44434] [1797391251.157819769] : Loaded from cache, kernel compilation took 3.29814 seconds
-CHIP info [TID 44434] [1797391251.157837845] : Module compilation took 3298158 microseconds
-CHIP info [TID 44434] [1797391251.157874593] : initDeviceHeap() device_heap: 0x0
-CHIP info [TID 44434] [1797391251.157888802] : initDeviceHeap() allocated init_device_heap_ptr: 0x10880
+CHIP info [TID 11619] [1797490353.047550978] : clProgramBuild took 2.57961 seconds
+CHIP info [TID 11619] [1797490353.047655249] : Loaded from cache, kernel compilation took 2.58332 seconds
+CHIP info [TID 11619] [1797490353.047664650] : Module compilation took 2583331 microseconds
+CHIP info [TID 11619] [1797490353.047685315] : initDeviceHeap() device_heap: 0x0
+CHIP info [TID 11619] [1797490353.047695133] : initDeviceHeap() allocated init_device_heap_ptr: 0x10880
 STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
 STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
 STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
@@ -37,12 +37,12 @@ STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
 STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
 [VXDRV] Warning: CP has not retired a command in 10s.
 [VXDRV]   Q_SEQNUM=255 target=256 CP_CTRL=0x00000001 CP_STATUS=0x00000001 Q_ERROR=0x00000000
-[VXDRV]   RING_BASE=0x00005e37cb5066c0 HEAD_ADDR=0x00005e37cb516740 CMPL_ADDR=0x00005e37cb516840
+[VXDRV]   RING_BASE=0x00005692042db140 HEAD_ADDR=0x00005692042eb1c0 CMPL_ADDR=0x00005692042eb2c0
 [VXDRV]   RING_SIZE_LOG2=16 Q_CONTROL=0x00000001 Q_TAIL=0x0000000000004000
 [VXDRV]   The ring was accepted but nothing is executing. Set VORTEX_CP_POLL_TIMEOUT_S=<sec> to abort instead of spinning.
 STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
 STUDENT_NATIVE_GPU status=0 count=1
 STUDENT_NATIVE_TOKEN step=0 token=92 hidden=bfa0,bffd,bfb8,c00c,3fac,3fee,bf84,bf01,3f67,4021,3eff,c02c,3eb0,bf72,bfdb,c006 logits=bf42,bf48,bf96,bf81,c086,c005,bf9d,bf7c,bfb6,bf86,bfc1,bfa7,bfe4,bfcb,bfc8,bd06,3fdf,bf8a,bf77,bfbb,bf17,bf43,bf56,4000,bfe5,bf43,bf7c,bf9d,bf93,bf8b,4018,bf6a,bf4f,bf84,bf59,bfd7,bf85,bf7f,bf96,bf5b,bfb9,bfe9,bfb1,bf85,bf85,bf39,bf0a,bf56,bf1d,bf98,bfca,3f9a,3fda,bf8e,bf2f,bfbb,4033,bfb1,c0a5,bf6a,befd,bf6e,bfa1,bf97,bf91,bfb3,bf89,405f,bf67,3ff5,bfb8,c092,bfeb,c0ba,bfaa,bff3,bf4f,bf5e,bfa9,bf62,bed6,bfa1,3f5c,bf27,402b,bf8e,bfc1,bfc0,bf18,bf87,c034,bfe6,414f,bf9f,bf72,bfc9,bf84,3fa5,bf9c,bfe2,bfad,bf85,bf16,be9b,bf8b,bfdc,bf3b,bfe9,bfb2,c111,bf02,bf79,becc,be06,bf85,bfc7,bfb2,c01a,bf77,bf6d,bf5d,beb6,bf5b,bf87,bf65,bf56,bff2,bf26,bfbe,bf9e,bf5f,bfca,bf7f,bf9c,bf90,bfdd,bf5d,bf6b,bf1c,bfd0,bfab,bfa5,bf80,bfa2,bf9b,bfe7,bfc8,bf92,bf36,bfc9,bf86,bfdd,bf6c,bf4e,bf60,bf98,bf84,bfdb,bfa9,bedc,bf8a,bf8b,bf6e,bf49,bfe1,bf84,bf95,bfd3,bf88,bf86,bf95,bfb7,bf42,bed4,bfc8,bfee,bf4b,bf7f,bfe9,bf71,bf22,bf8e,bfce,beb9,bfc6,c012,bf8f,bfc6,bfa7,bf9e,c002,bf0d,bec6,bf4a,bfb9,bf91,bf5c,c015,bfa9,bf3e,bf49,bf32,bebb,bf96,bf49,bf9a,bfbe,bf65,bf33,bf9c,bfaa,bf29,bf8a,bfe1,bf74,bfa8,bf86,bee6,bf5b,bfcd,bf1f,bfc1,bf0f,bf49,bedc,bfbf,bf8f,bfe5,bf38,bf6b,bf35,bf48,bf8e,bfe4,bf6a,bf8a,bf95,bf42,bf6c,bfb4,bf86,bf72,bed4,bf3b,bf47,bf9d,bec4,bf3d,bf56,bf33,bfdc,bf33,bf14,bf97,bf84,bf8c
 STUDENT_NATIVE_GPU_COMPLETE count=1 p1=1 p2=0 p3=14
-CHIP debug [TID 44434] [1797391348.345059904] : Uninitializing CHIP...
-PERF: instrs=436057, cycles=4718938, IPC=0.092
+CHIP debug [TID 11619] [1797490426.947628638] : Uninitializing CHIP...
+PERF: instrs=436057, cycles=4787992, IPC=0.091

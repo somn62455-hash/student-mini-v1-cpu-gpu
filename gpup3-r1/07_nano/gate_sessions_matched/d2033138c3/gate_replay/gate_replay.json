@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "engine": "/home/soclab/gpup3/04_gate/engine/gatesim_fast_macrofix",
+  "engine_sha256": "1deba9a5f6252b056f8a559bf9fe22418b828b0b6245e3ae9d3762abd7acc9fc",
+  "program": "/home/soclab/gpup3/04_gate/model/program",
+  "trace": "/home/soclab/gpup3/07_nano/gate_sessions_matched/d2033138c3/port-trace.txt",
+  "trace_sha256": "b56ac5c1f825d5e449164360baf6949683c072bb038360f6fcb151f1e1b28115",
+  "begin_cycle": 8,
+  "qualify_entries": 1259,
+  "exit_code": 0,
+  "seconds": 1936.0074808949998,
+  "checked_cycles": 7418871,
+  "mismatched_cycles": 0,
+  "first_mismatch_cycle": -1,
+  "first_mismatch_bits": "",
+  "races": 0,
+  "macro_read_write_conflicts": 9326,
+  "gatesim_json_sha256": "3cbc59f93b820648afeaf50193bc5f54f9261bcfb8daf63e43423638d84564b2",
+  "gatesim_log_sha256": "e3674fe10db4ee187cf8c5b67fd05c465f8601a52687526897d578b7da26c7e1",
+  "mismatch_log_sha256": null,
+  "saif_bytes_discarded": 149131581,
+  "saif_note": "window.saif was generated during the first representative full replay for inspection and deleted afterward to save disk; only gatesim.json/gatesim.log/qualify.txt are retained."
+}

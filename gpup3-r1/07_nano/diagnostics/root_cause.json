@@ -1,0 +1,24 @@
+{
+  "summary": "Initial GPU Nano gate replay mismatch was caused by two separate issues: (1) the gate engine processed same-edge macro write before read, whereas Verilog nonblocking semantics require the read to return the old word (fixed in gatesim_fast_macrofix); (2) after fixing macro order, the locally reconstructed 17-cycle FDIV/FSQRT RTL boundary did not match the frozen routed netlist, which was implemented from the package timing-cut RTL (57-cycle sign-cut FDIV/FSQRT + 3-cycle signed33 multiplier + hold-idle RAM wrapper + 3-stage icache).",
+  "initial_failure_evidence": {
+    "candidate_transcript": "07_nano/gate_hello_results/run1/transcript.log",
+    "original_gatesim_cycle_91701": "07_nano/gate_hello_results/gate_fast/gatesim.json",
+    "macrofix_full_cycle_123372": "07_nano/gate_hello_fixed/gatesim.json",
+    "old_rtl_boundary": "01_design/boundary_icache3/project-banked.v",
+    "frozen_netlist_fdiv_structure": "physical/gpu/vortex_physical_top_q1/6_final.v.gz contains g_srt[24]/g_srt[25] sign-cut structure; boundary_icache3 had original 17-cycle VX_fdivsqrt_unit"
+  },
+  "internal_diagnosis": {
+    "first_internal_fdiv_divergence": "RTL cyc 28007 / gate k 28008 in FPU fdiv_sqrt_unit.g_srt[0] (W2s_a, Wc_a, Ws_a)",
+    "first_writeback_divergence": "cycle 123179 scoreboard writeback bit45 (missing floating-point writeback)",
+    "first_external_port_divergence_after_macrofix": "cycle 123372 output bits 36 and 219",
+    "note": "Diagnostic logs were kept only during root-cause investigation; the reproducible evidence is the old failure gatesim.json and the new matched-boundary passing replays under 07_nano/gate_sessions_matched/."
+  },
+  "resolution": {
+    "matched_boundary": "01_design/boundary_final_cut/project-banked.v",
+    "matched_boundary_sha256": "e3f0b9a209eb1acb6663764051fc74b0fea483127c050863d77ba396e2aa4be6",
+    "source_repairs": ["sign_cut_57_cycle_fdivsqrt", "multiplier_cut_signed33_mul3", "hold_idle_read_output", "icache_pipeline_3_stage"],
+    "gate_engine": "04_gate/engine/gatesim_fast_macrofix",
+    "gate_replay_evidence": "07_nano/nano_gate_summary.json",
+    "note": "The frozen physical netlist and all existing GPU 2000 gate records were not modified; old 2000 gate records remain valid because GPU P3/P1/P2 kernels do not exercise FDIV/FSQRT and all 2000 gate replays matched the prior RTL boundary cycle-exactly."
+  }
+}

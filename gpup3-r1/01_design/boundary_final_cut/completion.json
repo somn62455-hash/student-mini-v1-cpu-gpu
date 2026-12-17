@@ -1,0 +1,61 @@
+{
+  "status": "GPU_FINAL_CUT_BOUNDARY_RECONSTRUCTED",
+  "boundary_complete": true,
+  "source_project": "/home/soclab/gpup3_rebuild/out/final_rtl_boundary/mini_Vortex/project.v",
+  "source_project_sha256": "aae49d3711d75d33c3cd5f5e80eee6abe35f0c4678bf253c18e46191f8f7eaf2",
+  "artifacts": {
+    "project-banked.v": "e3f0b9a209eb1acb6663764051fc74b0fea483127c050863d77ba396e2aa4be6",
+    "macros-blackboxes.v": "f35b76cc55f25c8e9727829b64aed6d05059debec3bb912d16b60cb1244898ba",
+    "bindings.sv": "ce69ecec87e025d247ac78cdd5043c39db956da10f7c4c50340d5489a87776a9",
+    "logical-plan.json": "94cf82820ea1c1274ded580e7606d6c0679fd3ca266d3b26c0ce058aef9a2258"
+  },
+  "logical_shapes": [
+    {
+      "module": "VX_dp_ram_asic",
+      "data_width": 80,
+      "depth": 64,
+      "write_enable_width": 4,
+      "count": 1
+    },
+    {
+      "module": "VX_sp_ram_asic",
+      "data_width": 32,
+      "depth": 256,
+      "write_enable_width": 1,
+      "count": 16
+    },
+    {
+      "module": "VX_sp_ram_asic",
+      "data_width": 32,
+      "depth": 1024,
+      "write_enable_width": 4,
+      "count": 4
+    },
+    {
+      "module": "VX_sp_ram_asic",
+      "data_width": 64,
+      "depth": 128,
+      "write_enable_width": 8,
+      "count": 16
+    }
+  ],
+  "macro_counts": {
+    "vortex_dp_80x64_w4": 1,
+    "vortex_sp_32x256_w1": 16,
+    "vortex_sp_32x1024_w4": 4,
+    "vortex_sp_64x128_w8": 16,
+    "vortex_sp_32x512_w4": 0,
+    "vortex_sp_128x128_w16": 0
+  },
+  "source_sha256": {
+    "vx_fdivsqrt_unit": "15c12fd00e9fabd8abde8361aead816b3ed358625d4d2ef4cf065f449889713f",
+    "vx_multiplier": "2262edce9571335796e973d6b68e5d3edd7d88e40abf139f6e7e5fe77ae6ec36",
+    "gpu_signed33_mul3": "18c0bf97daa87d12fe57119141d74e2676807a556d7f5e92d480f2c801aed953"
+  },
+  "repairs": [
+    "sign_cut_57_cycle_fdivsqrt",
+    "multiplier_cut_signed33_mul3",
+    "hold_idle_read_output",
+    "icache_pipeline_3_stage"
+  ]
+}

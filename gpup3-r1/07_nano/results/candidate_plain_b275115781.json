@@ -73,54 +73,24 @@
       "bfcd,bfe8,bff2,c002,414c,bff9,c00e,bfdc,403b,c004,bff5,c004,c007,c012,bffc,c021,3f4f,bfef,c007,bff0,bfd6,bfcf,bff7,3f3f,bfe6,bfd9,c005,c00c,bff3,c002,bf91,bfba,c006,bfe0,bfc7,c01e,bfda,c00e,bfd3,bff8,bfd9,c00d,c025,c022,bfec,bfee,c017,c00d,c000,c01d,bfee,4014,bf4c,c00c,bfef,bfe5,c0c3,c01a,bfa0,c00b,bfc4,c004,bffa,c001,c016,c01a,c02f,c05e,3fc4,c0c7,bfcb,c00d,c011,3fb0,c00d,bfd4,bffd,bfbd,bfb8,bff4,bffc,c027,c085,bfe0,3fcf,bffb,bff3,c001,c006,bff4,c079,bff5,c08c,bffc,bfd5,bfd6,c016,3fea,c001,bfec,bfe9,bfd1,bff7,bf8f,bff3,bfee,bfeb,bff5,c00c,bd18,bfcb,c006,c01a,c00b,bfe6,c01e,bfc5,bfe9,bfc0,bffa,bfff,bfd5,c002,bfdb,bfc5,bff9,c016,bf98,c018,c005,bfd9,bfa5,c002,c005,c003,c005,c000,c002,bfc0,c00c,c028,c01b,c001,c00a,c02d,c014,c014,c017,bfd6,bfee,c018,c010,bfbc,bfe1,bfd8,bfbb,c007,bfce,bfe9,bfc3,bfcc,bfdc,c001,bfb1,c00e,bfd2,c028,c003,bfa5,c01d,c00d,bfbd,bfe6,c012,bfff,bfd2,c01d,c011,c015,bffb,c013,c00a,c012,bfef,bfcf,c010,bfd4,c005,bffb,bfca,bfdc,bfeb,bfec,c00e,bff2,c003,bfec,bffb,bfbf,bfc6,c04e,c023,bff8,bfff,bff2,bff2,bfe0,bff7,c002,c00e,bfd1,bff4,c011,c005,c001,c00e,c001,bfdf,c006,bfe1,bff3,c01d,bfe4,c015,bfc1,c011,c039,c002,c00e,c00f,c020,c023,bff4,bfd0,bfcc,bff2,bff9,c001,bfe6,bfdf,bff6,bff0,bffa,c00b,bfff,c014,bfda,c016,c00b,bfc4,bfe8,c007,bfd8,bfd4,c002,bff1"
     ],
     "instrs": 1854867,
-    "cycles": 20179963,
-    "ipc": 0.092,
+    "cycles": 20526602,
+    "ipc": 0.09,
     "device_fault": 0
   },
   "rtl_text": "我无法获知实时天气。",
   "token_match": true,
   "prefix_match": true,
   "exit_code": 0,
-  "build_seconds": 4.8267745960001776,
-  "run_seconds": 392.52609885900165,
-  "transcript_sha256": "cf4673e93c8cc92fa20b1eec7a9a5428b79bbba3e486759da9734727aaf58736",
-  "transcript_path": "/home/soclab/gpup3/07_nano/work/candidate_plain_b275115781/run1/transcript.log",
+  "transcript_sha256": "aca31a8874b970a0df11e9e521d7f0b99c5351ca056139d60e89e328601ade30",
+  "transcript_path": "07_nano/transcripts/candidate_plain_b275115781.log",
   "platform_full_sha256": "b488ef7144fd986027108049bb3b0b9e0c2af285954c6215be3c41498d7a55a4",
-  "plan": {
-    "repo": "/home/soclab/open-soc-ai-labs-cand",
-    "activity_work": "/home/soclab/open-soc-ai-labs-cand/build/student-mini/gpu-activity-rtl/87b2840004dee950a238d9e0785ef2c1c66b803b44d9e84fd84472f71228c12d",
-    "image_dir": "/home/soclab/open-soc-ai-labs/build/student-mini/selected-native-image/7de13d49c71d6a6a0b2e816757d1eb8e6a2480d4438c6bd40f5fc84cf50a1a64",
-    "instrument": false,
-    "prefill_only": false,
-    "bindings": {
-      "/home/soclab/open-soc-ai-labs-cand/integration/vortex/platform_full.cu": "b488ef7144fd986027108049bb3b0b9e0c2af285954c6215be3c41498d7a55a4",
-      "/home/soclab/open-soc-ai-labs-cand/software/student_mini_native_nano.c": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
-      "/home/soclab/open-soc-ai-labs-cand/software/include/student_mini_native_nano.h": "cb75b7dca7032cfafcdd4c3b9c8f5073d1dc168a57595f1cfc569af20536de4e",
-      "/home/soclab/open-soc-ai-labs-cand/integration/vortex/student_mini_native_host.inc": "95db47b940255336e334dbed8033d0b1035084aaa8b166e46f201c13cb63dc89",
-      "/home/soclab/open-soc-ai-labs/build/student-mini/selected-native-image/7de13d49c71d6a6a0b2e816757d1eb8e6a2480d4438c6bd40f5fc84cf50a1a64/manifest.json": "1c098fdc76b3fb3ae6eb788487f66bcf8cf7273ab8763e018f79709ee9de7b58",
-      "/home/soclab/open-soc-ai-labs/build/student-mini/selected-native-image/7de13d49c71d6a6a0b2e816757d1eb8e6a2480d4438c6bd40f5fc84cf50a1a64/image.bin": "94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96",
-      "/home/soclab/open-soc-ai-labs-cand/build/student-mini/gpu-activity-rtl/87b2840004dee950a238d9e0785ef2c1c66b803b44d9e84fd84472f71228c12d/run-command.sh": "23f279942ad3310fa63642d0aeda29269743fb5e2a48d2cf632fc16b236752c4",
-      "/home/soclab/open-soc-ai-labs-cand/build/student-mini/gpu-activity-rtl/87b2840004dee950a238d9e0785ef2c1c66b803b44d9e84fd84472f71228c12d/vortex-build/sw/runtime/libvortex-rtlsim.so": "0f84ac6e3f3a15281fd4769662ea76d72d5277feb32c2e002fcbc7e5ab9805da"
-    },
-    "artifacts": {
-      "Makefile": "2a6dbe998a42c28d156f88e816d118822630dcbf022eab467d027cac3b6e573d",
-      "device_compat.cc": "bd9321e71ddad2c6932558fa5f22dac4d4ed3b88c3e03e64481d958099e23761",
-      "common.h": "f290466b1220bcaede6bafcd6861c2d1462884974833607048ddc77812e5196c",
-      "native_nano.cu": "2bc4b47aa57e9d39ebe9417eb06deb5386fbef25098d4ffc415b8beba311dfb0"
-    }
-  },
-  "artifacts": {
-    "build.log": "5fae878a9f9255dd3f4b2362e8d0d27671e48ea9c997ffd94ceef50d2b93c4ca",
-    "Makefile": "2a6dbe998a42c28d156f88e816d118822630dcbf022eab467d027cac3b6e573d",
-    "device_compat.cc": "bd9321e71ddad2c6932558fa5f22dac4d4ed3b88c3e03e64481d958099e23761",
-    "device_compat.o": "4a063537f0364b313d41353444d0bce5dbd63bb18e6940cd29f0da92d1afdee1",
-    "native_nano": "2511b73e4b8d3c3e032ba7c7d46720789051610dbca7ad69b9a0e11b2c9ab09e",
-    "common.h": "f290466b1220bcaede6bafcd6861c2d1462884974833607048ddc77812e5196c",
-    "run-command.sh": "d2886a2f839ff414d380d92549c050ab01cb31af2e3e4279e39a24c0ba16c5c3",
-    "plan.json": "61de7aab017c46a2c36efb287fb381b55843dd16cc0a7cb6a433bb172076a958",
-    "native_nano.cu": "2bc4b47aa57e9d39ebe9417eb06deb5386fbef25098d4ffc415b8beba311dfb0"
-  },
-  "transcript_original_work_path": "/home/soclab/gpup3/07_nano/work/candidate_plain_b275115781/run1/transcript.log",
+  "activity_work": "/home/soclab/gpup3_rebuild/build/student-mini/gpu-activity-rtl/7388daa4796694f98664ffdf11a53a4f8f2b3a6f45a0bdc4ff289564b7c1ecb0",
+  "activity_build_sha256": "c58846efbcfe4772c4f51b243e45564ef11e0c67b3041df1ceabbc4fcfd9dd37",
+  "rtl_library_sha256": "0f84ac6e3f3a15281fd4769662ea76d72d5277feb32c2e002fcbc7e5ab9805da",
+  "port_trace_sha256": "cb3356a749a41cd4bedf9a49dfc293c1108384445d440e4311bfd14685dcba0f",
+  "trace_work_seconds": 308.2495540889995,
+  "source_trace_result": "/home/soclab/gpup3/07_nano/gate_sessions_matched/b275115781/result.json",
+  "artifacts": {},
   "transcript_copy_path": "07_nano/transcripts/candidate_plain_b275115781.log",
-  "transcript_copy_sha256": "cf4673e93c8cc92fa20b1eec7a9a5428b79bbba3e486759da9734727aaf58736"
+  "transcript_copy_sha256": "aca31a8874b970a0df11e9e521d7f0b99c5351ca056139d60e89e328601ade30"
 }

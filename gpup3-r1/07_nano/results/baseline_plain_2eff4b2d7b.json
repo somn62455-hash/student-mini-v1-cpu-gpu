@@ -49,22 +49,22 @@
       "bfcb,bfe6,bff2,c001,414c,bff9,c00d,bfdb,4031,c004,bff2,c002,c006,c010,bffd,c029,3f5f,bfec,c006,bfee,bfd5,bfcf,bff4,3f6e,bfe4,bfd7,c004,c00a,bfef,c003,bf98,bfb8,c004,bfdd,bfc6,c01d,bfd4,c00d,bfd1,bff8,bfd7,c00c,c021,c021,bfea,bfed,c016,c00d,bffb,c01c,bfeb,401b,bf75,c00a,bfef,bfe5,c0c1,c018,bfbf,c00a,bfc0,c002,bffb,bffe,c016,c018,c02d,c05b,3fcb,c0c3,bfd0,c015,c011,3fba,c00c,bfd3,bffa,bfbc,bfb6,bff2,bffa,c026,c082,bfdb,3fe2,bff9,bff0,bffc,c006,bff1,c085,bff1,c083,bff9,bfd4,bfd3,c014,3fdf,c000,bfe7,bfe4,bfd0,bff8,bf8e,bff2,bfea,bfea,bff3,c00c,be72,bfca,c003,c019,c009,bfe5,c01d,bfc3,bfed,bfbe,bff4,bfff,bfd2,c000,bfdc,bfc3,bffa,c014,bf94,c016,c003,bfd4,bfa2,bffe,c003,c002,c005,bffa,c001,bfc0,c00c,c026,c01a,bffe,c008,c02e,c012,c012,c017,bfd5,bfed,c018,c00e,bfbc,bfdf,bfd5,bfbd,c006,bfcb,bfe5,bfc1,bfcc,bfda,c000,bfb0,c00d,bfce,c027,c003,bfa1,c01b,c00b,bfbc,bfe5,c011,bffe,bfd0,c01d,c00f,c013,bff6,c014,c007,c010,bfee,bfcf,c011,bfd4,c004,bff9,bfc5,bfda,bfe7,bfe5,c00d,bff5,c003,bfe4,bffa,bfba,bfc2,c04d,c021,bff5,bffd,bff1,bfee,bfdd,bff6,c001,c00d,bfd1,bff0,c010,c005,bffe,c00e,c001,bfd9,c004,bfe1,bfed,c01d,bfe4,c014,bfbd,c011,c036,c001,c00e,c00d,c01f,c022,bfef,bfcd,bfcb,bff2,bff6,c001,bfe3,bfdf,bff0,bfe9,bff6,c00b,bfff,c014,bfd6,c014,c00b,bfc2,bfe2,c004,bfd6,bfcf,c002,bff2"
     ],
     "instrs": 1052998,
-    "cycles": 11393932,
-    "ipc": 0.092,
+    "cycles": 11574428,
+    "ipc": 0.091,
     "device_fault": 0
   },
   "rtl_text": "等于二。",
   "token_match": true,
   "prefix_match": true,
   "exit_code": 0,
-  "build_seconds": 3.7231835660059005,
-  "run_seconds": 260.5166414580017,
-  "transcript_sha256": "e37a191ab249f62c2c03b93286de77956b324e0d014d0504b2bd63fa9ef0a788",
-  "transcript_path": "/home/soclab/gpup3/07_nano/work/baseline_plain_2eff4b2d7b/run1/transcript.log",
+  "build_seconds": 3.364883870000085,
+  "run_seconds": 196.95670777300074,
+  "transcript_sha256": "408f52cdbe8239d287f03014929f58b97b261b2a5edf689dd5034fb42c739c2c",
+  "transcript_path": "07_nano/transcripts/baseline_plain_2eff4b2d7b.log",
   "platform_full_sha256": "a782df1ff5c418c2fbf7170f6841413a3228fe33498b943b62eeb6765684d62a",
   "plan": {
     "repo": "/home/soclab/open-soc-ai-labs",
-    "activity_work": "/home/soclab/open-soc-ai-labs/build/student-mini/gpu-activity-rtl/8fa7be411b37ab37de4a2cb2696652d666d6b29a47fb7146f574c53412177442",
+    "activity_work": "/home/soclab/gpup3_rebuild/build/student-mini/gpu-activity-rtl/7388daa4796694f98664ffdf11a53a4f8f2b3a6f45a0bdc4ff289564b7c1ecb0",
     "image_dir": "/home/soclab/open-soc-ai-labs/build/student-mini/selected-native-image/6355661efa3ca254ea866028a319d38f72ff2220f7f427036c0b1484c74741bc",
     "instrument": false,
     "prefill_only": false,
@@ -75,28 +75,30 @@
       "/home/soclab/open-soc-ai-labs/integration/vortex/student_mini_native_host.inc": "95db47b940255336e334dbed8033d0b1035084aaa8b166e46f201c13cb63dc89",
       "/home/soclab/open-soc-ai-labs/build/student-mini/selected-native-image/6355661efa3ca254ea866028a319d38f72ff2220f7f427036c0b1484c74741bc/manifest.json": "b0054502ded59172eb42076e83173c12ed878394a1a210f51bc20c3aa1d3a10e",
       "/home/soclab/open-soc-ai-labs/build/student-mini/selected-native-image/6355661efa3ca254ea866028a319d38f72ff2220f7f427036c0b1484c74741bc/image.bin": "273538f160b6289b351f70f649d647df4e67690bb5fca590b4476cb5a385657f",
-      "/home/soclab/open-soc-ai-labs/build/student-mini/gpu-activity-rtl/8fa7be411b37ab37de4a2cb2696652d666d6b29a47fb7146f574c53412177442/run-command.sh": "3e9ea5de0c8f02f62d19a09e0704c36a4ca387eed8e04b9d0567361fbe5bd666",
-      "/home/soclab/open-soc-ai-labs/build/student-mini/gpu-activity-rtl/8fa7be411b37ab37de4a2cb2696652d666d6b29a47fb7146f574c53412177442/vortex-build/sw/runtime/libvortex-rtlsim.so": "0f84ac6e3f3a15281fd4769662ea76d72d5277feb32c2e002fcbc7e5ab9805da"
+      "/home/soclab/gpup3_rebuild/build/student-mini/gpu-activity-rtl/7388daa4796694f98664ffdf11a53a4f8f2b3a6f45a0bdc4ff289564b7c1ecb0/run-command.sh": "9535e2830a9de38afdd1066a6b2a88e1aa00e9036b3d3f7aee51f337e68c1103",
+      "/home/soclab/gpup3_rebuild/build/student-mini/gpu-activity-rtl/7388daa4796694f98664ffdf11a53a4f8f2b3a6f45a0bdc4ff289564b7c1ecb0/vortex-build/sw/runtime/libvortex-rtlsim.so": "0f84ac6e3f3a15281fd4769662ea76d72d5277feb32c2e002fcbc7e5ab9805da"
     },
     "artifacts": {
-      "Makefile": "49097c72b29effc39dfdcf8ff9c0472e8d2a66a32587fbba2bf22f94f7017281",
+      "Makefile": "75b951a42b1a858bcd241273c51981e91954a38850be691973977e0815f959cb",
       "device_compat.cc": "bd9321e71ddad2c6932558fa5f22dac4d4ed3b88c3e03e64481d958099e23761",
       "common.h": "f290466b1220bcaede6bafcd6861c2d1462884974833607048ddc77812e5196c",
       "native_nano.cu": "339ee28ca2f70f4188a709ca8ad97d4f376b66cb859352fa920a4a41e0565507"
     }
   },
+  "activity_work": "/home/soclab/gpup3_rebuild/build/student-mini/gpu-activity-rtl/7388daa4796694f98664ffdf11a53a4f8f2b3a6f45a0bdc4ff289564b7c1ecb0",
+  "activity_build_sha256": "c58846efbcfe4772c4f51b243e45564ef11e0c67b3041df1ceabbc4fcfd9dd37",
+  "rtl_library_sha256": "0f84ac6e3f3a15281fd4769662ea76d72d5277feb32c2e002fcbc7e5ab9805da",
   "artifacts": {
-    "build.log": "6e8d1c8a7f4716e2341b4bf0f7254c867301b81589bb583ffe7305b1e105b900",
-    "Makefile": "49097c72b29effc39dfdcf8ff9c0472e8d2a66a32587fbba2bf22f94f7017281",
+    "build.log": "8d77c5bb9a4e218119ac7c54ff653da44eb6e2a37055774612e8e06aac8dc5e6",
+    "Makefile": "75b951a42b1a858bcd241273c51981e91954a38850be691973977e0815f959cb",
     "device_compat.cc": "bd9321e71ddad2c6932558fa5f22dac4d4ed3b88c3e03e64481d958099e23761",
     "device_compat.o": "4a063537f0364b313d41353444d0bce5dbd63bb18e6940cd29f0da92d1afdee1",
-    "native_nano": "63d931a90d036baffa0ce1a91082a7e6b10c9c3b0101e56f743eece8ce96e23c",
+    "native_nano": "abcb270970a8837e3f1857c82c2f3b306cc48792383f50043306e9d30067f153",
     "common.h": "f290466b1220bcaede6bafcd6861c2d1462884974833607048ddc77812e5196c",
-    "run-command.sh": "8f622d7f0c8e3c6864b176fe6342339aab2bd4402ff6a0a50fb46f3a7159f85c",
-    "plan.json": "ea0e968085fc1a156b94af7d007fcd74a32e283ae3be6fbc4dd8880878ae17cd",
+    "run-command.sh": "b4c4f997fdc7cc1bf6bdfbed6001b560efbce53868ea28bf27db829543e38854",
+    "plan.json": "d43f3286eb515a4235b0a3e8ab926e6090dce2ed6691167d51231e7674b32f5d",
     "native_nano.cu": "339ee28ca2f70f4188a709ca8ad97d4f376b66cb859352fa920a4a41e0565507"
   },
-  "transcript_original_work_path": "/home/soclab/gpup3/07_nano/work/baseline_plain_2eff4b2d7b/run1/transcript.log",
   "transcript_copy_path": "07_nano/transcripts/baseline_plain_2eff4b2d7b.log",
-  "transcript_copy_sha256": "e37a191ab249f62c2c03b93286de77956b324e0d014d0504b2bd63fa9ef0a788"
+  "transcript_copy_sha256": "408f52cdbe8239d287f03014929f58b97b261b2a5edf689dd5034fb42c739c2c"
 }

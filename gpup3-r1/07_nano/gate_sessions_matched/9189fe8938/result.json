@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "qid": "9189fe8938",
+  "question": "今天会下雨吗？",
+  "frozen": true,
+  "image_dir": "/home/soclab/open-soc-ai-labs/build/student-mini/selected-native-image/2cc31bf13fb9b88db4c56c9287c44ba8b0362495c98a635bbfe63e2d188c574b",
+  "image_sha256": "2b9df4e33f76f4b72ebf4898ed5fab4bb4f126daa804f4c3ef1a18218100cae4",
+  "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "token_match_golden": true,
+  "expected_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "text": "我无法获知实时天气。",
+  "exit_code": 0,
+  "status": [
+    [
+      "0",
+      "11"
+    ]
+  ],
+  "complete_line": [
+    [
+      "11",
+      "1",
+      "10",
+      "40"
+    ]
+  ],
+  "perf": [
+    [
+      "1766373",
+      "19533840",
+      "0.090"
+    ]
+  ],
+  "faults": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "trace_last_line": "E 19537684",
+  "trace_bytes": 19708052,
+  "transcript_sha256": "3318f808b86db2bb518b2aad275709108ca6f0e158623e2c117aa6f8685f82d7",
+  "port_trace_sha256": "8d3d17d8dfa69474d5516fa2bf13f7ec8e7e6c1a9d4717cf3ec971f186f2f860",
+  "repo": "/home/soclab/open-soc-ai-labs-cand",
+  "platform_full_sha256": "b488ef7144fd986027108049bb3b0b9e0c2af285954c6215be3c41498d7a55a4",
+  "activity_work": "/home/soclab/gpup3_rebuild/build/student-mini/gpu-activity-rtl/7388daa4796694f98664ffdf11a53a4f8f2b3a6f45a0bdc4ff289564b7c1ecb0",
+  "activity_build_sha256": "c58846efbcfe4772c4f51b243e45564ef11e0c67b3041df1ceabbc4fcfd9dd37",
+  "rtl_library_sha256": "0f84ac6e3f3a15281fd4769662ea76d72d5277feb32c2e002fcbc7e5ab9805da",
+  "work_seconds": 340.1631956299998
+}

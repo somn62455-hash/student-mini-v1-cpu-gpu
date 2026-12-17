@@ -1,0 +1,51 @@
+CHIP info [TID 9257] [1797488843.413629281] : CHIP_PLATFORM=0
+CHIP info [TID 9257] [1797488843.413710840] : CHIP_DEVICE_TYPE=gpu
+CHIP info [TID 9257] [1797488843.413713157] : CHIP_DEVICE=0
+CHIP info [TID 9257] [1797488843.413715622] : CHIP_BE=opencl
+CHIP info [TID 9257] [1797488843.413716695] : CHIP_DUMP_SPIRV=off
+CHIP info [TID 9257] [1797488843.413717476] : CHIP_RTC_SAVE_TEMPS=off
+CHIP info [TID 9257] [1797488843.413719190] : CHIP_JIT_FLAGS_OVERRIDE=
+CHIP info [TID 9257] [1797488843.413720044] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0
+CHIP info [TID 9257] [1797488843.413722235] : CHIP_L0_EVENT_TIMEOUT=0
+CHIP info [TID 9257] [1797488843.413723022] : CHIP_SKIP_UNINIT=off
+CHIP info [TID 9257] [1797488843.413723770] : CHIP_LAZY_JIT=on
+CHIP info [TID 9257] [1797488843.413724666] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off
+CHIP info [TID 9257] [1797488843.413725523] : CHIP_OCL_USE_ALLOC_STRATEGY=off
+CHIP info [TID 9257] [1797488843.413726352] : CHIP_MODULE_CACHE_DIR=/home/soclab/.cache/chipStar
+CHIP info [TID 9257] [1797488843.413727234] : CHIP_DUMP_PROCESSED_SPIRV=off
+CHIP debug [TID 9257] [1797488843.413896751] : CHIPDriver Initialize
+CHIP debug [TID 9257] [1797488843.413899354] : CHIPBE=OPENCL... Initializing OpenCL Backend
+CHIP info [TID 9257] [1797488843.652615358] : OpenCL Devices of type gpu with SPIR-V_1 support across all platforms:
+Platform 0: Vortex OpenGPU  is supported.
+
+CHIP warning [TID 9257] [1797488843.654556824] : The device might not support subgroup size 32, warp-size sensitive kernels might not work correctly.
+warning: overriding the module target triple with riscv32-unknown-unknown-elf [-Woverride-module]
+1 warning generated.
+CHIP info [TID 9257] [1797488846.245161292] : clProgramBuild took 2.55367 seconds
+CHIP info [TID 9257] [1797488846.245272177] : Loaded from cache, kernel compilation took 2.55728 seconds
+CHIP info [TID 9257] [1797488846.245283223] : Module compilation took 2557292 microseconds
+CHIP info [TID 9257] [1797488846.245307351] : initDeviceHeap() device_heap: 0x0
+CHIP info [TID 9257] [1797488846.245316500] : initDeviceHeap() allocated init_device_heap_ptr: 0x10880
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+[VXDRV] Warning: CP has not retired a command in 10s.
+[VXDRV]   Q_SEQNUM=255 target=256 CP_CTRL=0x00000001 CP_STATUS=0x00000001 Q_ERROR=0x00000000
+[VXDRV]   RING_BASE=0x00005d5037312140 HEAD_ADDR=0x00005d50373221c0 CMPL_ADDR=0x00005d50373222c0
+[VXDRV]   RING_SIZE_LOG2=16 Q_CONTROL=0x00000001 Q_TAIL=0x0000000000004000
+[VXDRV]   The ring was accepted but nothing is executing. Set VORTEX_CP_POLL_TIMEOUT_S=<sec> to abort instead of spinning.
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_NATIVE_GPU status=0 count=4
+STUDENT_NATIVE_TOKEN step=0 token=23 hidden=c019,4017,3f4b,befa,3ee3,bf8c,400c,3f99,4037,401b,bf1c,401e,bcc2,bf51,0000,bf8a logits=c022,bfc2,bfea,bfc6,3f38,bff2,bff7,c005,c002,c008,c029,bfe9,bff1,c011,bfae,3faf,3f5c,c003,bfec,c014,bfa2,c019,c05a,413f,bffa,c039,c002,c01e,c021,bfca,3fce,bfb1,c006,bff3,c01e,c00f,c004,c014,bff7,bfcc,c044,c02f,c01e,c057,bfec,c039,c00b,c00d,c00d,c02d,bfa5,c064,c081,bff6,bfd5,c00f,bfee,bfff,3ef1,bfe3,bfcc,c01a,bfd9,bfff,c038,c00f,c006,4085,c058,c03c,c003,bfcd,c02a,4065,bf81,c016,bfb7,c050,c024,c03d,c02e,c015,bf85,c000,3e8c,c00e,c010,bfe3,c04b,c01a,c049,bfed,bfa3,c022,c018,c03f,c00d,bf51,c010,c001,bff0,c01b,c03d,c00a,c010,c002,bfd4,c002,bfb6,3fe8,c009,c069,c005,bffd,c019,c056,bfa1,c000,c022,c021,c003,bfda,c001,c013,c005,bff1,c000,c053,bfe9,c002,bfe0,bff9,c00b,bff6,c012,c01c,c00a,c002,c02e,c048,bfa6,bffb,c01e,bfd9,c04b,bfcd,c02a,c001,c03a,bff6,c02b,bfc6,c003,bff7,bfe4,c010,c027,bf9a,c031,bfe2,c003,c00f,c009,bfd8,bf99,bfbe,bfe5,c029,c005,c012,bfdd,bfce,c001,bfac,bfb0,c00c,c069,c046,bfd8,bfed,c003,bfd6,c007,c002,bffe,c00b,bf9f,c046,c045,bfd6,c009,c018,bfd2,c01a,c027,c023,c004,c009,c018,c04c,bfe4,bfdd,c002,c00d,c027,bfea,bfea,bff6,c04f,c005,bfea,bf8d,c016,c003,c004,c043,c012,c00c,c029,bff4,c02e,c01c,c017,bffe,c033,c025,bfef,c006,c001,bfb9,c04a,c000,c010,c001,c004,c036,c02f,bfd3,c02c,bffa,c020,c001,c010,c00e,c03b,bff9,bfd5,c03e,c02d,bf69,bff5,c006,c043,bfec,bf9a,c03f
+STUDENT_NATIVE_TOKEN step=1 token=52 hidden=c023,3ea8,3fb4,bfc5,bf61,3f7c,3e82,c011,bf9e,c024,400d,bfe1,3f89,bfc3,bfc7,3ec3 logits=bf96,bfbe,bfd1,bf8f,befb,bfff,c016,bfba,400f,bfd0,bff0,bfc7,c012,bfae,bf76,bfdf,3f3f,bf97,bf9f,bfb6,bfac,bff4,bfa0,c01d,bff6,bfbe,bf9f,bffe,bfab,bfbb,c0ae,c00a,bfcd,bfd6,c00e,bfee,bfb4,bfc5,bffb,bf69,c016,c008,c00b,bfd1,bfac,c010,bfb7,bff0,bfaf,c002,bff3,c021,414c,bfc2,bfae,c02b,c041,bfa9,c000,bf9a,bff2,bfc8,bfa3,bfe5,bffe,bfb2,bf68,bdd5,bfa1,bd02,bfd4,3eaf,bfed,c08e,bfb3,c024,bf85,bff1,bfad,bfda,bf7e,bfb3,bea1,bfd9,3fd5,bfc0,bfb1,bf93,bf94,bfae,3fed,c002,3f6b,bfb3,bf85,bfdf,bf89,4008,bf94,c01b,bf67,bfe1,bf96,bf85,bfe5,bff3,bedf,bfc8,bfca,3f3b,bfa0,bfca,beff,bf9e,bfd9,c00f,c014,c000,bfea,bffc,bf75,bfa8,bf8e,bfa9,bfac,bfe9,c03b,bf83,bfca,bfc3,bf87,bfad,bfb9,bfbf,bfab,c033,bfc0,bff9,bf7a,bfc0,bfd1,bfc8,bfc2,bf69,bfe1,c00b,bffb,bfe1,bf81,bfa5,bfe4,bfd7,bff5,bf98,c007,bfa9,c014,bfbc,bfee,bff5,bfb5,bfb5,bff0,bfc3,bf77,bf9e,c00f,bfd7,bfd2,c00a,c01a,bf70,bfaa,bf9b,bfb0,bffe,bfcd,c001,bff8,bfb1,bfc7,bfe6,bff8,bfaf,c000,c015,bfaf,c02f,bfdb,bf83,c015,bf6a,bf34,bf9b,bfe1,c038,bfe5,bfe0,c010,bf5d,bee4,bf7d,bffc,bf78,bf92,bfdf,bf7b,c00c,bfc9,bfe5,bf8b,bfd6,bfb4,bfd8,bf9b,c01e,c00e,bfbb,bfda,c01e,bfa0,bfdf,bf79,bfe0,bfc0,bfa6,bf5e,bff1,bf62,bfb0,bf9d,bf8a,bfb4,bfdb,bfc0,c01b,bfb7,bf4d,bfd3,bfd7,bf9c,bfab,bf9b,bfd9,c020,bfda,bf29,bf9e,c010,bf36,bf91,bfb4,bf98,bfc1,bfce,bfcf
+STUDENT_NATIVE_TOKEN step=2 token=109 hidden=c010,3d94,3f20,bf95,beef,c025,3fc4,c01c,bed1,bfe6,bf14,4027,bde3,3f77,3fd5,400f logits=c08c,c05b,c058,c02e,3f2c,c040,c03c,c083,4052,c016,c056,c04e,c02d,c054,bfec,405b,bf01,c06b,c04f,c078,c01f,c063,c08f,3f0c,c04f,c068,c053,c04d,c05c,c010,c04f,c06b,c052,c041,c083,c047,c06e,c025,c04c,c029,c091,c077,c076,c06c,c056,c086,c054,c056,c06b,c04d,c044,3f73,3f66,c036,c05b,c066,3e59,c059,402b,c041,c044,c081,c061,c01d,c08c,c084,c06a,bfdc,4061,be84,c041,402f,c062,3f2e,c017,c07c,c02f,c047,c02e,c087,c084,c062,3f67,c052,beda,c06c,c058,c040,c054,c080,3fbf,c047,c10e,c065,c044,c058,c07b,3fe7,c068,c048,c066,c035,c06e,c067,c04b,c03c,c035,c046,c015,4144,c07a,c08c,c039,c058,c070,c077,c04a,c040,c074,c056,c050,c024,c04f,c03b,c061,c024,c051,c073,c077,c056,c050,c066,c081,c080,c063,c054,c086,c07c,c066,c057,c024,c01f,c05b,c02f,c04c,c01f,c055,c04d,c08e,c063,c051,c02a,c072,c077,c03c,c071,c06c,c02d,c074,c056,c046,c05c,c065,c033,c023,c045,c035,c012,c093,c068,c05f,c052,c045,c033,c023,c06d,c058,c052,c021,c031,c05f,c081,c04d,c059,c085,c026,c029,c06d,c041,c04c,c04c,c060,c026,c03b,c012,c06a,c086,c068,c062,c063,c03e,c079,c06f,c077,c058,c05b,c057,c046,c088,c030,c050,c02b,c082,c057,c036,c06b,c04f,c074,c073,c072,c072,c06c,c06e,c061,c072,c050,c040,c054,c059,c01f,c048,c035,c035,c072,c063,c053,c057,c03f,c048,c04b,c08c,c047,c06c,c072,c075,c061,c035,c070,c08f,c007,c046,c03b,c058,c059,c01b,c070
+STUDENT_NATIVE_TOKEN step=3 token=4 hidden=3f44,3f12,3f6e,4023,bf98,3f4e,4003,bfab,bfe7,3f16,bfcb,403a,be12,c00c,3fcd,bfd9 logits=c004,c004,bff8,bff2,4144,bfe6,c014,bfbe,400f,c010,bffd,c00a,bfe7,c00d,bfe8,bfb2,4016,c001,c00c,c000,bff0,bff1,c000,4010,bfc8,bfec,c010,c00c,bfea,c009,beed,bf8f,c011,bff6,bfde,c01f,bfd1,c01c,bfbe,c013,bfef,c006,c017,c02d,bfe3,c014,c01b,c01d,c00c,c030,bfb7,3fc9,c045,c008,bfff,bfcd,c095,c028,bea4,c003,bfbc,c016,c00b,bfd3,c019,c004,c02e,bfd1,4001,c0e6,c002,bf0d,c027,403d,bffe,bfbb,c005,bfe2,bfa6,c001,c00d,c030,c03e,c002,3f75,c00a,bfe4,bff1,c026,bfe4,c09f,bfbc,c0a7,bffa,bff0,bfee,c019,3eaa,c002,bfc1,bffa,bfe4,c00f,bfce,c001,bfed,c00d,bfe8,c017,3ef6,bff1,c009,c01c,c018,c00c,c00e,bfd4,bff7,bff3,c003,c00c,bfe6,c006,bffd,c004,c001,bffe,bfbc,c00b,c006,bfd6,bf96,c00c,c012,c00d,c005,bfe8,bfde,c00f,c019,c011,c00d,c010,c017,c047,bfe3,c011,c024,bff2,bfe2,c037,bfe7,bfef,bfd7,bfed,bfcd,c01b,bfc3,bfd4,bfcd,bfcb,bfc1,c007,bf94,c010,bfc1,c02b,c00a,bfc2,c00c,c002,bfba,c013,c01b,bfe5,bf97,c03c,c008,bfe7,bfe2,c02b,c00b,c025,c010,bfd2,c00d,bff5,c005,c008,bfbd,bfe9,c00d,bfe5,c00d,c007,c00c,bfe2,bfd6,bfc2,bfd9,c056,c026,c00f,c006,c013,bfcd,bfd0,c014,c000,c011,bfe8,bfec,c00d,c00b,c00b,c023,c013,bfb4,bffc,bfd1,bfea,c02c,bfed,c006,c016,c015,c030,c003,c027,c004,c033,c02c,bfff,bfd3,c007,c009,c010,bffd,bfd2,bff0,bff0,bff0,bff8,c016,c017,c025,bff2,c020,c00b,bfcc,bfd8,c018,bffe,bff2,bffb,c01c
+STUDENT_NATIVE_GPU_COMPLETE count=4 p1=1 p2=3 p3=18
+CHIP debug [TID 9257] [1797489004.246191189] : Uninitializing CHIP...
+PERF: instrs=672530, cycles=7401641, IPC=0.091

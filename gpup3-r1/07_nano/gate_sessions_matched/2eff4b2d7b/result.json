@@ -1,0 +1,98 @@
+{
+  "complete": true,
+  "qid": "2eff4b2d7b",
+  "question": "1+1是多少？",
+  "frozen": true,
+  "image_dir": "/home/soclab/open-soc-ai-labs/build/student-mini/selected-native-image/6355661efa3ca254ea866028a319d38f72ff2220f7f427036c0b1484c74741bc",
+  "image_sha256": "273538f160b6289b351f70f649d647df4e67690bb5fca590b4476cb5a385657f",
+  "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+  ],
+  "token_match_golden": true,
+  "expected_tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+  ],
+  "text": "等于二。",
+  "exit_code": 0,
+  "status": [
+    [
+      "0",
+      "5"
+    ]
+  ],
+  "complete_line": [
+    [
+      "5",
+      "1",
+      "4",
+      "28"
+    ]
+  ],
+  "perf": [
+    [
+      "1055200",
+      "11633235",
+      "0.091"
+    ]
+  ],
+  "faults": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "trace_last_line": "E 11637006",
+  "trace_bytes": 10017150,
+  "transcript_sha256": "d0968e35d3fbe6d99991aae2387aac7511488d0bfd614de47d6a937a4df0b887",
+  "port_trace_sha256": "9297f7faea3396a0274a94cc31a8b7df2d5fcd498c4fbf397c312caf2cc156ca",
+  "repo": "/home/soclab/open-soc-ai-labs-cand",
+  "platform_full_sha256": "b488ef7144fd986027108049bb3b0b9e0c2af285954c6215be3c41498d7a55a4",
+  "activity_work": "/home/soclab/gpup3_rebuild/build/student-mini/gpu-activity-rtl/7388daa4796694f98664ffdf11a53a4f8f2b3a6f45a0bdc4ff289564b7c1ecb0",
+  "activity_build_sha256": "c58846efbcfe4772c4f51b243e45564ef11e0c67b3041df1ceabbc4fcfd9dd37",
+  "rtl_library_sha256": "0f84ac6e3f3a15281fd4769662ea76d72d5277feb32c2e002fcbc7e5ab9805da",
+  "work_seconds": 208.96037193900065
+}

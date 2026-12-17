@@ -1,0 +1,96 @@
+{
+  "complete": true,
+  "qid": "d2033138c3",
+  "question": "你好呀",
+  "frozen": true,
+  "image_dir": "/home/soclab/open-soc-ai-labs/build/student-mini/selected-native-image/ed5a20f62d288936ec42a7877ffc5b246ec19a8cfd955627a4ffa40ed4fd2d1b",
+  "image_sha256": "8f27d85e2e1c9abd62415c42e7e65bdac3d34589de6c91a33a3e7240dd8606c0",
+  "tokens": [
+    23,
+    52,
+    109,
+    4
+  ],
+  "token_match_golden": true,
+  "expected_tokens": [
+    23,
+    52,
+    109,
+    4
+  ],
+  "text": "你好！",
+  "exit_code": 0,
+  "status": [
+    [
+      "0",
+      "4"
+    ]
+  ],
+  "complete_line": [
+    [
+      "4",
+      "1",
+      "3",
+      "18"
+    ]
+  ],
+  "perf": [
+    [
+      "673802",
+      "7415049",
+      "0.091"
+    ]
+  ],
+  "faults": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "trace_last_line": "E 7418879",
+  "trace_bytes": 8150428,
+  "transcript_sha256": "c56d79b0ffd0a64f7071ca28361b6200e2c8cf3ec5379550a9d83b4c2022a641",
+  "port_trace_sha256": "b56ac5c1f825d5e449164360baf6949683c072bb038360f6fcb151f1e1b28115",
+  "repo": "/home/soclab/open-soc-ai-labs-cand",
+  "platform_full_sha256": "b488ef7144fd986027108049bb3b0b9e0c2af285954c6215be3c41498d7a55a4",
+  "activity_work": "/home/soclab/gpup3_rebuild/build/student-mini/gpu-activity-rtl/7388daa4796694f98664ffdf11a53a4f8f2b3a6f45a0bdc4ff289564b7c1ecb0",
+  "activity_build_sha256": "c58846efbcfe4772c4f51b243e45564ef11e0c67b3041df1ceabbc4fcfd9dd37",
+  "rtl_library_sha256": "0f84ac6e3f3a15281fd4769662ea76d72d5277feb32c2e002fcbc7e5ab9805da",
+  "work_seconds": 69.15265662899992
+}
